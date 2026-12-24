@@ -1,0 +1,14 @@
+# 构建产物与本地报告（不纳入仓库）
+dist/
+reports/
+opendesign-projects/
+ui-templates/
+docs/design/review/
+nul
+
+# 系统/临时文件
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

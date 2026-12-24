@@ -1,0 +1,878 @@
+{
+  "ani_alpaca": {
+    "assetSlug": "alpaca",
+    "fileName": "alpaca.png",
+    "suggestedPath": "assets/pixel/alpaca.png",
+    "exists": true
+  },
+  "ani_lemur": {
+    "assetSlug": "lemur",
+    "fileName": "lemur.png",
+    "suggestedPath": "assets/pixel/lemur.png",
+    "exists": true
+  },
+  "ani_redpanda": {
+    "assetSlug": "red_panda",
+    "fileName": "red_panda.png",
+    "suggestedPath": "assets/pixel/red_panda.png",
+    "exists": true
+  },
+  "ani_elephant": {
+    "assetSlug": "elephant",
+    "fileName": "elephant.png",
+    "suggestedPath": "assets/pixel/elephant.png",
+    "exists": true
+  },
+  "ani_giraffe": {
+    "assetSlug": "giraffe",
+    "fileName": "giraffe.png",
+    "suggestedPath": "assets/pixel/giraffe.png",
+    "exists": true
+  },
+  "ani_tiger": {
+    "assetSlug": "tiger",
+    "fileName": "tiger.png",
+    "suggestedPath": "assets/pixel/tiger.png",
+    "exists": true
+  },
+  "ani_koala": {
+    "assetSlug": "koala",
+    "fileName": "koala.png",
+    "suggestedPath": "assets/pixel/koala.png",
+    "exists": true
+  },
+  "ani_lion": {
+    "assetSlug": "lion",
+    "fileName": "lion.png",
+    "suggestedPath": "assets/pixel/lion.png",
+    "exists": true
+  },
+  "ani_leopard": {
+    "assetSlug": "leopard",
+    "fileName": "leopard.png",
+    "suggestedPath": "assets/pixel/leopard.png",
+    "exists": true
+  },
+  "ani_cheetah": {
+    "assetSlug": "cheetah",
+    "fileName": "cheetah.png",
+    "suggestedPath": "assets/pixel/cheetah.png",
+    "exists": true
+  },
+  "ani_gorilla": {
+    "assetSlug": "gorilla",
+    "fileName": "gorilla.png",
+    "suggestedPath": "assets/pixel/gorilla.png",
+    "exists": true
+  },
+  "ani_chimpanzee": {
+    "assetSlug": "chimpanzee",
+    "fileName": "chimpanzee.png",
+    "suggestedPath": "assets/pixel/chimpanzee.png",
+    "exists": true
+  },
+  "ani_orangutan": {
+    "assetSlug": "orangutan",
+    "fileName": "orangutan.png",
+    "suggestedPath": "assets/pixel/orangutan.png",
+    "exists": true
+  },
+  "ani_white_rhino": {
+    "assetSlug": "white_rhino",
+    "fileName": "white_rhino.png",
+    "suggestedPath": "assets/pixel/white_rhino.png",
+    "exists": true
+  },
+  "ani_indian_rhino": {
+    "assetSlug": "indian_rhino",
+    "fileName": "indian_rhino.png",
+    "suggestedPath": "assets/pixel/indian_rhino.png",
+    "exists": true
+  },
+  "ani_american_bison": {
+    "assetSlug": "american_bison",
+    "fileName": "american_bison.png",
+    "suggestedPath": "assets/pixel/american_bison.png",
+    "exists": true
+  },
+  "ani_brown_bear": {
+    "assetSlug": "brown_bear",
+    "fileName": "brown_bear.png",
+    "suggestedPath": "assets/pixel/brown_bear.png",
+    "exists": true
+  },
+  "ani_gray_wolf": {
+    "assetSlug": "gray_wolf",
+    "fileName": "gray_wolf.png",
+    "suggestedPath": "assets/pixel/gray_wolf.png",
+    "exists": true
+  },
+  "ani_meerkat": {
+    "assetSlug": "meerkat",
+    "fileName": "meerkat.png",
+    "suggestedPath": "assets/pixel/meerkat.png",
+    "exists": true
+  },
+  "ani_giant_panda": {
+    "assetSlug": "giant_panda",
+    "fileName": "giant_panda.png",
+    "suggestedPath": "assets/pixel/giant_panda.png",
+    "exists": true
+  },
+  "ani_okapi": {
+    "assetSlug": "okapi",
+    "fileName": "okapi.png",
+    "suggestedPath": "assets/pixel/okapi.png",
+    "exists": true
+  },
+  "ani_plains_zebra": {
+    "assetSlug": "zebra",
+    "fileName": "zebra.png",
+    "suggestedPath": "assets/pixel/zebra.png",
+    "exists": true
+  },
+  "ani_red_kangaroo": {
+    "assetSlug": "red_kangaroo",
+    "fileName": "red_kangaroo.png",
+    "suggestedPath": "assets/pixel/red_kangaroo.png",
+    "exists": true
+  },
+  "ani_bactrian_camel": {
+    "assetSlug": "bactrian_camel",
+    "fileName": "bactrian_camel.png",
+    "suggestedPath": "assets/pixel/bactrian_camel.png",
+    "exists": true
+  },
+  "ani_capybara": {
+    "assetSlug": "capybara",
+    "fileName": "capybara.png",
+    "suggestedPath": "assets/pixel/capybara.png",
+    "exists": true
+  },
+  "ani_hippo": {
+    "assetSlug": "hippo",
+    "fileName": "hippo.png",
+    "suggestedPath": "assets/pixel/hippo.png",
+    "exists": true
+  },
+  "ani_asian_otter": {
+    "assetSlug": "otter",
+    "fileName": "otter.png",
+    "suggestedPath": "assets/pixel/otter.png",
+    "exists": true
+  },
+  "ani_sea_lion": {
+    "assetSlug": "sea_lion",
+    "fileName": "sea_lion.png",
+    "suggestedPath": "assets/pixel/sea_lion.png",
+    "exists": true
+  },
+  "ani_harbor_seal": {
+    "assetSlug": "harbor_seal",
+    "fileName": "harbor_seal.png",
+    "suggestedPath": "assets/pixel/harbor_seal.png",
+    "exists": true
+  },
+  "ani_walrus": {
+    "assetSlug": "walrus",
+    "fileName": "walrus.png",
+    "suggestedPath": "assets/pixel/walrus.png",
+    "exists": true
+  },
+  "ani_polar_bear": {
+    "assetSlug": "polar_bear",
+    "fileName": "polar_bear.png",
+    "suggestedPath": "assets/pixel/polar_bear.png",
+    "exists": true
+  },
+  "ani_platypus": {
+    "assetSlug": "platypus",
+    "fileName": "platypus.png",
+    "suggestedPath": "assets/pixel/platypus.png",
+    "exists": true
+  },
+  "ani_malayan_tapir": {
+    "assetSlug": "malayan_tapir",
+    "fileName": "malayan_tapir.png",
+    "suggestedPath": "assets/pixel/malayan_tapir.png",
+    "exists": true
+  },
+  "ani_giant_otter": {
+    "assetSlug": "giant_otter",
+    "fileName": "giant_otter.png",
+    "suggestedPath": "assets/pixel/giant_otter.png",
+    "exists": true
+  },
+  "ani_african_elephant": {
+    "assetSlug": "african_elephant",
+    "fileName": "african_elephant.png",
+    "suggestedPath": "assets/pixel/african_elephant.png",
+    "exists": true
+  },
+  "ani_black_rhino": {
+    "assetSlug": "black_rhino",
+    "fileName": "black_rhino.png",
+    "suggestedPath": "assets/pixel/black_rhino.png",
+    "exists": true
+  },
+  "ani_european_bison": {
+    "assetSlug": "european_bison",
+    "fileName": "european_bison.png",
+    "suggestedPath": "assets/pixel/european_bison.png",
+    "exists": true
+  },
+  "ani_blue_wildebeest": {
+    "assetSlug": "blue_wildebeest",
+    "fileName": "blue_wildebeest.png",
+    "suggestedPath": "assets/pixel/blue_wildebeest.png",
+    "exists": true
+  },
+  "ani_common_warthog": {
+    "assetSlug": "common_warthog",
+    "fileName": "common_warthog.png",
+    "suggestedPath": "assets/pixel/common_warthog.png",
+    "exists": true
+  },
+  "ani_gemsbok": {
+    "assetSlug": "gemsbok",
+    "fileName": "gemsbok.png",
+    "suggestedPath": "assets/pixel/gemsbok.png",
+    "exists": true
+  },
+  "ani_sable_antelope": {
+    "assetSlug": "sable_antelope",
+    "fileName": "sable_antelope.png",
+    "suggestedPath": "assets/pixel/sable_antelope.png",
+    "exists": true
+  },
+  "ani_red_deer": {
+    "assetSlug": "red_deer",
+    "fileName": "red_deer.png",
+    "suggestedPath": "assets/pixel/red_deer.png",
+    "exists": true
+  },
+  "ani_spotted_hyena": {
+    "assetSlug": "spotted_hyena",
+    "fileName": "spotted_hyena.png",
+    "suggestedPath": "assets/pixel/spotted_hyena.png",
+    "exists": true
+  },
+  "ani_african_wild_dog": {
+    "assetSlug": "african_wild_dog",
+    "fileName": "african_wild_dog.png",
+    "suggestedPath": "assets/pixel/african_wild_dog.png",
+    "exists": true
+  },
+  "ani_moose": {
+    "assetSlug": "moose",
+    "fileName": "moose.png",
+    "suggestedPath": "assets/pixel/moose.png",
+    "exists": true
+  },
+  "ani_wild_boar": {
+    "assetSlug": "wild_boar",
+    "fileName": "wild_boar.png",
+    "suggestedPath": "assets/pixel/wild_boar.png",
+    "exists": true
+  },
+  "ani_flamingo": {
+    "assetSlug": "flamingo",
+    "fileName": "flamingo.png",
+    "suggestedPath": "assets/pixel/flamingo.png",
+    "exists": true
+  },
+  "ani_penguin": {
+    "assetSlug": "penguin",
+    "fileName": "penguin.png",
+    "suggestedPath": "assets/pixel/penguin.png",
+    "exists": true
+  },
+  "ani_ostrich": {
+    "assetSlug": "ostrich",
+    "fileName": "ostrich.png",
+    "suggestedPath": "assets/pixel/ostrich.png",
+    "exists": true
+  },
+  "ani_emu": {
+    "assetSlug": "emu",
+    "fileName": "emu.png",
+    "suggestedPath": "assets/pixel/emu.png",
+    "exists": true
+  },
+  "ani_cassowary": {
+    "assetSlug": "cassowary",
+    "fileName": "cassowary.png",
+    "suggestedPath": "assets/pixel/cassowary.png",
+    "exists": true
+  },
+  "ani_kiwi": {
+    "assetSlug": "kiwi",
+    "fileName": "kiwi.png",
+    "suggestedPath": "assets/pixel/kiwi.png",
+    "exists": true
+  },
+  "ani_tortoise": {
+    "assetSlug": "tortoise",
+    "fileName": "tortoise.png",
+    "suggestedPath": "assets/pixel/tortoise.png",
+    "exists": true
+  },
+  "ani_komodo_dragon": {
+    "assetSlug": "komodo_dragon",
+    "fileName": "komodo_dragon.png",
+    "suggestedPath": "assets/pixel/komodo_dragon.png",
+    "exists": true
+  },
+  "ani_galapagos_land_iguana": {
+    "assetSlug": "galapagos_land_iguana",
+    "fileName": "galapagos_land_iguana.png",
+    "suggestedPath": "assets/pixel/galapagos_land_iguana.png",
+    "exists": true
+  },
+  "ani_rhinoceros_iguana": {
+    "assetSlug": "rhinoceros_iguana",
+    "fileName": "rhinoceros_iguana.png",
+    "suggestedPath": "assets/pixel/rhinoceros_iguana.png",
+    "exists": true
+  },
+  "ani_nile_crocodile": {
+    "assetSlug": "nile_crocodile",
+    "fileName": "nile_crocodile.png",
+    "suggestedPath": "assets/pixel/nile_crocodile.png",
+    "exists": true
+  },
+  "ani_saltwater_crocodile": {
+    "assetSlug": "saltwater_crocodile",
+    "fileName": "saltwater_crocodile.png",
+    "suggestedPath": "assets/pixel/saltwater_crocodile.png",
+    "exists": true
+  },
+  "ani_gharial": {
+    "assetSlug": "gharial",
+    "fileName": "gharial.png",
+    "suggestedPath": "assets/pixel/gharial.png",
+    "exists": true
+  },
+  "ani_green_anaconda": {
+    "assetSlug": "green_anaconda",
+    "fileName": "green_anaconda.png",
+    "suggestedPath": "assets/pixel/green_anaconda.png",
+    "exists": true
+  },
+  "ani_golden_monkey": {
+    "assetSlug": "golden_monkey",
+    "fileName": "golden_monkey.png",
+    "suggestedPath": "assets/pixel/golden_monkey.png",
+    "exists": true
+  },
+  "ani_snow_leopard": {
+    "assetSlug": "snow_leopard",
+    "fileName": "snow_leopard.png",
+    "suggestedPath": "assets/pixel/snow_leopard.png",
+    "exists": true
+  },
+  "ani_chinese_pangolin": {
+    "assetSlug": "chinese_pangolin",
+    "fileName": "chinese_pangolin.png",
+    "suggestedPath": "assets/pixel/chinese_pangolin.png",
+    "exists": true
+  },
+  "ani_przewalski_horse": {
+    "assetSlug": "przewalski_horse",
+    "fileName": "przewalski_horse.png",
+    "suggestedPath": "assets/pixel/przewalski_horse.png",
+    "exists": true
+  },
+  "ani_chinese_alligator": {
+    "assetSlug": "chinese_alligator",
+    "fileName": "chinese_alligator.png",
+    "suggestedPath": "assets/pixel/chinese_alligator.png",
+    "exists": true
+  },
+  "ani_macaw": {
+    "assetSlug": "macaw",
+    "fileName": "macaw.png",
+    "suggestedPath": "assets/pixel/macaw.png",
+    "exists": true
+  },
+  "ani_av_budgerigar": {
+    "assetSlug": "budgerigar",
+    "fileName": "budgerigar.png",
+    "suggestedPath": "assets/pixel/budgerigar.png",
+    "exists": true
+  },
+  "ani_av_cockatiel": {
+    "assetSlug": "cockatiel",
+    "fileName": "cockatiel.png",
+    "suggestedPath": "assets/pixel/cockatiel.png",
+    "exists": true
+  },
+  "ani_av_gouldian": {
+    "assetSlug": "gouldian",
+    "fileName": "gouldian.png",
+    "suggestedPath": "assets/pixel/gouldian.png",
+    "exists": true
+  },
+  "ani_av_lorikeet": {
+    "assetSlug": "lorikeet",
+    "fileName": "lorikeet.png",
+    "suggestedPath": "assets/pixel/lorikeet.png",
+    "exists": true
+  },
+  "ani_av_hornbill": {
+    "assetSlug": "hornbill",
+    "fileName": "hornbill.png",
+    "suggestedPath": "assets/pixel/hornbill.png",
+    "exists": true
+  },
+  "ani_av_toucan": {
+    "assetSlug": "toucan",
+    "fileName": "toucan.png",
+    "suggestedPath": "assets/pixel/toucan.png",
+    "exists": true
+  },
+  "ani_av_peafowl": {
+    "assetSlug": "peafowl",
+    "fileName": "peafowl.png",
+    "suggestedPath": "assets/pixel/peafowl.png",
+    "exists": true
+  },
+  "ani_av_eagleowl": {
+    "assetSlug": "eagleowl",
+    "fileName": "eagleowl.png",
+    "suggestedPath": "assets/pixel/eagleowl.png",
+    "exists": true
+  },
+  "ani_av_vulture": {
+    "assetSlug": "vulture",
+    "fileName": "vulture.png",
+    "suggestedPath": "assets/pixel/vulture.png",
+    "exists": true
+  },
+  "ani_av_ibis": {
+    "assetSlug": "ibis",
+    "fileName": "ibis.png",
+    "suggestedPath": "assets/pixel/ibis.png",
+    "exists": true
+  },
+  "ani_av_kingfisher": {
+    "assetSlug": "kingfisher",
+    "fileName": "kingfisher.png",
+    "suggestedPath": "assets/pixel/kingfisher.png",
+    "exists": true
+  },
+  "ani_av_heron": {
+    "assetSlug": "heron",
+    "fileName": "heron.png",
+    "suggestedPath": "assets/pixel/heron.png",
+    "exists": true
+  },
+  "ani_av_stork": {
+    "assetSlug": "stork",
+    "fileName": "stork.png",
+    "suggestedPath": "assets/pixel/stork.png",
+    "exists": true
+  },
+  "ani_av_crane": {
+    "assetSlug": "crane",
+    "fileName": "crane.png",
+    "suggestedPath": "assets/pixel/crane.png",
+    "exists": true
+  },
+  "ani_av_falcon": {
+    "assetSlug": "falcon",
+    "fileName": "falcon.png",
+    "suggestedPath": "assets/pixel/falcon.png",
+    "exists": true
+  },
+  "ani_aq_koi": {
+    "assetSlug": "koi",
+    "fileName": "koi.png",
+    "suggestedPath": "assets/pixel/koi.png",
+    "exists": true
+  },
+  "ani_aq_goldfish": {
+    "assetSlug": "goldfish",
+    "fileName": "goldfish.png",
+    "suggestedPath": "assets/pixel/goldfish.png",
+    "exists": true
+  },
+  "ani_aq_guppy": {
+    "assetSlug": "guppy_group",
+    "fileName": "guppy_group.png",
+    "suggestedPath": "assets/pixel/guppy_group.png",
+    "exists": true
+  },
+  "ani_aq_neon": {
+    "assetSlug": "neon",
+    "fileName": "neon.png",
+    "suggestedPath": "assets/pixel/neon.png",
+    "exists": true
+  },
+  "ani_aq_angelfish": {
+    "assetSlug": "angelfish",
+    "fileName": "angelfish.png",
+    "suggestedPath": "assets/pixel/angelfish.png",
+    "exists": true
+  },
+  "ani_aq_discus": {
+    "assetSlug": "discus",
+    "fileName": "discus.png",
+    "suggestedPath": "assets/pixel/discus.png",
+    "exists": true
+  },
+  "ani_aq_cichlid": {
+    "assetSlug": "cichlid",
+    "fileName": "cichlid.png",
+    "suggestedPath": "assets/pixel/cichlid.png",
+    "exists": true
+  },
+  "ani_aq_corydoras": {
+    "assetSlug": "corydoras",
+    "fileName": "corydoras.png",
+    "suggestedPath": "assets/pixel/corydoras.png",
+    "exists": true
+  },
+  "ani_aq_arowana": {
+    "assetSlug": "arowana",
+    "fileName": "arowana.png",
+    "suggestedPath": "assets/pixel/arowana.png",
+    "exists": true
+  },
+  "ani_aq_piranha": {
+    "assetSlug": "piranha",
+    "fileName": "piranha.png",
+    "suggestedPath": "assets/pixel/piranha.png",
+    "exists": true
+  },
+  "ani_aq_sturgeon": {
+    "assetSlug": "sturgeon",
+    "fileName": "sturgeon.png",
+    "suggestedPath": "assets/pixel/sturgeon.png",
+    "exists": true
+  },
+  "ani_aq_gar": {
+    "assetSlug": "gar",
+    "fileName": "gar.png",
+    "suggestedPath": "assets/pixel/gar.png",
+    "exists": true
+  },
+  "ani_aq_paddlefish": {
+    "assetSlug": "paddlefish",
+    "fileName": "paddlefish.png",
+    "suggestedPath": "assets/pixel/paddlefish.png",
+    "exists": true
+  },
+  "ani_aq_silverdollar": {
+    "assetSlug": "silverdollar",
+    "fileName": "silverdollar.png",
+    "suggestedPath": "assets/pixel/silverdollar.png",
+    "exists": true
+  },
+  "ani_aq_clownfish": {
+    "assetSlug": "clownfish",
+    "fileName": "clownfish.png",
+    "suggestedPath": "assets/pixel/clownfish.png",
+    "exists": true
+  },
+  "ani_aq_regalblue": {
+    "assetSlug": "regalblue",
+    "fileName": "regalblue.png",
+    "suggestedPath": "assets/pixel/regalblue.png",
+    "exists": true
+  },
+  "ani_aq_yellowtang": {
+    "assetSlug": "yellowtang",
+    "fileName": "yellowtang.png",
+    "suggestedPath": "assets/pixel/yellowtang.png",
+    "exists": true
+  },
+  "ani_aq_emperor": {
+    "assetSlug": "emperor",
+    "fileName": "emperor.png",
+    "suggestedPath": "assets/pixel/emperor.png",
+    "exists": true
+  },
+  "ani_aq_lionfish": {
+    "assetSlug": "lionfish",
+    "fileName": "lionfish.png",
+    "suggestedPath": "assets/pixel/lionfish.png",
+    "exists": true
+  },
+  "ani_aq_seahorse": {
+    "assetSlug": "seahorse",
+    "fileName": "seahorse.png",
+    "suggestedPath": "assets/pixel/seahorse.png",
+    "exists": true
+  },
+  "ani_aq_seadragon": {
+    "assetSlug": "seadragon",
+    "fileName": "seadragon.png",
+    "suggestedPath": "assets/pixel/seadragon.png",
+    "exists": true
+  },
+  "ani_aq_jellyfish": {
+    "assetSlug": "jellyfish",
+    "fileName": "jellyfish.png",
+    "suggestedPath": "assets/pixel/jellyfish.png",
+    "exists": true
+  },
+  "ani_aq_octopus": {
+    "assetSlug": "octopus",
+    "fileName": "octopus.png",
+    "suggestedPath": "assets/pixel/octopus.png",
+    "exists": true
+  },
+  "ani_aq_cuttlefish": {
+    "assetSlug": "cuttlefish",
+    "fileName": "cuttlefish.png",
+    "suggestedPath": "assets/pixel/cuttlefish.png",
+    "exists": true
+  },
+  "ani_aq_moray": {
+    "assetSlug": "moray",
+    "fileName": "moray.png",
+    "suggestedPath": "assets/pixel/moray.png",
+    "exists": true
+  },
+  "ani_aq_reefshark": {
+    "assetSlug": "reefshark",
+    "fileName": "reefshark.png",
+    "suggestedPath": "assets/pixel/reefshark.png",
+    "exists": true
+  },
+  "ani_aq_lemonshark": {
+    "assetSlug": "lemonshark",
+    "fileName": "lemonshark.png",
+    "suggestedPath": "assets/pixel/lemonshark.png",
+    "exists": true
+  },
+  "ani_aq_nurseshark": {
+    "assetSlug": "nurseshark",
+    "fileName": "nurseshark.png",
+    "suggestedPath": "assets/pixel/nurseshark.png",
+    "exists": true
+  },
+  "ani_aq_manta": {
+    "assetSlug": "manta",
+    "fileName": "manta.png",
+    "suggestedPath": "assets/pixel/manta.png",
+    "exists": true
+  },
+  "ani_aq_cownose": {
+    "assetSlug": "cownose",
+    "fileName": "cownose.png",
+    "suggestedPath": "assets/pixel/cownose.png",
+    "exists": true
+  },
+  "ani_aq_bluespotted": {
+    "assetSlug": "bluespotted",
+    "fileName": "bluespotted.png",
+    "suggestedPath": "assets/pixel/bluespotted.png",
+    "exists": true
+  },
+  "ani_aq_seaturtle": {
+    "assetSlug": "seaturtle",
+    "fileName": "seaturtle.png",
+    "suggestedPath": "assets/pixel/seaturtle.png",
+    "exists": true
+  },
+  "ani_aq_humphead": {
+    "assetSlug": "humphead",
+    "fileName": "humphead.png",
+    "suggestedPath": "assets/pixel/humphead.png",
+    "exists": true
+  },
+  "ani_manatee": {
+    "assetSlug": "manatee",
+    "fileName": "manatee.png",
+    "suggestedPath": "assets/pixel/manatee.png",
+    "exists": true
+  },
+  "ani_dugong": {
+    "assetSlug": "dugong",
+    "fileName": "dugong.png",
+    "suggestedPath": "assets/pixel/dugong.png",
+    "exists": true
+  },
+  "ani_horseshoe_crab": {
+    "assetSlug": "horseshoe_crab",
+    "fileName": "horseshoe_crab.png",
+    "suggestedPath": "assets/pixel/horseshoe_crab.png",
+    "exists": true
+  },
+  "ani_aq_chinese_sturgeon": {
+    "assetSlug": "chinese_sturgeon",
+    "fileName": "chinese_sturgeon.png",
+    "suggestedPath": "assets/pixel/chinese_sturgeon.png",
+    "exists": true
+  },
+  "ani_ex_leogecko": {
+    "assetSlug": "leogecko",
+    "fileName": "leogecko.png",
+    "suggestedPath": "assets/pixel/leogecko.png",
+    "exists": true
+  },
+  "ani_ex_daygecko": {
+    "assetSlug": "daygecko",
+    "fileName": "daygecko.png",
+    "suggestedPath": "assets/pixel/daygecko.png",
+    "exists": true
+  },
+  "ani_ex_crestedgecko": {
+    "assetSlug": "crestedgecko",
+    "fileName": "crestedgecko.png",
+    "suggestedPath": "assets/pixel/crestedgecko.png",
+    "exists": true
+  },
+  "ani_ex_bearded": {
+    "assetSlug": "bearded",
+    "fileName": "bearded.png",
+    "suggestedPath": "assets/pixel/bearded.png",
+    "exists": true
+  },
+  "ani_ex_chameleon": {
+    "assetSlug": "chameleon",
+    "fileName": "chameleon.png",
+    "suggestedPath": "assets/pixel/chameleon.png",
+    "exists": true
+  },
+  "ani_ex_ballpython": {
+    "assetSlug": "ballpython",
+    "fileName": "ballpython.png",
+    "suggestedPath": "assets/pixel/ballpython.png",
+    "exists": true
+  },
+  "ani_ex_waterdragon": {
+    "assetSlug": "waterdragon",
+    "fileName": "waterdragon.png",
+    "suggestedPath": "assets/pixel/waterdragon.png",
+    "exists": true
+  },
+  "ani_ex_skink": {
+    "assetSlug": "skink",
+    "fileName": "skink.png",
+    "suggestedPath": "assets/pixel/skink.png",
+    "exists": true
+  },
+  "ani_ex_startortoise": {
+    "assetSlug": "startortoise",
+    "fileName": "startortoise.png",
+    "suggestedPath": "assets/pixel/startortoise.png",
+    "exists": true
+  },
+  "ani_ex_axolotl": {
+    "assetSlug": "axolotl",
+    "fileName": "axolotl.png",
+    "suggestedPath": "assets/pixel/axolotl.png",
+    "exists": true
+  },
+  "ani_ex_poisondart": {
+    "assetSlug": "poisondart",
+    "fileName": "poisondart.png",
+    "suggestedPath": "assets/pixel/poisondart.png",
+    "exists": true
+  },
+  "ani_ex_redtreefrog": {
+    "assetSlug": "redtreefrog",
+    "fileName": "redtreefrog.png",
+    "suggestedPath": "assets/pixel/redtreefrog.png",
+    "exists": true
+  },
+  "ani_ex_firebellied": {
+    "assetSlug": "firebellied",
+    "fileName": "firebellied.png",
+    "suggestedPath": "assets/pixel/firebellied.png",
+    "exists": true
+  },
+  "ani_giant_salamander": {
+    "assetSlug": "giant_salamander",
+    "fileName": "giant_salamander.png",
+    "suggestedPath": "assets/pixel/giant_salamander.png",
+    "exists": true
+  },
+  "ani_ex_hellbender": {
+    "assetSlug": "hellbender",
+    "fileName": "hellbender.png",
+    "suggestedPath": "assets/pixel/hellbender.png",
+    "exists": true
+  },
+  "ani_ex_stick": {
+    "assetSlug": "stick_insect_group",
+    "fileName": "stick_insect_group.png",
+    "suggestedPath": "assets/pixel/stick_insect_group.png",
+    "exists": true
+  },
+  "ani_ex_leaf": {
+    "assetSlug": "leaf",
+    "fileName": "leaf.png",
+    "suggestedPath": "assets/pixel/leaf.png",
+    "exists": true
+  },
+  "ani_goliath_beetle": {
+    "assetSlug": "goliath_beetle",
+    "fileName": "goliath_beetle.png",
+    "suggestedPath": "assets/pixel/goliath_beetle.png",
+    "exists": true
+  },
+  "ani_ex_mantis": {
+    "assetSlug": "mantis",
+    "fileName": "mantis.png",
+    "suggestedPath": "assets/pixel/mantis.png",
+    "exists": true
+  },
+  "ani_ex_antcolony": {
+    "assetSlug": "antcolony",
+    "fileName": "antcolony.png",
+    "suggestedPath": "assets/pixel/antcolony.png",
+    "exists": true
+  },
+  "ani_ex_hissing": {
+    "assetSlug": "hissing",
+    "fileName": "hissing.png",
+    "suggestedPath": "assets/pixel/hissing.png",
+    "exists": true
+  },
+  "ani_ex_tarantula": {
+    "assetSlug": "tarantula",
+    "fileName": "tarantula.png",
+    "suggestedPath": "assets/pixel/tarantula.png",
+    "exists": true
+  },
+  "ani_ex_scorpion": {
+    "assetSlug": "scorpion",
+    "fileName": "scorpion.png",
+    "suggestedPath": "assets/pixel/scorpion.png",
+    "exists": true
+  },
+  "ani_goliath_birdeater": {
+    "assetSlug": "goliath_birdeater",
+    "fileName": "goliath_birdeater.png",
+    "suggestedPath": "assets/pixel/goliath_birdeater.png",
+    "exists": true
+  },
+  "ani_giant_african_snail": {
+    "assetSlug": "giant_african_snail",
+    "fileName": "giant_african_snail.png",
+    "suggestedPath": "assets/pixel/giant_african_snail.png",
+    "exists": true
+  },
+  "ani_ex_monarch": {
+    "assetSlug": "monarch",
+    "fileName": "monarch.png",
+    "suggestedPath": "assets/pixel/monarch.png",
+    "exists": true
+  },
+  "ani_ex_morpho": {
+    "assetSlug": "morpho",
+    "fileName": "morpho.png",
+    "suggestedPath": "assets/pixel/morpho.png",
+    "exists": true
+  },
+  "ani_ex_owlbutterfly": {
+    "assetSlug": "owlbutterfly",
+    "fileName": "owlbutterfly.png",
+    "suggestedPath": "assets/pixel/owlbutterfly.png",
+    "exists": true
+  }
+}

@@ -1,0 +1,4009 @@
+{
+  "name": "VS-0 pixel asset pack",
+  "version": 1,
+  "generated_with": "Pixelbolt (local plugin: pixel_inspect / pixel_patch / pixel_render)",
+  "style": "Original cozy natural-observation pixel art; forest green, warm brown/paper, amber, lake blue accents; unified dark (#2a2723) outline; transparent background; no official/third-party assets.",
+  "render_scale": "1x source pixels: batch1/2 32x32 animals & buildings, 24x24 UI icons; batch3 32x32 animals, buildings & UI icons (display with image-rendering: pixelated)",
+  "palette": {
+    "outline": "#2a2723",
+    "forest_green": [
+      "#2f6b4f",
+      "#4c9a5f",
+      "#8cc46a",
+      "#c9e29a"
+    ],
+    "warm_wood_paper": [
+      "#6b4226",
+      "#9a6238",
+      "#c98f55",
+      "#e9c08b",
+      "#f4e5c6",
+      "#fff9ec"
+    ],
+    "amber": [
+      "#d98a2b",
+      "#f5b942",
+      "#ffe39a"
+    ],
+    "lake_blue": [
+      "#2f6f8f",
+      "#4d9fbd",
+      "#8fd3d8",
+      "#d9f3ee"
+    ],
+    "accents": {
+      "coral": [
+        "#c8553d",
+        "#ea8b6c"
+      ],
+      "purple": [
+        "#8a5da8",
+        "#c495d3"
+      ],
+      "stone": [
+        "#8a8578",
+        "#b8b2a2"
+      ]
+    },
+    "extensions_batch3": {
+      "pink": [
+        "#d96b8b",
+        "#f8a9b8"
+      ],
+      "white": [
+        "#ffffff"
+      ],
+      "deep_teal": [
+        "#24495c"
+      ],
+      "bright_teal": [
+        "#6ba3bd"
+      ],
+      "terracotta": [
+        "#7a4a2f",
+        "#b36a4a"
+      ],
+      "bright_orange": [
+        "#f08a3c"
+      ],
+      "note": "Batch3 沿用同一套 outline/forest_green/warm_wood_paper/amber/lake_blue/coral/purple/stone 主色，仅按物种/图标需要补充上述点缀色；旧 39 个资产与 palette 定义保持不变。"
+    },
+    "ui_icon_semantic_colors": {
+      "amber_dark": "#9a6410",
+      "amber_weather": "#a86412",
+      "climb_green": "#4f7a2a",
+      "bamboo_green": "#2f745d",
+      "water_blue": "#356f8c",
+      "hide_brown": "#9a5b1d",
+      "empty_tan": "#8a6d4a",
+      "path_grey": "#7a6a55",
+      "coral_dark": "#a33a2b",
+      "note": "UI 多尺寸图标采用以上深色语义色，单色透明像素线条，与 UI 纸感底色对比≥4.5:1。"
+    }
+  },
+  "counts": {
+    "total_root_assets": 223,
+    "animals": 146,
+    "buildings": 47,
+    "legacy_icons": 24,
+    "ui_icon_symbols": 51,
+    "ui_icon_files": 153,
+    "patterns": 10,
+    "badges": 4,
+    "pattern_files": 14,
+    "total_png_files": 390,
+    "by_batch": {
+      "batch1": 20,
+      "batch2": 19,
+      "batch3": 32,
+      "batch4": 146,
+      "batch5": 6
+    },
+    "by_category_root": {
+      "animal": 146,
+      "building": 47,
+      "icon": 24,
+      "decoration": 6
+    }
+  },
+  "assets": [
+    {
+      "file": "alpaca.png",
+      "source": "src/alpaca.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "animal",
+      "purpose": "羊驼（小栖地动物）",
+      "transparent": true,
+      "recipe_name": "alpaca",
+      "recipe_frames": 1
+    },
+    {
+      "file": "guppy_group.png",
+      "source": "src/guppy_group.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "animal",
+      "purpose": "孔雀鱼群（淡水群缸动物）",
+      "transparent": true,
+      "recipe_name": "guppy_group",
+      "recipe_frames": 1
+    },
+    {
+      "file": "stick_insect_group.png",
+      "source": "src/stick_insect_group.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "animal",
+      "purpose": "竹节虫群（昆虫展箱动物）",
+      "transparent": true,
+      "recipe_name": "stick_insect_group",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_hab_small.png",
+      "source": "src/bld_hab_small.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "building",
+      "purpose": "小栖地建筑",
+      "transparent": true,
+      "recipe_name": "bld_hab_small",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_hab_medium.png",
+      "source": "src/bld_hab_medium.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "building",
+      "purpose": "中栖地建筑",
+      "transparent": true,
+      "recipe_name": "bld_hab_medium",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_aq_fw_school.png",
+      "source": "src/bld_aq_fw_school.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "building",
+      "purpose": "淡水群缸水族箱",
+      "transparent": true,
+      "recipe_name": "bld_aq_fw_school",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_ex_insect.png",
+      "source": "src/bld_ex_insect.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "building",
+      "purpose": "昆虫展箱/昆虫馆",
+      "transparent": true,
+      "recipe_name": "bld_ex_insect",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_snack.png",
+      "source": "src/bld_snack.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "building",
+      "purpose": "餐饮摊位",
+      "transparent": true,
+      "recipe_name": "bld_snack",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_restroom.png",
+      "source": "src/bld_restroom.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "building",
+      "purpose": "洗手间",
+      "transparent": true,
+      "recipe_name": "bld_restroom",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_shade.png",
+      "source": "src/bld_shade.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "building",
+      "purpose": "遮阳棚/休息廊架",
+      "transparent": true,
+      "recipe_name": "bld_shade",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_flowerbed.png",
+      "source": "src/bld_flowerbed.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "building",
+      "purpose": "花坛景观",
+      "transparent": true,
+      "recipe_name": "bld_flowerbed",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_avenue.png",
+      "source": "src/bld_avenue.json",
+      "width": 32,
+      "height": 32,
+      "batch": 1,
+      "category": "building",
+      "purpose": "林荫路/道路格",
+      "transparent": true,
+      "recipe_name": "bld_avenue",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_cash.png",
+      "source": "src/icon_cash.json",
+      "width": 24,
+      "height": 24,
+      "batch": 1,
+      "category": "icon",
+      "purpose": "现金/金币图标",
+      "transparent": true,
+      "recipe_name": "icon_cash",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_guest.png",
+      "source": "src/icon_guest.json",
+      "width": 24,
+      "height": 24,
+      "batch": 1,
+      "category": "icon",
+      "purpose": "游客图标",
+      "transparent": true,
+      "recipe_name": "icon_guest",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_rep.png",
+      "source": "src/icon_rep.json",
+      "width": 24,
+      "height": 24,
+      "batch": 1,
+      "category": "icon",
+      "purpose": "口碑/声望图标",
+      "transparent": true,
+      "recipe_name": "icon_rep",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_welfare.png",
+      "source": "src/icon_welfare.json",
+      "width": 24,
+      "height": 24,
+      "batch": 1,
+      "category": "icon",
+      "purpose": "福利/爱心图标",
+      "transparent": true,
+      "recipe_name": "icon_welfare",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_leaf.png",
+      "source": "src/icon_leaf.json",
+      "width": 24,
+      "height": 24,
+      "batch": 1,
+      "category": "icon",
+      "purpose": "保育点 CP/叶子图标",
+      "transparent": true,
+      "recipe_name": "icon_leaf",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_warning.png",
+      "source": "src/icon_warning.json",
+      "width": 24,
+      "height": 24,
+      "batch": 1,
+      "category": "icon",
+      "purpose": "预警提示图标",
+      "transparent": true,
+      "recipe_name": "icon_warning",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_ticket.png",
+      "source": "src/icon_ticket.json",
+      "width": 24,
+      "height": 24,
+      "batch": 1,
+      "category": "icon",
+      "purpose": "门票图标",
+      "transparent": true,
+      "recipe_name": "icon_ticket",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_time.png",
+      "source": "src/icon_time.json",
+      "width": 24,
+      "height": 24,
+      "batch": 1,
+      "category": "icon",
+      "purpose": "营业时间/时钟图标",
+      "transparent": true,
+      "recipe_name": "icon_time",
+      "recipe_frames": 1
+    },
+    {
+      "file": "red_panda.png",
+      "source": "src/red_panda.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "animal",
+      "purpose": "小熊猫（扩展动物）",
+      "transparent": true,
+      "recipe_name": "red_panda",
+      "recipe_frames": 1
+    },
+    {
+      "file": "lion.png",
+      "source": "src/lion.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "animal",
+      "purpose": "狮子（扩展动物）",
+      "transparent": true,
+      "recipe_name": "lion",
+      "recipe_frames": 1
+    },
+    {
+      "file": "reefshark.png",
+      "source": "src/reefshark.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "animal",
+      "purpose": "礁鲨（海洋动物）",
+      "transparent": true,
+      "recipe_name": "reefshark",
+      "recipe_frames": 1
+    },
+    {
+      "file": "chinese_sturgeon.png",
+      "source": "src/chinese_sturgeon.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "animal",
+      "purpose": "中华鲟（珍稀鱼类）",
+      "transparent": true,
+      "recipe_name": "chinese_sturgeon",
+      "recipe_frames": 1
+    },
+    {
+      "file": "budgerigar.png",
+      "source": "src/budgerigar.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "animal",
+      "purpose": "虎皮鹦鹉（鸟舍动物）",
+      "transparent": true,
+      "recipe_name": "budgerigar",
+      "recipe_frames": 1
+    },
+    {
+      "file": "ibis.png",
+      "source": "src/ibis.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "animal",
+      "purpose": "朱鹮（湿地鸟舍动物）",
+      "transparent": true,
+      "recipe_name": "ibis",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_hab_large.png",
+      "source": "src/bld_hab_large.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "大型栖地建筑",
+      "transparent": true,
+      "recipe_name": "bld_hab_large",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_tropical.png",
+      "source": "src/bld_tropical.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "热带温室/热带馆",
+      "transparent": true,
+      "recipe_name": "bld_tropical",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_pool_large.png",
+      "source": "src/bld_pool_large.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "大型水池/泳池展区",
+      "transparent": true,
+      "recipe_name": "bld_pool_large",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_cold_house.png",
+      "source": "src/bld_cold_house.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "寒冷馆/低温展区",
+      "transparent": true,
+      "recipe_name": "bld_cold_house",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_av_walk.png",
+      "source": "src/bld_av_walk.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "鸟舍步道/步入式鸟舍",
+      "transparent": true,
+      "recipe_name": "bld_av_walk",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_aviary_wetland.png",
+      "source": "src/bld_aviary_wetland.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "湿地鸟舍",
+      "transparent": true,
+      "recipe_name": "bld_aviary_wetland",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_aq_reef.png",
+      "source": "src/bld_aq_reef.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "珊瑚礁水族馆",
+      "transparent": true,
+      "recipe_name": "bld_aq_reef",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_science.png",
+      "source": "src/bld_science.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "科研中心/实验室",
+      "transparent": true,
+      "recipe_name": "bld_science",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_quarantine.png",
+      "source": "src/bld_quarantine.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "隔离检疫区",
+      "transparent": true,
+      "recipe_name": "bld_quarantine",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_conservation_center.png",
+      "source": "src/bld_conservation_center.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "保育中心",
+      "transparent": true,
+      "recipe_name": "bld_conservation_center",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_vetclinic.png",
+      "source": "src/bld_vetclinic.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "兽医诊所",
+      "transparent": true,
+      "recipe_name": "bld_vetclinic",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_gift.png",
+      "source": "src/bld_gift.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "纪念品商店",
+      "transparent": true,
+      "recipe_name": "bld_gift",
+      "recipe_frames": 1
+    },
+    {
+      "file": "bld_diet_kitchen.png",
+      "source": "src/bld_diet_kitchen.json",
+      "width": 32,
+      "height": 32,
+      "batch": 2,
+      "category": "building",
+      "purpose": "饲料厨房/配餐间",
+      "transparent": true,
+      "recipe_name": "bld_diet_kitchen",
+      "recipe_frames": 1
+    },
+    {
+      "file": "otter.png",
+      "source": "src/otter.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "animal",
+      "purpose": "亚洲小爪水獭（ani_asian_otter；P/PL 半水栖，T2）",
+      "transparent": true,
+      "recipe_name": "otter",
+      "recipe_frames": 1,
+      "final_ref": "ani_asian_otter"
+    },
+    {
+      "file": "flamingo.png",
+      "source": "src/flamingo.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "animal",
+      "purpose": "火烈鸟（ani_flamingo；P/PL 水景群居拍照明星，T2）",
+      "transparent": true,
+      "recipe_name": "flamingo",
+      "recipe_frames": 1,
+      "final_ref": "ani_flamingo"
+    },
+    {
+      "file": "giraffe.png",
+      "source": "src/giraffe.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "animal",
+      "purpose": "长颈鹿（ani_giraffe；L 地标型大型食草，T3）",
+      "transparent": true,
+      "recipe_name": "giraffe",
+      "recipe_frames": 1,
+      "final_ref": "ani_giraffe"
+    },
+    {
+      "file": "zebra.png",
+      "source": "src/zebra.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "animal",
+      "purpose": "平原斑马（ani_plains_zebra；M/L 非洲草原群居，T2）",
+      "transparent": true,
+      "recipe_name": "zebra",
+      "recipe_frames": 1,
+      "final_ref": "ani_plains_zebra"
+    },
+    {
+      "file": "penguin.png",
+      "source": "src/penguin.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "animal",
+      "purpose": "非洲企鹅（ani_penguin；P/C 寒带水族明星，T2）",
+      "transparent": true,
+      "recipe_name": "penguin",
+      "recipe_frames": 1,
+      "final_ref": "ani_penguin"
+    },
+    {
+      "file": "seaturtle.png",
+      "source": "src/seaturtle.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "animal",
+      "purpose": "绿海龟（ani_aq_seaturtle；海龟康复池旗舰，Rep≥64 且 Day≥12 + bld_aq_turtle；不可出售）",
+      "transparent": true,
+      "recipe_name": "seaturtle",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_seaturtle"
+    },
+    {
+      "file": "jellyfish.png",
+      "source": "src/jellyfish.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "animal",
+      "purpose": "海月水母（ani_aq_jellyfish；水母浮游缸，初始需 bld_aq_jelly）",
+      "transparent": true,
+      "recipe_name": "jellyfish",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_jellyfish"
+    },
+    {
+      "file": "chameleon.png",
+      "source": "src/chameleon.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "animal",
+      "purpose": "高冠变色龙（ani_ex_chameleon；爬行动物展箱）",
+      "transparent": true,
+      "recipe_name": "chameleon",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_chameleon"
+    },
+    {
+      "file": "monarch.png",
+      "source": "src/monarch.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "animal",
+      "purpose": "帝王蝶（ani_ex_monarch；蝴蝶温室）",
+      "transparent": true,
+      "recipe_name": "monarch",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_monarch"
+    },
+    {
+      "file": "capybara.png",
+      "source": "src/capybara.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "animal",
+      "purpose": "水豚（ani_capybara；温和半水生混养胶水，T1）",
+      "transparent": true,
+      "recipe_name": "capybara",
+      "recipe_frames": 1,
+      "final_ref": "ani_capybara"
+    },
+    {
+      "file": "bld_pool.png",
+      "source": "src/bld_pool.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "building",
+      "purpose": "水栖池（bld_pool；3×3 栖地，Rep≥45 或 Day≥3）",
+      "transparent": true,
+      "recipe_name": "bld_pool",
+      "recipe_frames": 1,
+      "final_ref": "bld_pool"
+    },
+    {
+      "file": "bld_rare_nursery.png",
+      "source": "src/bld_rare_nursery.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "building",
+      "purpose": "育幼室（bld_rare_nursery；1×1 功能设施，需保育合作中心 Lv1）",
+      "transparent": true,
+      "recipe_name": "bld_rare_nursery",
+      "recipe_frames": 1,
+      "final_ref": "bld_rare_nursery"
+    },
+    {
+      "file": "bld_ex_butterfly.png",
+      "source": "src/bld_ex_butterfly.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "building",
+      "purpose": "蝴蝶温室（bld_ex_butterfly；4×4 小型展示，Rep≥50 且 Day≥8）",
+      "transparent": true,
+      "recipe_name": "bld_ex_butterfly",
+      "recipe_frames": 1,
+      "final_ref": "bld_ex_butterfly"
+    },
+    {
+      "file": "bld_aq_jelly.png",
+      "source": "src/bld_aq_jelly.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "building",
+      "purpose": "水母浮游缸（bld_aq_jelly；2×2 水族馆，Rep≥38 或 Day≥4）",
+      "transparent": true,
+      "recipe_name": "bld_aq_jelly",
+      "recipe_frames": 1,
+      "final_ref": "bld_aq_jelly"
+    },
+    {
+      "file": "bld_aq_turtle.png",
+      "source": "src/bld_aq_turtle.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "building",
+      "purpose": "海龟康复池（bld_aq_turtle；4×4 水族馆，Rep≥55 且 Day≥9）",
+      "transparent": true,
+      "recipe_name": "bld_aq_turtle",
+      "recipe_frames": 1,
+      "final_ref": "bld_aq_turtle"
+    },
+    {
+      "file": "bld_ex_terrarium.png",
+      "source": "src/bld_ex_terrarium.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "building",
+      "purpose": "爬行动物展箱（bld_ex_terrarium；2×1 小型展示，初始）",
+      "transparent": true,
+      "recipe_name": "bld_ex_terrarium",
+      "recipe_frames": 1,
+      "final_ref": "bld_ex_terrarium"
+    },
+    {
+      "file": "icon_care.png",
+      "source": "src/icon_care.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "照护（A3 照护入口 / P09 照护）",
+      "transparent": true,
+      "recipe_name": "icon_care",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_feed.png",
+      "source": "src/icon_feed.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "补料（A3 照护与档案 / 补料喂食）",
+      "transparent": true,
+      "recipe_name": "icon_feed",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_photo.png",
+      "source": "src/icon_photo.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "拍照（A3 拍照 / P14 拍照玩法）",
+      "transparent": true,
+      "recipe_name": "icon_photo",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_codex.png",
+      "source": "src/icon_codex.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "图鉴（动物图鉴 / 档案入口）",
+      "transparent": true,
+      "recipe_name": "icon_codex",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_rotate.png",
+      "source": "src/icon_rotate.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "旋转（A3 布置工具·旋转）",
+      "transparent": true,
+      "recipe_name": "icon_rotate",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_swap.png",
+      "source": "src/icon_swap.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "换位（A3 布置工具·换位）",
+      "transparent": true,
+      "recipe_name": "icon_swap",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_remove.png",
+      "source": "src/icon_remove.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "撤下（A3 布置工具·撤下）",
+      "transparent": true,
+      "recipe_name": "icon_remove",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_undo.png",
+      "source": "src/icon_undo.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "还原（A3 布置工具·还原）",
+      "transparent": true,
+      "recipe_name": "icon_undo",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_park.png",
+      "source": "src/icon_park.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "园区（底部导航·园区）",
+      "transparent": true,
+      "recipe_name": "icon_park",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_animal.png",
+      "source": "src/icon_animal.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "动物（底部导航·动物列表）",
+      "transparent": true,
+      "recipe_name": "icon_animal",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_market.png",
+      "source": "src/icon_market.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "市场（底部导航·市场/商店）",
+      "transparent": true,
+      "recipe_name": "icon_market",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_overview.png",
+      "source": "src/icon_overview.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "经营总览（底部导航·经营总览）",
+      "transparent": true,
+      "recipe_name": "icon_overview",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_more.png",
+      "source": "src/icon_more.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "更多（底部导航·更多）",
+      "transparent": true,
+      "recipe_name": "icon_more",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_metrics.png",
+      "source": "src/icon_metrics.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "指标（HUD·更多指标）",
+      "transparent": true,
+      "recipe_name": "icon_metrics",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_pause.png",
+      "source": "src/icon_pause.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "暂停（HUD 倍速·暂停）",
+      "transparent": true,
+      "recipe_name": "icon_pause",
+      "recipe_frames": 1
+    },
+    {
+      "file": "icon_speed.png",
+      "source": "src/icon_speed.json",
+      "width": 32,
+      "height": 32,
+      "batch": 3,
+      "category": "icon",
+      "purpose": "倍速（HUD 倍速/加速）",
+      "transparent": true,
+      "recipe_name": "icon_speed",
+      "recipe_frames": 1
+    },
+    {
+      "file": "lemur.png",
+      "source": "src/lemur.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "环尾狐猴（ani_lemur）",
+      "transparent": true,
+      "recipe_name": "lemur",
+      "recipe_frames": 1,
+      "final_ref": "ani_lemur"
+    },
+    {
+      "file": "elephant.png",
+      "source": "src/elephant.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "亚洲象（ani_elephant）",
+      "transparent": true,
+      "recipe_name": "elephant",
+      "recipe_frames": 1,
+      "final_ref": "ani_elephant"
+    },
+    {
+      "file": "tiger.png",
+      "source": "src/tiger.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "孟加拉虎（ani_tiger）",
+      "transparent": true,
+      "recipe_name": "tiger",
+      "recipe_frames": 1,
+      "final_ref": "ani_tiger"
+    },
+    {
+      "file": "koala.png",
+      "source": "src/koala.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "考拉（ani_koala）",
+      "transparent": true,
+      "recipe_name": "koala",
+      "recipe_frames": 1,
+      "final_ref": "ani_koala"
+    },
+    {
+      "file": "leopard.png",
+      "source": "src/leopard.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "花豹（ani_leopard）",
+      "transparent": true,
+      "recipe_name": "leopard",
+      "recipe_frames": 1,
+      "final_ref": "ani_leopard"
+    },
+    {
+      "file": "cheetah.png",
+      "source": "src/cheetah.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "猎豹（ani_cheetah）",
+      "transparent": true,
+      "recipe_name": "cheetah",
+      "recipe_frames": 1,
+      "final_ref": "ani_cheetah"
+    },
+    {
+      "file": "gorilla.png",
+      "source": "src/gorilla.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "西部低地大猩猩（ani_gorilla）",
+      "transparent": true,
+      "recipe_name": "gorilla",
+      "recipe_frames": 1,
+      "final_ref": "ani_gorilla"
+    },
+    {
+      "file": "chimpanzee.png",
+      "source": "src/chimpanzee.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "黑猩猩（ani_chimpanzee）",
+      "transparent": true,
+      "recipe_name": "chimpanzee",
+      "recipe_frames": 1,
+      "final_ref": "ani_chimpanzee"
+    },
+    {
+      "file": "orangutan.png",
+      "source": "src/orangutan.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "婆罗洲红毛猩猩（ani_orangutan）",
+      "transparent": true,
+      "recipe_name": "orangutan",
+      "recipe_frames": 1,
+      "final_ref": "ani_orangutan"
+    },
+    {
+      "file": "white_rhino.png",
+      "source": "src/white_rhino.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "白犀（ani_white_rhino）",
+      "transparent": true,
+      "recipe_name": "white_rhino",
+      "recipe_frames": 1,
+      "final_ref": "ani_white_rhino"
+    },
+    {
+      "file": "indian_rhino.png",
+      "source": "src/indian_rhino.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "印度犀（ani_indian_rhino）",
+      "transparent": true,
+      "recipe_name": "indian_rhino",
+      "recipe_frames": 1,
+      "final_ref": "ani_indian_rhino"
+    },
+    {
+      "file": "american_bison.png",
+      "source": "src/american_bison.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "美洲野牛（ani_american_bison）",
+      "transparent": true,
+      "recipe_name": "american_bison",
+      "recipe_frames": 1,
+      "final_ref": "ani_american_bison"
+    },
+    {
+      "file": "brown_bear.png",
+      "source": "src/brown_bear.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "棕熊（ani_brown_bear）",
+      "transparent": true,
+      "recipe_name": "brown_bear",
+      "recipe_frames": 1,
+      "final_ref": "ani_brown_bear"
+    },
+    {
+      "file": "gray_wolf.png",
+      "source": "src/gray_wolf.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "灰狼（ani_gray_wolf）",
+      "transparent": true,
+      "recipe_name": "gray_wolf",
+      "recipe_frames": 1,
+      "final_ref": "ani_gray_wolf"
+    },
+    {
+      "file": "meerkat.png",
+      "source": "src/meerkat.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "狐獴（ani_meerkat）",
+      "transparent": true,
+      "recipe_name": "meerkat",
+      "recipe_frames": 1,
+      "final_ref": "ani_meerkat"
+    },
+    {
+      "file": "giant_panda.png",
+      "source": "src/giant_panda.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "大熊猫（ani_giant_panda）",
+      "transparent": true,
+      "recipe_name": "giant_panda",
+      "recipe_frames": 1,
+      "final_ref": "ani_giant_panda"
+    },
+    {
+      "file": "okapi.png",
+      "source": "src/okapi.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "㺢㹢狓（ani_okapi）",
+      "transparent": true,
+      "recipe_name": "okapi",
+      "recipe_frames": 1,
+      "final_ref": "ani_okapi"
+    },
+    {
+      "file": "red_kangaroo.png",
+      "source": "src/red_kangaroo.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "红大袋鼠（ani_red_kangaroo）",
+      "transparent": true,
+      "recipe_name": "red_kangaroo",
+      "recipe_frames": 1,
+      "final_ref": "ani_red_kangaroo"
+    },
+    {
+      "file": "bactrian_camel.png",
+      "source": "src/bactrian_camel.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "双峰驼（ani_bactrian_camel）",
+      "transparent": true,
+      "recipe_name": "bactrian_camel",
+      "recipe_frames": 1,
+      "final_ref": "ani_bactrian_camel"
+    },
+    {
+      "file": "hippo.png",
+      "source": "src/hippo.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "河马（ani_hippo）",
+      "transparent": true,
+      "recipe_name": "hippo",
+      "recipe_frames": 1,
+      "final_ref": "ani_hippo"
+    },
+    {
+      "file": "sea_lion.png",
+      "source": "src/sea_lion.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "加州海狮（ani_sea_lion）",
+      "transparent": true,
+      "recipe_name": "sea_lion",
+      "recipe_frames": 1,
+      "final_ref": "ani_sea_lion"
+    },
+    {
+      "file": "harbor_seal.png",
+      "source": "src/harbor_seal.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "港海豹（ani_harbor_seal）",
+      "transparent": true,
+      "recipe_name": "harbor_seal",
+      "recipe_frames": 1,
+      "final_ref": "ani_harbor_seal"
+    },
+    {
+      "file": "walrus.png",
+      "source": "src/walrus.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "海象（ani_walrus）",
+      "transparent": true,
+      "recipe_name": "walrus",
+      "recipe_frames": 1,
+      "final_ref": "ani_walrus"
+    },
+    {
+      "file": "polar_bear.png",
+      "source": "src/polar_bear.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "北极熊（ani_polar_bear）",
+      "transparent": true,
+      "recipe_name": "polar_bear",
+      "recipe_frames": 1,
+      "final_ref": "ani_polar_bear"
+    },
+    {
+      "file": "platypus.png",
+      "source": "src/platypus.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "鸭嘴兽（ani_platypus）",
+      "transparent": true,
+      "recipe_name": "platypus",
+      "recipe_frames": 1,
+      "final_ref": "ani_platypus"
+    },
+    {
+      "file": "malayan_tapir.png",
+      "source": "src/malayan_tapir.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "马来貘（ani_malayan_tapir）",
+      "transparent": true,
+      "recipe_name": "malayan_tapir",
+      "recipe_frames": 1,
+      "final_ref": "ani_malayan_tapir"
+    },
+    {
+      "file": "giant_otter.png",
+      "source": "src/giant_otter.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "巨獭（ani_giant_otter）",
+      "transparent": true,
+      "recipe_name": "giant_otter",
+      "recipe_frames": 1,
+      "final_ref": "ani_giant_otter"
+    },
+    {
+      "file": "african_elephant.png",
+      "source": "src/african_elephant.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "非洲草原象（ani_african_elephant）",
+      "transparent": true,
+      "recipe_name": "african_elephant",
+      "recipe_frames": 1,
+      "final_ref": "ani_african_elephant"
+    },
+    {
+      "file": "black_rhino.png",
+      "source": "src/black_rhino.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "黑犀（ani_black_rhino）",
+      "transparent": true,
+      "recipe_name": "black_rhino",
+      "recipe_frames": 1,
+      "final_ref": "ani_black_rhino"
+    },
+    {
+      "file": "european_bison.png",
+      "source": "src/european_bison.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "欧洲野牛（ani_european_bison）",
+      "transparent": true,
+      "recipe_name": "european_bison",
+      "recipe_frames": 1,
+      "final_ref": "ani_european_bison"
+    },
+    {
+      "file": "blue_wildebeest.png",
+      "source": "src/blue_wildebeest.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "蓝角马（ani_blue_wildebeest）",
+      "transparent": true,
+      "recipe_name": "blue_wildebeest",
+      "recipe_frames": 1,
+      "final_ref": "ani_blue_wildebeest"
+    },
+    {
+      "file": "common_warthog.png",
+      "source": "src/common_warthog.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "疣猪（ani_common_warthog）",
+      "transparent": true,
+      "recipe_name": "common_warthog",
+      "recipe_frames": 1,
+      "final_ref": "ani_common_warthog"
+    },
+    {
+      "file": "gemsbok.png",
+      "source": "src/gemsbok.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "南非剑羚（ani_gemsbok）",
+      "transparent": true,
+      "recipe_name": "gemsbok",
+      "recipe_frames": 1,
+      "final_ref": "ani_gemsbok"
+    },
+    {
+      "file": "sable_antelope.png",
+      "source": "src/sable_antelope.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "黑马羚（ani_sable_antelope）",
+      "transparent": true,
+      "recipe_name": "sable_antelope",
+      "recipe_frames": 1,
+      "final_ref": "ani_sable_antelope"
+    },
+    {
+      "file": "red_deer.png",
+      "source": "src/red_deer.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "欧洲马鹿（ani_red_deer）",
+      "transparent": true,
+      "recipe_name": "red_deer",
+      "recipe_frames": 1,
+      "final_ref": "ani_red_deer"
+    },
+    {
+      "file": "spotted_hyena.png",
+      "source": "src/spotted_hyena.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "斑鬣狗（ani_spotted_hyena）",
+      "transparent": true,
+      "recipe_name": "spotted_hyena",
+      "recipe_frames": 1,
+      "final_ref": "ani_spotted_hyena"
+    },
+    {
+      "file": "african_wild_dog.png",
+      "source": "src/african_wild_dog.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "非洲野犬（ani_african_wild_dog）",
+      "transparent": true,
+      "recipe_name": "african_wild_dog",
+      "recipe_frames": 1,
+      "final_ref": "ani_african_wild_dog"
+    },
+    {
+      "file": "moose.png",
+      "source": "src/moose.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "驼鹿（ani_moose）",
+      "transparent": true,
+      "recipe_name": "moose",
+      "recipe_frames": 1,
+      "final_ref": "ani_moose"
+    },
+    {
+      "file": "wild_boar.png",
+      "source": "src/wild_boar.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "野猪（ani_wild_boar）",
+      "transparent": true,
+      "recipe_name": "wild_boar",
+      "recipe_frames": 1,
+      "final_ref": "ani_wild_boar"
+    },
+    {
+      "file": "ostrich.png",
+      "source": "src/ostrich.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "非洲鸵鸟（ani_ostrich）",
+      "transparent": true,
+      "recipe_name": "ostrich",
+      "recipe_frames": 1,
+      "final_ref": "ani_ostrich"
+    },
+    {
+      "file": "emu.png",
+      "source": "src/emu.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "鸸鹋（ani_emu）",
+      "transparent": true,
+      "recipe_name": "emu",
+      "recipe_frames": 1,
+      "final_ref": "ani_emu"
+    },
+    {
+      "file": "cassowary.png",
+      "source": "src/cassowary.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "南方鹤鸵（ani_cassowary）",
+      "transparent": true,
+      "recipe_name": "cassowary",
+      "recipe_frames": 1,
+      "final_ref": "ani_cassowary"
+    },
+    {
+      "file": "kiwi.png",
+      "source": "src/kiwi.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "北岛褐几维鸟（ani_kiwi）",
+      "transparent": true,
+      "recipe_name": "kiwi",
+      "recipe_frames": 1,
+      "final_ref": "ani_kiwi"
+    },
+    {
+      "file": "tortoise.png",
+      "source": "src/tortoise.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "象龟（加拉帕戈斯象龟）（ani_tortoise）",
+      "transparent": true,
+      "recipe_name": "tortoise",
+      "recipe_frames": 1,
+      "final_ref": "ani_tortoise"
+    },
+    {
+      "file": "komodo_dragon.png",
+      "source": "src/komodo_dragon.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "科莫多巨蜥（ani_komodo_dragon）",
+      "transparent": true,
+      "recipe_name": "komodo_dragon",
+      "recipe_frames": 1,
+      "final_ref": "ani_komodo_dragon"
+    },
+    {
+      "file": "galapagos_land_iguana.png",
+      "source": "src/galapagos_land_iguana.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "加拉帕戈斯陆鬣蜥（ani_galapagos_land_iguana）",
+      "transparent": true,
+      "recipe_name": "galapagos_land_iguana",
+      "recipe_frames": 1,
+      "final_ref": "ani_galapagos_land_iguana"
+    },
+    {
+      "file": "rhinoceros_iguana.png",
+      "source": "src/rhinoceros_iguana.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "犀牛鬣蜥（ani_rhinoceros_iguana）",
+      "transparent": true,
+      "recipe_name": "rhinoceros_iguana",
+      "recipe_frames": 1,
+      "final_ref": "ani_rhinoceros_iguana"
+    },
+    {
+      "file": "nile_crocodile.png",
+      "source": "src/nile_crocodile.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "尼罗鳄（ani_nile_crocodile）",
+      "transparent": true,
+      "recipe_name": "nile_crocodile",
+      "recipe_frames": 1,
+      "final_ref": "ani_nile_crocodile"
+    },
+    {
+      "file": "saltwater_crocodile.png",
+      "source": "src/saltwater_crocodile.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "湾鳄（ani_saltwater_crocodile）",
+      "transparent": true,
+      "recipe_name": "saltwater_crocodile",
+      "recipe_frames": 1,
+      "final_ref": "ani_saltwater_crocodile"
+    },
+    {
+      "file": "gharial.png",
+      "source": "src/gharial.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "恒河鳄（ani_gharial）",
+      "transparent": true,
+      "recipe_name": "gharial",
+      "recipe_frames": 1,
+      "final_ref": "ani_gharial"
+    },
+    {
+      "file": "green_anaconda.png",
+      "source": "src/green_anaconda.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "绿水蚺（ani_green_anaconda）",
+      "transparent": true,
+      "recipe_name": "green_anaconda",
+      "recipe_frames": 1,
+      "final_ref": "ani_green_anaconda"
+    },
+    {
+      "file": "golden_monkey.png",
+      "source": "src/golden_monkey.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "川金丝猴（ani_golden_monkey）",
+      "transparent": true,
+      "recipe_name": "golden_monkey",
+      "recipe_frames": 1,
+      "final_ref": "ani_golden_monkey"
+    },
+    {
+      "file": "snow_leopard.png",
+      "source": "src/snow_leopard.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "雪豹（ani_snow_leopard）",
+      "transparent": true,
+      "recipe_name": "snow_leopard",
+      "recipe_frames": 1,
+      "final_ref": "ani_snow_leopard"
+    },
+    {
+      "file": "chinese_pangolin.png",
+      "source": "src/chinese_pangolin.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "中华穿山甲（ani_chinese_pangolin）",
+      "transparent": true,
+      "recipe_name": "chinese_pangolin",
+      "recipe_frames": 1,
+      "final_ref": "ani_chinese_pangolin"
+    },
+    {
+      "file": "przewalski_horse.png",
+      "source": "src/przewalski_horse.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "普氏野马（ani_przewalski_horse）",
+      "transparent": true,
+      "recipe_name": "przewalski_horse",
+      "recipe_frames": 1,
+      "final_ref": "ani_przewalski_horse"
+    },
+    {
+      "file": "chinese_alligator.png",
+      "source": "src/chinese_alligator.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "扬子鳄（ani_chinese_alligator）",
+      "transparent": true,
+      "recipe_name": "chinese_alligator",
+      "recipe_frames": 1,
+      "final_ref": "ani_chinese_alligator"
+    },
+    {
+      "file": "macaw.png",
+      "source": "src/macaw.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "蓝黄金刚鹦鹉（ani_macaw）",
+      "transparent": true,
+      "recipe_name": "macaw",
+      "recipe_frames": 1,
+      "final_ref": "ani_macaw"
+    },
+    {
+      "file": "cockatiel.png",
+      "source": "src/cockatiel.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "玄凤鹦鹉（ani_av_cockatiel）",
+      "transparent": true,
+      "recipe_name": "cockatiel",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_cockatiel"
+    },
+    {
+      "file": "gouldian.png",
+      "source": "src/gouldian.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "七彩文鸟（ani_av_gouldian）",
+      "transparent": true,
+      "recipe_name": "gouldian",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_gouldian"
+    },
+    {
+      "file": "lorikeet.png",
+      "source": "src/lorikeet.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "彩虹吸蜜鹦鹉（ani_av_lorikeet）",
+      "transparent": true,
+      "recipe_name": "lorikeet",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_lorikeet"
+    },
+    {
+      "file": "hornbill.png",
+      "source": "src/hornbill.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "双角犀鸟（ani_av_hornbill）",
+      "transparent": true,
+      "recipe_name": "hornbill",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_hornbill"
+    },
+    {
+      "file": "toucan.png",
+      "source": "src/toucan.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "托哥巨嘴鸟（ani_av_toucan）",
+      "transparent": true,
+      "recipe_name": "toucan",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_toucan"
+    },
+    {
+      "file": "peafowl.png",
+      "source": "src/peafowl.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "蓝孔雀（ani_av_peafowl）",
+      "transparent": true,
+      "recipe_name": "peafowl",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_peafowl"
+    },
+    {
+      "file": "eagleowl.png",
+      "source": "src/eagleowl.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "雕鸮（ani_av_eagleowl）",
+      "transparent": true,
+      "recipe_name": "eagleowl",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_eagleowl"
+    },
+    {
+      "file": "vulture.png",
+      "source": "src/vulture.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "白背兀鹫（ani_av_vulture）",
+      "transparent": true,
+      "recipe_name": "vulture",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_vulture"
+    },
+    {
+      "file": "kingfisher.png",
+      "source": "src/kingfisher.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "普通翠鸟（ani_av_kingfisher）",
+      "transparent": true,
+      "recipe_name": "kingfisher",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_kingfisher"
+    },
+    {
+      "file": "heron.png",
+      "source": "src/heron.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "苍鹭（ani_av_heron）",
+      "transparent": true,
+      "recipe_name": "heron",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_heron"
+    },
+    {
+      "file": "stork.png",
+      "source": "src/stork.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "白鹳（ani_av_stork）",
+      "transparent": true,
+      "recipe_name": "stork",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_stork"
+    },
+    {
+      "file": "crane.png",
+      "source": "src/crane.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "丹顶鹤（ani_av_crane）",
+      "transparent": true,
+      "recipe_name": "crane",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_crane"
+    },
+    {
+      "file": "falcon.png",
+      "source": "src/falcon.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "游隼（ani_av_falcon）",
+      "transparent": true,
+      "recipe_name": "falcon",
+      "recipe_frames": 1,
+      "final_ref": "ani_av_falcon"
+    },
+    {
+      "file": "koi.png",
+      "source": "src/koi.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "锦鲤（ani_aq_koi）",
+      "transparent": true,
+      "recipe_name": "koi",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_koi"
+    },
+    {
+      "file": "goldfish.png",
+      "source": "src/goldfish.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "金鱼（ani_aq_goldfish）",
+      "transparent": true,
+      "recipe_name": "goldfish",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_goldfish"
+    },
+    {
+      "file": "neon.png",
+      "source": "src/neon.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "霓虹脂鲤（ani_aq_neon）",
+      "transparent": true,
+      "recipe_name": "neon",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_neon"
+    },
+    {
+      "file": "angelfish.png",
+      "source": "src/angelfish.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "神仙鱼（ani_aq_angelfish）",
+      "transparent": true,
+      "recipe_name": "angelfish",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_angelfish"
+    },
+    {
+      "file": "discus.png",
+      "source": "src/discus.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "七彩神仙鱼（ani_aq_discus）",
+      "transparent": true,
+      "recipe_name": "discus",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_discus"
+    },
+    {
+      "file": "cichlid.png",
+      "source": "src/cichlid.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "黄唇电光慈鲷（ani_aq_cichlid）",
+      "transparent": true,
+      "recipe_name": "cichlid",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_cichlid"
+    },
+    {
+      "file": "corydoras.png",
+      "source": "src/corydoras.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "胡椒鼠鱼（ani_aq_corydoras）",
+      "transparent": true,
+      "recipe_name": "corydoras",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_corydoras"
+    },
+    {
+      "file": "arowana.png",
+      "source": "src/arowana.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "亚洲龙鱼（ani_aq_arowana）",
+      "transparent": true,
+      "recipe_name": "arowana",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_arowana"
+    },
+    {
+      "file": "piranha.png",
+      "source": "src/piranha.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "红腹锯脂鲤（ani_aq_piranha）",
+      "transparent": true,
+      "recipe_name": "piranha",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_piranha"
+    },
+    {
+      "file": "sturgeon.png",
+      "source": "src/sturgeon.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "西伯利亚鲟（ani_aq_sturgeon）",
+      "transparent": true,
+      "recipe_name": "sturgeon",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_sturgeon"
+    },
+    {
+      "file": "gar.png",
+      "source": "src/gar.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "鳄雀鳝（ani_aq_gar）",
+      "transparent": true,
+      "recipe_name": "gar",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_gar"
+    },
+    {
+      "file": "paddlefish.png",
+      "source": "src/paddlefish.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "匙吻鲟（ani_aq_paddlefish）",
+      "transparent": true,
+      "recipe_name": "paddlefish",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_paddlefish"
+    },
+    {
+      "file": "silverdollar.png",
+      "source": "src/silverdollar.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "红钩银板鱼（ani_aq_silverdollar）",
+      "transparent": true,
+      "recipe_name": "silverdollar",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_silverdollar"
+    },
+    {
+      "file": "clownfish.png",
+      "source": "src/clownfish.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "眼斑小丑鱼（ani_aq_clownfish）",
+      "transparent": true,
+      "recipe_name": "clownfish",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_clownfish"
+    },
+    {
+      "file": "regalblue.png",
+      "source": "src/regalblue.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "蓝倒吊（ani_aq_regalblue）",
+      "transparent": true,
+      "recipe_name": "regalblue",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_regalblue"
+    },
+    {
+      "file": "yellowtang.png",
+      "source": "src/yellowtang.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "黄金吊（ani_aq_yellowtang）",
+      "transparent": true,
+      "recipe_name": "yellowtang",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_yellowtang"
+    },
+    {
+      "file": "emperor.png",
+      "source": "src/emperor.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "皇后神仙鱼（ani_aq_emperor）",
+      "transparent": true,
+      "recipe_name": "emperor",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_emperor"
+    },
+    {
+      "file": "lionfish.png",
+      "source": "src/lionfish.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "狮子鱼（ani_aq_lionfish）",
+      "transparent": true,
+      "recipe_name": "lionfish",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_lionfish"
+    },
+    {
+      "file": "seahorse.png",
+      "source": "src/seahorse.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "膨腹海马（ani_aq_seahorse）",
+      "transparent": true,
+      "recipe_name": "seahorse",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_seahorse"
+    },
+    {
+      "file": "seadragon.png",
+      "source": "src/seadragon.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "叶海龙（ani_aq_seadragon）",
+      "transparent": true,
+      "recipe_name": "seadragon",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_seadragon"
+    },
+    {
+      "file": "octopus.png",
+      "source": "src/octopus.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "普通章鱼（ani_aq_octopus）",
+      "transparent": true,
+      "recipe_name": "octopus",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_octopus"
+    },
+    {
+      "file": "cuttlefish.png",
+      "source": "src/cuttlefish.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "普通乌贼（ani_aq_cuttlefish）",
+      "transparent": true,
+      "recipe_name": "cuttlefish",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_cuttlefish"
+    },
+    {
+      "file": "moray.png",
+      "source": "src/moray.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "绿裸胸鳝（ani_aq_moray）",
+      "transparent": true,
+      "recipe_name": "moray",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_moray"
+    },
+    {
+      "file": "lemonshark.png",
+      "source": "src/lemonshark.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "柠檬鲨（ani_aq_lemonshark）",
+      "transparent": true,
+      "recipe_name": "lemonshark",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_lemonshark"
+    },
+    {
+      "file": "nurseshark.png",
+      "source": "src/nurseshark.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "铰口鲨（ani_aq_nurseshark）",
+      "transparent": true,
+      "recipe_name": "nurseshark",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_nurseshark"
+    },
+    {
+      "file": "manta.png",
+      "source": "src/manta.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "双吻前口蝠鲼（ani_aq_manta）",
+      "transparent": true,
+      "recipe_name": "manta",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_manta"
+    },
+    {
+      "file": "cownose.png",
+      "source": "src/cownose.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "牛鼻鲼（ani_aq_cownose）",
+      "transparent": true,
+      "recipe_name": "cownose",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_cownose"
+    },
+    {
+      "file": "bluespotted.png",
+      "source": "src/bluespotted.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "蓝斑条尾魟（ani_aq_bluespotted）",
+      "transparent": true,
+      "recipe_name": "bluespotted",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_bluespotted"
+    },
+    {
+      "file": "humphead.png",
+      "source": "src/humphead.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "波纹唇鱼（ani_aq_humphead）",
+      "transparent": true,
+      "recipe_name": "humphead",
+      "recipe_frames": 1,
+      "final_ref": "ani_aq_humphead"
+    },
+    {
+      "file": "manatee.png",
+      "source": "src/manatee.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "西印度海牛（ani_manatee）",
+      "transparent": true,
+      "recipe_name": "manatee",
+      "recipe_frames": 1,
+      "final_ref": "ani_manatee"
+    },
+    {
+      "file": "dugong.png",
+      "source": "src/dugong.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "儒艮（ani_dugong）",
+      "transparent": true,
+      "recipe_name": "dugong",
+      "recipe_frames": 1,
+      "final_ref": "ani_dugong"
+    },
+    {
+      "file": "horseshoe_crab.png",
+      "source": "src/horseshoe_crab.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "中国鲎（ani_horseshoe_crab）",
+      "transparent": true,
+      "recipe_name": "horseshoe_crab",
+      "recipe_frames": 1,
+      "final_ref": "ani_horseshoe_crab"
+    },
+    {
+      "file": "leogecko.png",
+      "source": "src/leogecko.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "豹纹守宫（ani_ex_leogecko）",
+      "transparent": true,
+      "recipe_name": "leogecko",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_leogecko"
+    },
+    {
+      "file": "daygecko.png",
+      "source": "src/daygecko.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "马达加斯加日行守宫（ani_ex_daygecko）",
+      "transparent": true,
+      "recipe_name": "daygecko",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_daygecko"
+    },
+    {
+      "file": "crestedgecko.png",
+      "source": "src/crestedgecko.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "睫角守宫（ani_ex_crestedgecko）",
+      "transparent": true,
+      "recipe_name": "crestedgecko",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_crestedgecko"
+    },
+    {
+      "file": "bearded.png",
+      "source": "src/bearded.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "鬃狮蜥（ani_ex_bearded）",
+      "transparent": true,
+      "recipe_name": "bearded",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_bearded"
+    },
+    {
+      "file": "ballpython.png",
+      "source": "src/ballpython.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "球蟒（ani_ex_ballpython）",
+      "transparent": true,
+      "recipe_name": "ballpython",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_ballpython"
+    },
+    {
+      "file": "waterdragon.png",
+      "source": "src/waterdragon.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "澳洲水龙（ani_ex_waterdragon）",
+      "transparent": true,
+      "recipe_name": "waterdragon",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_waterdragon"
+    },
+    {
+      "file": "skink.png",
+      "source": "src/skink.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "蓝舌石龙子（ani_ex_skink）",
+      "transparent": true,
+      "recipe_name": "skink",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_skink"
+    },
+    {
+      "file": "startortoise.png",
+      "source": "src/startortoise.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "印度星龟（ani_ex_startortoise）",
+      "transparent": true,
+      "recipe_name": "startortoise",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_startortoise"
+    },
+    {
+      "file": "axolotl.png",
+      "source": "src/axolotl.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "美西螈（ani_ex_axolotl）",
+      "transparent": true,
+      "recipe_name": "axolotl",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_axolotl"
+    },
+    {
+      "file": "poisondart.png",
+      "source": "src/poisondart.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "钴蓝箭毒蛙（ani_ex_poisondart）",
+      "transparent": true,
+      "recipe_name": "poisondart",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_poisondart"
+    },
+    {
+      "file": "redtreefrog.png",
+      "source": "src/redtreefrog.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "红眼树蛙（ani_ex_redtreefrog）",
+      "transparent": true,
+      "recipe_name": "redtreefrog",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_redtreefrog"
+    },
+    {
+      "file": "firebellied.png",
+      "source": "src/firebellied.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "东方铃蟾（ani_ex_firebellied）",
+      "transparent": true,
+      "recipe_name": "firebellied",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_firebellied"
+    },
+    {
+      "file": "giant_salamander.png",
+      "source": "src/giant_salamander.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "日本大鲵（ani_giant_salamander）",
+      "transparent": true,
+      "recipe_name": "giant_salamander",
+      "recipe_frames": 1,
+      "final_ref": "ani_giant_salamander"
+    },
+    {
+      "file": "hellbender.png",
+      "source": "src/hellbender.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "美洲大鲵（ani_ex_hellbender）",
+      "transparent": true,
+      "recipe_name": "hellbender",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_hellbender"
+    },
+    {
+      "file": "leaf.png",
+      "source": "src/leaf.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "菲律宾叶䗛（ani_ex_leaf）",
+      "transparent": true,
+      "recipe_name": "leaf",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_leaf"
+    },
+    {
+      "file": "goliath_beetle.png",
+      "source": "src/goliath_beetle.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "歌利亚大甲虫（ani_goliath_beetle）",
+      "transparent": true,
+      "recipe_name": "goliath_beetle",
+      "recipe_frames": 1,
+      "final_ref": "ani_goliath_beetle"
+    },
+    {
+      "file": "mantis.png",
+      "source": "src/mantis.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "兰花螳螂（ani_ex_mantis）",
+      "transparent": true,
+      "recipe_name": "mantis",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_mantis"
+    },
+    {
+      "file": "antcolony.png",
+      "source": "src/antcolony.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "切叶蚁群落（ani_ex_antcolony）",
+      "transparent": true,
+      "recipe_name": "antcolony",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_antcolony"
+    },
+    {
+      "file": "hissing.png",
+      "source": "src/hissing.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "马达加斯加发声蟑螂（ani_ex_hissing）",
+      "transparent": true,
+      "recipe_name": "hissing",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_hissing"
+    },
+    {
+      "file": "tarantula.png",
+      "source": "src/tarantula.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "墨西哥红膝捕鸟蛛（ani_ex_tarantula）",
+      "transparent": true,
+      "recipe_name": "tarantula",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_tarantula"
+    },
+    {
+      "file": "scorpion.png",
+      "source": "src/scorpion.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "帝王蝎（ani_ex_scorpion）",
+      "transparent": true,
+      "recipe_name": "scorpion",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_scorpion"
+    },
+    {
+      "file": "goliath_birdeater.png",
+      "source": "src/goliath_birdeater.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "亚马逊巨人捕鸟蛛（ani_goliath_birdeater）",
+      "transparent": true,
+      "recipe_name": "goliath_birdeater",
+      "recipe_frames": 1,
+      "final_ref": "ani_goliath_birdeater"
+    },
+    {
+      "file": "giant_african_snail.png",
+      "source": "src/giant_african_snail.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "非洲大蜗牛（ani_giant_african_snail）",
+      "transparent": true,
+      "recipe_name": "giant_african_snail",
+      "recipe_frames": 1,
+      "final_ref": "ani_giant_african_snail"
+    },
+    {
+      "file": "morpho.png",
+      "source": "src/morpho.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "大蓝闪蝶（ani_ex_morpho）",
+      "transparent": true,
+      "recipe_name": "morpho",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_morpho"
+    },
+    {
+      "file": "owlbutterfly.png",
+      "source": "src/owlbutterfly.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "animal",
+      "purpose": "欧氏猫头鹰蝶（ani_ex_owlbutterfly）",
+      "transparent": true,
+      "recipe_name": "owlbutterfly",
+      "recipe_frames": 1,
+      "final_ref": "ani_ex_owlbutterfly"
+    },
+    {
+      "file": "bld_stone_path.png",
+      "source": "src/bld_stone_path.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "石板路（bld_stone_path，道路）",
+      "transparent": true,
+      "recipe_name": "bld_stone_path",
+      "recipe_frames": 1,
+      "final_ref": "bld_stone_path"
+    },
+    {
+      "file": "bld_flag_path.png",
+      "source": "src/bld_flag_path.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "派对彩旗路（bld_flag_path，道路）",
+      "transparent": true,
+      "recipe_name": "bld_flag_path",
+      "recipe_frames": 1,
+      "final_ref": "bld_flag_path"
+    },
+    {
+      "file": "bld_ticket.png",
+      "source": "src/bld_ticket.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "售票处（bld_ticket，功能设施）",
+      "transparent": true,
+      "recipe_name": "bld_ticket",
+      "recipe_frames": 1,
+      "final_ref": "bld_ticket"
+    },
+    {
+      "file": "bld_firstaid.png",
+      "source": "src/bld_firstaid.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "医务室（bld_firstaid，功能设施）",
+      "transparent": true,
+      "recipe_name": "bld_firstaid",
+      "recipe_frames": 1,
+      "final_ref": "bld_firstaid"
+    },
+    {
+      "file": "bld_security.png",
+      "source": "src/bld_security.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "保安亭（bld_security，功能设施）",
+      "transparent": true,
+      "recipe_name": "bld_security",
+      "recipe_frames": 1,
+      "final_ref": "bld_security"
+    },
+    {
+      "file": "bld_feedstore.png",
+      "source": "src/bld_feedstore.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "饲料仓库（bld_feedstore，功能设施）",
+      "transparent": true,
+      "recipe_name": "bld_feedstore",
+      "recipe_frames": 1,
+      "final_ref": "bld_feedstore"
+    },
+    {
+      "file": "bld_staffroom.png",
+      "source": "src/bld_staffroom.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "员工休息室（bld_staffroom，功能设施）",
+      "transparent": true,
+      "recipe_name": "bld_staffroom",
+      "recipe_frames": 1,
+      "final_ref": "bld_staffroom"
+    },
+    {
+      "file": "bld_party_stage.png",
+      "source": "src/bld_party_stage.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "派对舞台（bld_party_stage，功能设施）",
+      "transparent": true,
+      "recipe_name": "bld_party_stage",
+      "recipe_frames": 1,
+      "final_ref": "bld_party_stage"
+    },
+    {
+      "file": "bld_recycling.png",
+      "source": "src/bld_recycling.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "垃圾回收站（bld_recycling，功能设施）",
+      "transparent": true,
+      "recipe_name": "bld_recycling",
+      "recipe_frames": 1,
+      "final_ref": "bld_recycling"
+    },
+    {
+      "file": "bld_fountain.png",
+      "source": "src/bld_fountain.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "喷泉广场（bld_fountain，景观）",
+      "transparent": true,
+      "recipe_name": "bld_fountain",
+      "recipe_frames": 1,
+      "final_ref": "bld_fountain"
+    },
+    {
+      "file": "bld_statue.png",
+      "source": "src/bld_statue.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "吉祥物雕像（bld_statue，景观）",
+      "transparent": true,
+      "recipe_name": "bld_statue",
+      "recipe_frames": 1,
+      "final_ref": "bld_statue"
+    },
+    {
+      "file": "bld_av_large.png",
+      "source": "src/bld_av_large.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "大型飞鸟舍（bld_av_large，飞行鸟舍）",
+      "transparent": true,
+      "recipe_name": "bld_av_large",
+      "recipe_frames": 1,
+      "final_ref": "bld_av_large"
+    },
+    {
+      "file": "bld_av_nocturnal.png",
+      "source": "src/bld_av_nocturnal.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "夜行鸟舍（bld_av_nocturnal，飞行鸟舍）",
+      "transparent": true,
+      "recipe_name": "bld_av_nocturnal",
+      "recipe_frames": 1,
+      "final_ref": "bld_av_nocturnal"
+    },
+    {
+      "file": "bld_aq_tank_l.png",
+      "source": "src/bld_aq_tank_l.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "淡水大型缸（bld_aq_tank_l，水族馆）",
+      "transparent": true,
+      "recipe_name": "bld_aq_tank_l",
+      "recipe_frames": 1,
+      "final_ref": "bld_aq_tank_l"
+    },
+    {
+      "file": "bld_aq_predator.png",
+      "source": "src/bld_aq_predator.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "海水掠食大缸（bld_aq_predator，水族馆）",
+      "transparent": true,
+      "recipe_name": "bld_aq_predator",
+      "recipe_frames": 1,
+      "final_ref": "bld_aq_predator"
+    },
+    {
+      "file": "bld_aq_spec.png",
+      "source": "src/bld_aq_spec.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "海马/头足专用缸（bld_aq_spec，水族馆）",
+      "transparent": true,
+      "recipe_name": "bld_aq_spec",
+      "recipe_frames": 1,
+      "final_ref": "bld_aq_spec"
+    },
+    {
+      "file": "bld_aq_mammal.png",
+      "source": "src/bld_aq_mammal.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "海牛/儒艮大型海兽池（bld_aq_mammal，水族馆）",
+      "transparent": true,
+      "recipe_name": "bld_aq_mammal",
+      "recipe_frames": 1,
+      "final_ref": "bld_aq_mammal"
+    },
+    {
+      "file": "bld_aq_touch.png",
+      "source": "src/bld_aq_touch.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "浅海鲎/触摸缸（bld_aq_touch，水族馆）",
+      "transparent": true,
+      "recipe_name": "bld_aq_touch",
+      "recipe_frames": 1,
+      "final_ref": "bld_aq_touch"
+    },
+    {
+      "file": "bld_ex_paludarium.png",
+      "source": "src/bld_ex_paludarium.json",
+      "width": 32,
+      "height": 32,
+      "batch": 4,
+      "category": "building",
+      "purpose": "两栖水陆缸（bld_ex_paludarium，小型展示）",
+      "transparent": true,
+      "recipe_name": "bld_ex_paludarium",
+      "recipe_frames": 1,
+      "final_ref": "bld_ex_paludarium"
+    },
+    {
+      "file": "deco_tree.png",
+      "width": 32,
+      "height": 32,
+      "batch": 5,
+      "category": "decoration",
+      "purpose": "阔叶像素树（场景远景树带/封面像素装饰，32×32 透明，可 2x 放大）",
+      "transparent": true,
+      "tileable": false,
+      "recipe_name": "deco_tree",
+      "recipe_frames": 1
+    },
+    {
+      "file": "deco_bush.png",
+      "width": 32,
+      "height": 32,
+      "batch": 5,
+      "category": "decoration",
+      "purpose": "花点灌木（场景前景/栖地边角装饰，32×32 透明，可 2x 放大）",
+      "transparent": true,
+      "tileable": false,
+      "recipe_name": "deco_bush",
+      "recipe_frames": 1
+    },
+    {
+      "file": "deco_sign.png",
+      "width": 32,
+      "height": 32,
+      "batch": 5,
+      "category": "decoration",
+      "purpose": "木牌路牌（爪印+箭头，场景入口/空态引导装饰，32×32 透明，可 2x 放大）",
+      "transparent": true,
+      "tileable": false,
+      "recipe_name": "deco_sign",
+      "recipe_frames": 1
+    },
+    {
+      "file": "deco_bench.png",
+      "width": 32,
+      "height": 32,
+      "batch": 5,
+      "category": "decoration",
+      "purpose": "木长椅（场景道路/设施休憩点装饰，32×32 透明，可 2x 放大）",
+      "transparent": true,
+      "tileable": false,
+      "recipe_name": "deco_bench",
+      "recipe_frames": 1
+    },
+    {
+      "file": "deco_lantern.png",
+      "width": 32,
+      "height": 32,
+      "batch": 5,
+      "category": "decoration",
+      "purpose": "暖光路灯（场景黄昏/夜晚氛围，32×32 透明，可 2x 放大）",
+      "transparent": true,
+      "tileable": false,
+      "recipe_name": "deco_lantern",
+      "recipe_frames": 1
+    },
+    {
+      "file": "deco_flowerbed.png",
+      "width": 32,
+      "height": 32,
+      "batch": 5,
+      "category": "decoration",
+      "purpose": "花圃花坛（场景草带/前景层次，木框石柱+亮色花叶，32×32 透明，可 2x 放大）",
+      "transparent": true,
+      "tileable": false,
+      "recipe_name": "deco_flowerbed",
+      "recipe_frames": 1
+    }
+  ],
+  "batch3": {
+    "generated_with": "Pixelbolt (local plugin: pixel_validate -> pixel_render, expect width=32,height=32,frames=1,transparent=true)",
+    "sources": [
+      "docs/design/final/03-animal-parameters.md",
+      "docs/design/final/04-facilities-staff-visitors.md"
+    ],
+    "counts": {
+      "animal": 10,
+      "building": 6,
+      "icon": 16,
+      "total": 32
+    },
+    "checks": {
+      "all_png_exist": true,
+      "all_png_rgba_transparent": true,
+      "all_render_check_ok": true,
+      "size": "32x32",
+      "original_assets_preserved": 39
+    },
+    "notes": "新增物种均取自 final/03 真实物种（未采用 final/03 中不存在的赤狐/蝴蝶泛称；蝴蝶采用真实物种 ani_ex_monarch 帝王蝶）；新增建筑均取自 final/04 真实建筑 ID；未改动旧素材与旧 src 配方。"
+  },
+  "asset_map": "asset-map.json",
+  "uiIcons": {
+    "index": "ui-icons/index.json",
+    "symbols": 51,
+    "sizes": [
+      24,
+      32,
+      48
+    ],
+    "files": 153,
+    "style": "single-color pixel line icons on transparent background; semantic colors harmonized with paper UI",
+    "items": [
+      {
+        "symbol": "ic-cash",
+        "slug": "icon_cash",
+        "label": "现金",
+        "semantic": "资金与收入",
+        "color": "#9a6410",
+        "files": {
+          "24": "icon_cash_24.png",
+          "32": "icon_cash_32.png",
+          "48": "icon_cash_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_cash_24.json",
+          "32": "src/ui-icons/icon_cash_32.json",
+          "48": "src/ui-icons/icon_cash_48.json"
+        }
+      },
+      {
+        "symbol": "ic-guest",
+        "slug": "icon_guest",
+        "label": "游客",
+        "semantic": "在园游客数",
+        "color": "#2f6f8f",
+        "files": {
+          "24": "icon_guest_24.png",
+          "32": "icon_guest_32.png",
+          "48": "icon_guest_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_guest_24.json",
+          "32": "src/ui-icons/icon_guest_32.json",
+          "48": "src/ui-icons/icon_guest_48.json"
+        }
+      },
+      {
+        "symbol": "ic-rep",
+        "slug": "icon_rep",
+        "label": "口碑",
+        "semantic": "园区口碑",
+        "color": "#a33a2b",
+        "files": {
+          "24": "icon_rep_24.png",
+          "32": "icon_rep_32.png",
+          "48": "icon_rep_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_rep_24.json",
+          "32": "src/ui-icons/icon_rep_32.json",
+          "48": "src/ui-icons/icon_rep_48.json"
+        }
+      },
+      {
+        "symbol": "ic-weather-sun",
+        "slug": "icon_weather_sun",
+        "label": "天气·晴",
+        "semantic": "天气与时段",
+        "color": "#a86412",
+        "files": {
+          "24": "icon_weather_sun_24.png",
+          "32": "icon_weather_sun_32.png",
+          "48": "icon_weather_sun_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_weather_sun_24.json",
+          "32": "src/ui-icons/icon_weather_sun_32.json",
+          "48": "src/ui-icons/icon_weather_sun_48.json"
+        }
+      },
+      {
+        "symbol": "ic-welfare",
+        "slug": "icon_welfare",
+        "label": "福利",
+        "semantic": "动物福利均值",
+        "color": "#a33a2b",
+        "files": {
+          "24": "icon_welfare_24.png",
+          "32": "icon_welfare_32.png",
+          "48": "icon_welfare_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_welfare_24.json",
+          "32": "src/ui-icons/icon_welfare_32.json",
+          "48": "src/ui-icons/icon_welfare_48.json"
+        }
+      },
+      {
+        "symbol": "ic-reserve",
+        "slug": "icon_reserve",
+        "label": "责任预留",
+        "semantic": "未来责任支出预留",
+        "color": "#2f6b4f",
+        "files": {
+          "24": "icon_reserve_24.png",
+          "32": "icon_reserve_32.png",
+          "48": "icon_reserve_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_reserve_24.json",
+          "32": "src/ui-icons/icon_reserve_32.json",
+          "48": "src/ui-icons/icon_reserve_48.json"
+        }
+      },
+      {
+        "symbol": "ic-education",
+        "slug": "icon_education",
+        "label": "科普教育",
+        "semantic": "科普主题与讲解",
+        "color": "#2f6f8f",
+        "files": {
+          "24": "icon_education_24.png",
+          "32": "icon_education_32.png",
+          "48": "icon_education_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_education_24.json",
+          "32": "src/ui-icons/icon_education_32.json",
+          "48": "src/ui-icons/icon_education_48.json"
+        }
+      },
+      {
+        "symbol": "ic-panda",
+        "slug": "icon_panda",
+        "label": "小熊猫档案",
+        "semantic": "对象档案/小熊猫",
+        "color": "#2a2723",
+        "files": {
+          "24": "icon_panda_24.png",
+          "32": "icon_panda_32.png",
+          "48": "icon_panda_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_panda_24.json",
+          "32": "src/ui-icons/icon_panda_32.json",
+          "48": "src/ui-icons/icon_panda_48.json"
+        }
+      },
+      {
+        "symbol": "ic-speed-pause",
+        "slug": "icon_speed_pause",
+        "label": "暂停",
+        "semantic": "暂停游戏时间",
+        "color": "#9a6410",
+        "files": {
+          "24": "icon_speed_pause_24.png",
+          "32": "icon_speed_pause_32.png",
+          "48": "icon_speed_pause_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_speed_pause_24.json",
+          "32": "src/ui-icons/icon_speed_pause_32.json",
+          "48": "src/ui-icons/icon_speed_pause_48.json"
+        }
+      },
+      {
+        "symbol": "ic-speed-1",
+        "slug": "icon_speed_1",
+        "label": "1倍速",
+        "semantic": "正常倍速",
+        "color": "#9a6410",
+        "files": {
+          "24": "icon_speed_1_24.png",
+          "32": "icon_speed_1_32.png",
+          "48": "icon_speed_1_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_speed_1_24.json",
+          "32": "src/ui-icons/icon_speed_1_32.json",
+          "48": "src/ui-icons/icon_speed_1_48.json"
+        }
+      },
+      {
+        "symbol": "ic-speed-2",
+        "slug": "icon_speed_2",
+        "label": "2倍速",
+        "semantic": "双倍速",
+        "color": "#9a6410",
+        "files": {
+          "24": "icon_speed_2_24.png",
+          "32": "icon_speed_2_32.png",
+          "48": "icon_speed_2_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_speed_2_24.json",
+          "32": "src/ui-icons/icon_speed_2_32.json",
+          "48": "src/ui-icons/icon_speed_2_48.json"
+        }
+      },
+      {
+        "symbol": "ic-speed-4",
+        "slug": "icon_speed_4",
+        "label": "4倍速",
+        "semantic": "四倍速",
+        "color": "#9a6410",
+        "files": {
+          "24": "icon_speed_4_24.png",
+          "32": "icon_speed_4_32.png",
+          "48": "icon_speed_4_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_speed_4_24.json",
+          "32": "src/ui-icons/icon_speed_4_32.json",
+          "48": "src/ui-icons/icon_speed_4_48.json"
+        }
+      },
+      {
+        "symbol": "ic-metrics-more",
+        "slug": "icon_metrics_more",
+        "label": "更多指标",
+        "semantic": "展开更多经营指标",
+        "color": "#2f6f8f",
+        "files": {
+          "24": "icon_metrics_more_24.png",
+          "32": "icon_metrics_more_32.png",
+          "48": "icon_metrics_more_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_metrics_more_24.json",
+          "32": "src/ui-icons/icon_metrics_more_32.json",
+          "48": "src/ui-icons/icon_metrics_more_48.json"
+        }
+      },
+      {
+        "symbol": "ic-zone-climb",
+        "slug": "icon_zone_climb",
+        "label": "攀爬区",
+        "semantic": "栖地分区·攀爬区",
+        "color": "#4f7a2a",
+        "files": {
+          "24": "icon_zone_climb_24.png",
+          "32": "icon_zone_climb_32.png",
+          "48": "icon_zone_climb_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_zone_climb_24.json",
+          "32": "src/ui-icons/icon_zone_climb_32.json",
+          "48": "src/ui-icons/icon_zone_climb_48.json"
+        }
+      },
+      {
+        "symbol": "ic-zone-bamboo",
+        "slug": "icon_zone_bamboo",
+        "label": "竹林区",
+        "semantic": "栖地分区·竹林区",
+        "color": "#2f745d",
+        "files": {
+          "24": "icon_zone_bamboo_24.png",
+          "32": "icon_zone_bamboo_32.png",
+          "48": "icon_zone_bamboo_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_zone_bamboo_24.json",
+          "32": "src/ui-icons/icon_zone_bamboo_32.json",
+          "48": "src/ui-icons/icon_zone_bamboo_48.json"
+        }
+      },
+      {
+        "symbol": "ic-zone-water",
+        "slug": "icon_zone_water",
+        "label": "水池",
+        "semantic": "栖地分区·水池",
+        "color": "#356f8c",
+        "files": {
+          "24": "icon_zone_water_24.png",
+          "32": "icon_zone_water_32.png",
+          "48": "icon_zone_water_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_zone_water_24.json",
+          "32": "src/ui-icons/icon_zone_water_32.json",
+          "48": "src/ui-icons/icon_zone_water_48.json"
+        }
+      },
+      {
+        "symbol": "ic-zone-hide",
+        "slug": "icon_zone_hide",
+        "label": "躲避屋",
+        "semantic": "栖地分区·躲避屋",
+        "color": "#9a5b1d",
+        "files": {
+          "24": "icon_zone_hide_24.png",
+          "32": "icon_zone_hide_32.png",
+          "48": "icon_zone_hide_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_zone_hide_24.json",
+          "32": "src/ui-icons/icon_zone_hide_32.json",
+          "48": "src/ui-icons/icon_zone_hide_48.json"
+        }
+      },
+      {
+        "symbol": "ic-zone-view",
+        "slug": "icon_zone_view",
+        "label": "观景窗",
+        "semantic": "栖地分区·观景窗",
+        "color": "#9a6410",
+        "files": {
+          "24": "icon_zone_view_24.png",
+          "32": "icon_zone_view_32.png",
+          "48": "icon_zone_view_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_zone_view_24.json",
+          "32": "src/ui-icons/icon_zone_view_32.json",
+          "48": "src/ui-icons/icon_zone_view_48.json"
+        }
+      },
+      {
+        "symbol": "ic-zone-empty",
+        "slug": "icon_zone_empty",
+        "label": "可布置空位",
+        "semantic": "栖地分区·空位",
+        "color": "#8a6d4a",
+        "files": {
+          "24": "icon_zone_empty_24.png",
+          "32": "icon_zone_empty_32.png",
+          "48": "icon_zone_empty_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_zone_empty_24.json",
+          "32": "src/ui-icons/icon_zone_empty_32.json",
+          "48": "src/ui-icons/icon_zone_empty_48.json"
+        }
+      },
+      {
+        "symbol": "ic-zone-path",
+        "slug": "icon_zone_path",
+        "label": "后勤动线",
+        "semantic": "栖地分区·后勤动线",
+        "color": "#7a6a55",
+        "files": {
+          "24": "icon_zone_path_24.png",
+          "32": "icon_zone_path_32.png",
+          "48": "icon_zone_path_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_zone_path_24.json",
+          "32": "src/ui-icons/icon_zone_path_32.json",
+          "48": "src/ui-icons/icon_zone_path_48.json"
+        }
+      },
+      {
+        "symbol": "ic-legend-help",
+        "slug": "icon_legend_help",
+        "label": "图例说明",
+        "semantic": "打开布局图例",
+        "color": "#2f6f8f",
+        "files": {
+          "24": "icon_legend_help_24.png",
+          "32": "icon_legend_help_32.png",
+          "48": "icon_legend_help_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_legend_help_24.json",
+          "32": "src/ui-icons/icon_legend_help_32.json",
+          "48": "src/ui-icons/icon_legend_help_48.json"
+        }
+      },
+      {
+        "symbol": "ic-edit-rotate",
+        "slug": "icon_edit_rotate",
+        "label": "旋转",
+        "semantic": "布置工具·旋转",
+        "color": "#2f6f8f",
+        "files": {
+          "24": "icon_edit_rotate_24.png",
+          "32": "icon_edit_rotate_32.png",
+          "48": "icon_edit_rotate_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_edit_rotate_24.json",
+          "32": "src/ui-icons/icon_edit_rotate_32.json",
+          "48": "src/ui-icons/icon_edit_rotate_48.json"
+        }
+      },
+      {
+        "symbol": "ic-edit-move",
+        "slug": "icon_edit_move",
+        "label": "换位",
+        "semantic": "布置工具·换位",
+        "color": "#2f6b4f",
+        "files": {
+          "24": "icon_edit_move_24.png",
+          "32": "icon_edit_move_32.png",
+          "48": "icon_edit_move_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_edit_move_24.json",
+          "32": "src/ui-icons/icon_edit_move_32.json",
+          "48": "src/ui-icons/icon_edit_move_48.json"
+        }
+      },
+      {
+        "symbol": "ic-edit-remove",
+        "slug": "icon_edit_remove",
+        "label": "撤下",
+        "semantic": "布置工具·撤下",
+        "color": "#a33a2b",
+        "files": {
+          "24": "icon_edit_remove_24.png",
+          "32": "icon_edit_remove_32.png",
+          "48": "icon_edit_remove_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_edit_remove_24.json",
+          "32": "src/ui-icons/icon_edit_remove_32.json",
+          "48": "src/ui-icons/icon_edit_remove_48.json"
+        }
+      },
+      {
+        "symbol": "ic-edit-undo",
+        "slug": "icon_edit_undo",
+        "label": "还原",
+        "semantic": "布置工具·还原",
+        "color": "#9a6410",
+        "files": {
+          "24": "icon_edit_undo_24.png",
+          "32": "icon_edit_undo_32.png",
+          "48": "icon_edit_undo_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_edit_undo_24.json",
+          "32": "src/ui-icons/icon_edit_undo_32.json",
+          "48": "src/ui-icons/icon_edit_undo_48.json"
+        }
+      },
+      {
+        "symbol": "ic-cancel",
+        "slug": "icon_cancel",
+        "label": "取消",
+        "semantic": "取消当前操作",
+        "color": "#a33a2b",
+        "files": {
+          "24": "icon_cancel_24.png",
+          "32": "icon_cancel_32.png",
+          "48": "icon_cancel_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_cancel_24.json",
+          "32": "src/ui-icons/icon_cancel_32.json",
+          "48": "src/ui-icons/icon_cancel_48.json"
+        }
+      },
+      {
+        "symbol": "ic-confirm",
+        "slug": "icon_confirm",
+        "label": "确认",
+        "semantic": "确认当前操作",
+        "color": "#2f6b4f",
+        "files": {
+          "24": "icon_confirm_24.png",
+          "32": "icon_confirm_32.png",
+          "48": "icon_confirm_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_confirm_24.json",
+          "32": "src/ui-icons/icon_confirm_32.json",
+          "48": "src/ui-icons/icon_confirm_48.json"
+        }
+      },
+      {
+        "symbol": "ic-tools",
+        "slug": "icon_tools",
+        "label": "布置工具",
+        "semantic": "布置工具分组",
+        "color": "#6b4226",
+        "files": {
+          "24": "icon_tools_24.png",
+          "32": "icon_tools_32.png",
+          "48": "icon_tools_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_tools_24.json",
+          "32": "src/ui-icons/icon_tools_32.json",
+          "48": "src/ui-icons/icon_tools_48.json"
+        }
+      },
+      {
+        "symbol": "ic-care-habitat",
+        "slug": "icon_care_habitat",
+        "label": "照护栖地",
+        "semantic": "主照护入口",
+        "color": "#2f6b4f",
+        "files": {
+          "24": "icon_care_habitat_24.png",
+          "32": "icon_care_habitat_32.png",
+          "48": "icon_care_habitat_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_care_habitat_24.json",
+          "32": "src/ui-icons/icon_care_habitat_32.json",
+          "48": "src/ui-icons/icon_care_habitat_48.json"
+        }
+      },
+      {
+        "symbol": "ic-care-view",
+        "slug": "icon_care_view",
+        "label": "查看照护",
+        "semantic": "查看照护任务",
+        "color": "#2f6f8f",
+        "files": {
+          "24": "icon_care_view_24.png",
+          "32": "icon_care_view_32.png",
+          "48": "icon_care_view_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_care_view_24.json",
+          "32": "src/ui-icons/icon_care_view_32.json",
+          "48": "src/ui-icons/icon_care_view_48.json"
+        }
+      },
+      {
+        "symbol": "ic-inventory",
+        "slug": "icon_inventory",
+        "label": "补料/库存",
+        "semantic": "补料与库存",
+        "color": "#6b4226",
+        "files": {
+          "24": "icon_inventory_24.png",
+          "32": "icon_inventory_32.png",
+          "48": "icon_inventory_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_inventory_24.json",
+          "32": "src/ui-icons/icon_inventory_32.json",
+          "48": "src/ui-icons/icon_inventory_48.json"
+        }
+      },
+      {
+        "symbol": "ic-camera",
+        "slug": "icon_camera",
+        "label": "拍照",
+        "semantic": "拍照模式（需解锁）",
+        "color": "#2f6f8f",
+        "files": {
+          "24": "icon_camera_24.png",
+          "32": "icon_camera_32.png",
+          "48": "icon_camera_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_camera_24.json",
+          "32": "src/ui-icons/icon_camera_32.json",
+          "48": "src/ui-icons/icon_camera_48.json"
+        }
+      },
+      {
+        "symbol": "ic-care-leaf",
+        "slug": "icon_care_leaf",
+        "label": "照护与档案",
+        "semantic": "照护与档案分组",
+        "color": "#2f6b4f",
+        "files": {
+          "24": "icon_care_leaf_24.png",
+          "32": "icon_care_leaf_32.png",
+          "48": "icon_care_leaf_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_care_leaf_24.json",
+          "32": "src/ui-icons/icon_care_leaf_32.json",
+          "48": "src/ui-icons/icon_care_leaf_48.json"
+        }
+      },
+      {
+        "symbol": "ic-codex",
+        "slug": "icon_codex",
+        "label": "图鉴",
+        "semantic": "动物图鉴入口",
+        "color": "#6b4226",
+        "files": {
+          "24": "icon_codex_24.png",
+          "32": "icon_codex_32.png",
+          "48": "icon_codex_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_codex_24.json",
+          "32": "src/ui-icons/icon_codex_32.json",
+          "48": "src/ui-icons/icon_codex_48.json"
+        }
+      },
+      {
+        "symbol": "ic-more-actions",
+        "slug": "icon_more_actions",
+        "label": "更多操作",
+        "semantic": "展开更多操作",
+        "color": "#6b4226",
+        "files": {
+          "24": "icon_more_actions_24.png",
+          "32": "icon_more_actions_32.png",
+          "48": "icon_more_actions_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_more_actions_24.json",
+          "32": "src/ui-icons/icon_more_actions_32.json",
+          "48": "src/ui-icons/icon_more_actions_48.json"
+        }
+      },
+      {
+        "symbol": "ic-tab-intro",
+        "slug": "icon_tab_intro",
+        "label": "简介",
+        "semantic": "档案页签·简介",
+        "color": "#6b4226",
+        "files": {
+          "24": "icon_tab_intro_24.png",
+          "32": "icon_tab_intro_32.png",
+          "48": "icon_tab_intro_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_tab_intro_24.json",
+          "32": "src/ui-icons/icon_tab_intro_32.json",
+          "48": "src/ui-icons/icon_tab_intro_48.json"
+        }
+      },
+      {
+        "symbol": "ic-tab-habits",
+        "slug": "icon_tab_habits",
+        "label": "习性",
+        "semantic": "档案页签·习性",
+        "color": "#2f6b4f",
+        "files": {
+          "24": "icon_tab_habits_24.png",
+          "32": "icon_tab_habits_32.png",
+          "48": "icon_tab_habits_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_tab_habits_24.json",
+          "32": "src/ui-icons/icon_tab_habits_32.json",
+          "48": "src/ui-icons/icon_tab_habits_48.json"
+        }
+      },
+      {
+        "symbol": "ic-tab-cost",
+        "slug": "icon_tab_cost",
+        "label": "花费",
+        "semantic": "档案页签·花费",
+        "color": "#9a6410",
+        "files": {
+          "24": "icon_tab_cost_24.png",
+          "32": "icon_tab_cost_32.png",
+          "48": "icon_tab_cost_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_tab_cost_24.json",
+          "32": "src/ui-icons/icon_tab_cost_32.json",
+          "48": "src/ui-icons/icon_tab_cost_48.json"
+        }
+      },
+      {
+        "symbol": "ic-expand-stats",
+        "slug": "icon_expand_stats",
+        "label": "展开数值",
+        "semantic": "展开完整数值",
+        "color": "#2f6f8f",
+        "files": {
+          "24": "icon_expand_stats_24.png",
+          "32": "icon_expand_stats_32.png",
+          "48": "icon_expand_stats_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_expand_stats_24.json",
+          "32": "src/ui-icons/icon_expand_stats_32.json",
+          "48": "src/ui-icons/icon_expand_stats_48.json"
+        }
+      },
+      {
+        "symbol": "ic-gift-reward",
+        "slug": "icon_gift_reward",
+        "label": "查看奖励",
+        "semantic": "查看目标奖励",
+        "color": "#9a6410",
+        "files": {
+          "24": "icon_gift_reward_24.png",
+          "32": "icon_gift_reward_32.png",
+          "48": "icon_gift_reward_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_gift_reward_24.json",
+          "32": "src/ui-icons/icon_gift_reward_32.json",
+          "48": "src/ui-icons/icon_gift_reward_48.json"
+        }
+      },
+      {
+        "symbol": "ic-nav-park",
+        "slug": "icon_nav_park",
+        "label": "园区",
+        "semantic": "底部导航·园区",
+        "color": "#2f6b4f",
+        "files": {
+          "24": "icon_nav_park_24.png",
+          "32": "icon_nav_park_32.png",
+          "48": "icon_nav_park_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_nav_park_24.json",
+          "32": "src/ui-icons/icon_nav_park_32.json",
+          "48": "src/ui-icons/icon_nav_park_48.json"
+        }
+      },
+      {
+        "symbol": "ic-nav-animals",
+        "slug": "icon_nav_animals",
+        "label": "动物",
+        "semantic": "底部导航·动物",
+        "color": "#a33a2b",
+        "files": {
+          "24": "icon_nav_animals_24.png",
+          "32": "icon_nav_animals_32.png",
+          "48": "icon_nav_animals_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_nav_animals_24.json",
+          "32": "src/ui-icons/icon_nav_animals_32.json",
+          "48": "src/ui-icons/icon_nav_animals_48.json"
+        }
+      },
+      {
+        "symbol": "ic-nav-market",
+        "slug": "icon_nav_market",
+        "label": "市场",
+        "semantic": "底部导航·市场",
+        "color": "#9a6410",
+        "files": {
+          "24": "icon_nav_market_24.png",
+          "32": "icon_nav_market_32.png",
+          "48": "icon_nav_market_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_nav_market_24.json",
+          "32": "src/ui-icons/icon_nav_market_32.json",
+          "48": "src/ui-icons/icon_nav_market_48.json"
+        }
+      },
+      {
+        "symbol": "ic-nav-manage",
+        "slug": "icon_nav_manage",
+        "label": "经营总览",
+        "semantic": "底部导航·经营总览",
+        "color": "#2f6f8f",
+        "files": {
+          "24": "icon_nav_manage_24.png",
+          "32": "icon_nav_manage_32.png",
+          "48": "icon_nav_manage_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_nav_manage_24.json",
+          "32": "src/ui-icons/icon_nav_manage_32.json",
+          "48": "src/ui-icons/icon_nav_manage_48.json"
+        }
+      },
+      {
+        "symbol": "ic-nav-more",
+        "slug": "icon_nav_more",
+        "label": "更多",
+        "semantic": "底部导航·更多",
+        "color": "#6b4226",
+        "files": {
+          "24": "icon_nav_more_24.png",
+          "32": "icon_nav_more_32.png",
+          "48": "icon_nav_more_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_nav_more_24.json",
+          "32": "src/ui-icons/icon_nav_more_32.json",
+          "48": "src/ui-icons/icon_nav_more_48.json"
+        }
+      },
+      {
+        "symbol": "ic-close",
+        "slug": "icon_close",
+        "label": "关闭",
+        "semantic": "关闭抽屉/弹层",
+        "color": "#2a2723",
+        "files": {
+          "24": "icon_close_24.png",
+          "32": "icon_close_32.png",
+          "48": "icon_close_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_close_24.json",
+          "32": "src/ui-icons/icon_close_32.json",
+          "48": "src/ui-icons/icon_close_48.json"
+        }
+      },
+      {
+        "symbol": "ic-lineage",
+        "slug": "icon_lineage",
+        "label": "看谱系",
+        "semantic": "查看谱系",
+        "color": "#6b4226",
+        "files": {
+          "24": "icon_lineage_24.png",
+          "32": "icon_lineage_32.png",
+          "48": "icon_lineage_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_lineage_24.json",
+          "32": "src/ui-icons/icon_lineage_32.json",
+          "48": "src/ui-icons/icon_lineage_48.json"
+        }
+      },
+      {
+        "symbol": "ic-pairing",
+        "slug": "icon_pairing",
+        "label": "配对规划",
+        "semantic": "配对规划入口",
+        "color": "#a33a2b",
+        "files": {
+          "24": "icon_pairing_24.png",
+          "32": "icon_pairing_32.png",
+          "48": "icon_pairing_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_pairing_24.json",
+          "32": "src/ui-icons/icon_pairing_32.json",
+          "48": "src/ui-icons/icon_pairing_48.json"
+        }
+      },
+      {
+        "symbol": "ic-move-habitat",
+        "slug": "icon_move_habitat",
+        "label": "移馆",
+        "semantic": "移馆规划",
+        "color": "#2f6f8f",
+        "files": {
+          "24": "icon_move_habitat_24.png",
+          "32": "icon_move_habitat_32.png",
+          "48": "icon_move_habitat_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_move_habitat_24.json",
+          "32": "src/ui-icons/icon_move_habitat_32.json",
+          "48": "src/ui-icons/icon_move_habitat_48.json"
+        }
+      },
+      {
+        "symbol": "ic-transfer-reserve",
+        "slug": "icon_transfer_reserve",
+        "label": "普通合规移交",
+        "semantic": "普通合规移交到保护区",
+        "color": "#2f6b4f",
+        "files": {
+          "24": "icon_transfer_reserve_24.png",
+          "32": "icon_transfer_reserve_32.png",
+          "48": "icon_transfer_reserve_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_transfer_reserve_24.json",
+          "32": "src/ui-icons/icon_transfer_reserve_32.json",
+          "48": "src/ui-icons/icon_transfer_reserve_48.json"
+        }
+      },
+      {
+        "symbol": "ic-sell",
+        "slug": "icon_sell",
+        "label": "出售/移出园区",
+        "semantic": "出售或移出园区",
+        "color": "#a33a2b",
+        "files": {
+          "24": "icon_sell_24.png",
+          "32": "icon_sell_32.png",
+          "48": "icon_sell_48.png"
+        },
+        "recipes": {
+          "24": "src/ui-icons/icon_sell_24.json",
+          "32": "src/ui-icons/icon_sell_32.json",
+          "48": "src/ui-icons/icon_sell_48.json"
+        }
+      }
+    ]
+  },
+  "patterns": {
+    "count": 10,
+    "badges": 4,
+    "total": 14,
+    "dir": "patterns/",
+    "items": [
+      {
+        "file": "patterns/pattern_bamboo.png",
+        "source": "src/patterns/pattern_bamboo.json",
+        "width": 32,
+        "height": 32,
+        "type": "pattern",
+        "tileable": true,
+        "transparent": true,
+        "purpose": "竹叶纹样（透明底可平铺）"
+      },
+      {
+        "file": "patterns/pattern_water.png",
+        "source": "src/patterns/pattern_water.json",
+        "width": 32,
+        "height": 32,
+        "type": "pattern",
+        "tileable": true,
+        "transparent": true,
+        "purpose": "水波纹样（透明底可平铺）"
+      },
+      {
+        "file": "patterns/pattern_wood.png",
+        "source": "src/patterns/pattern_wood.json",
+        "width": 32,
+        "height": 32,
+        "type": "pattern",
+        "tileable": true,
+        "transparent": true,
+        "purpose": "木纹纹样（透明底可平铺）"
+      },
+      {
+        "file": "patterns/pattern_awning.png",
+        "source": "src/patterns/pattern_awning.json",
+        "width": 32,
+        "height": 32,
+        "type": "pattern",
+        "tileable": true,
+        "transparent": true,
+        "purpose": "遮阳棚条纹（透明底可平铺）"
+      },
+      {
+        "file": "patterns/pattern_paw.png",
+        "source": "src/patterns/pattern_paw.json",
+        "width": 32,
+        "height": 32,
+        "type": "pattern",
+        "tileable": true,
+        "transparent": true,
+        "purpose": "爪印纹样（透明底可平铺）"
+      },
+      {
+        "file": "patterns/pattern_paper.png",
+        "source": "src/patterns/pattern_paper.json",
+        "width": 32,
+        "height": 32,
+        "type": "pattern",
+        "tileable": true,
+        "transparent": true,
+        "purpose": "纸纹纤维（透明底可平铺）"
+      },
+      {
+        "file": "patterns/pattern_grass.png",
+        "source": "src/patterns/pattern_grass.json",
+        "width": 32,
+        "height": 32,
+        "type": "pattern",
+        "tileable": true,
+        "transparent": true,
+        "purpose": "草地图案（透明底可平铺）"
+      },
+      {
+        "file": "patterns/pattern_fence.png",
+        "source": "src/patterns/pattern_fence.json",
+        "width": 32,
+        "height": 32,
+        "type": "pattern",
+        "tileable": true,
+        "transparent": true,
+        "purpose": "木栅栏图案（透明底可平铺）"
+      },
+      {
+        "file": "patterns/pattern_stone.png",
+        "source": "src/patterns/pattern_stone.json",
+        "width": 32,
+        "height": 32,
+        "type": "pattern",
+        "tileable": true,
+        "transparent": true,
+        "purpose": "石板路图案（透明底可平铺）"
+      },
+      {
+        "file": "patterns/pattern_bunting.png",
+        "source": "src/patterns/pattern_bunting.json",
+        "width": 32,
+        "height": 32,
+        "type": "pattern",
+        "tileable": true,
+        "transparent": true,
+        "purpose": "派对彩旗图案（透明底可平铺）"
+      },
+      {
+        "file": "patterns/badge_guardian_64.png",
+        "source": "src/patterns/badge_guardian_64.json",
+        "width": 64,
+        "height": 64,
+        "type": "badge",
+        "tileable": false,
+        "transparent": true,
+        "purpose": "守护者之星徽章（64×64 透明）"
+      },
+      {
+        "file": "patterns/badge_conservation_64.png",
+        "source": "src/patterns/badge_conservation_64.json",
+        "width": 64,
+        "height": 64,
+        "type": "badge",
+        "tileable": false,
+        "transparent": true,
+        "purpose": "保育绿叶徽章（64×64 透明）"
+      },
+      {
+        "file": "patterns/badge_welcome_48.png",
+        "source": "src/patterns/badge_welcome_48.json",
+        "width": 48,
+        "height": 48,
+        "type": "badge",
+        "tileable": false,
+        "transparent": true,
+        "purpose": "迎宾爪印徽章（48×48 透明）"
+      },
+      {
+        "file": "patterns/frame_leaf_64.png",
+        "source": "src/patterns/frame_leaf_64.json",
+        "width": 64,
+        "height": 64,
+        "type": "frame",
+        "tileable": false,
+        "transparent": true,
+        "purpose": "藤叶角饰边框（64×64 透明，中空）"
+      }
+    ]
+  },
+  "batch4": {
+    "description": "全量动物/建筑补齐 + 51 功能图标×3 尺寸 + 10 平铺图案 + 4 装饰徽章/边框",
+    "generated_with": "Pixelbolt 0.24.0 bundled CLI (same engine as pixelbolt plugin) + plugin pixel_validate spot-check",
+    "animals_added": 127,
+    "buildings_added": 19,
+    "ui_icons_added": 153,
+    "patterns_added": 14,
+    "reused_animals": 19,
+    "reused_buildings": 28
+  }
+}

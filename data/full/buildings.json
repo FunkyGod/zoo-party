@@ -1,0 +1,1963 @@
+{
+  "meta": {
+    "source": "docs/design/final/04-facilities-staff-visitors.md (LT2.4 · 2026-12-22)",
+    "count": 47,
+    "uniqueIds": 47,
+    "categories": [
+      "功能设施",
+      "小型展示",
+      "景观",
+      "栖地",
+      "栖地（半水生）",
+      "栖地（寒带/极地）",
+      "水族馆",
+      "道路",
+      "飞行鸟舍"
+    ],
+    "extractionNotes": [
+      "每行对应 final/04 建筑47种表的一行；capacityOrEffectRaw 为表中“容量/模块”原文，structuredCapacity 仅从原文正则抽取可识别数值，不新增规则。",
+      "maintenanceByLevel/upgradeCostByLevel 单位：G 或按表头口径；空格/斜杠数值保持原顺序。",
+      "assetSlug 采用与工程 assets/pixel 一致的 bld_* 命名；suggestedFileName 为建议 PNG 文件名。"
+    ],
+    "ruleNotes": [
+      "**景观值 / 4-邻口径（LT2.3 统一，与00 §7一致）**：各建筑/道路 `景观` 为**景观值**：林荫大道1/格、彩旗路2/格、花坛2、遮阳棚2、吉祥物雕像6、喷泉广场8。**4-邻景观**：目标栖地上下左右4邻格中属于 `{bld_avenue,bld_flag_path,bld_flowerbed,bld_shade,bld_fountain,bld_statue}` 的**建筑格数**（含林荫/彩旗路；喷泉广场占格每格都算，要求≥2的物种需4邻至少2格上述对象），不按景观值之和；`env_ok`基础环境景观需≥1。**导览 `L_route`**：从科普馆出发沿4-邻BFS到选定2–4展点的最短连通路径（按展点选择序串联、同长取字典序最小），途经有效景观格的景观值（avenue1/flag2/flowerbed2/shade2/fountain8/statue6）**按格去重后求和**（同格仅计一次）；`≥16`且无噪音抗议→5、12..15→4、6..11→3、1..5→2、0或邻接抗议/舞台噪音→1。`bld_fountain`休憩40人/日+景值8，借L_route消费获得真实策略价值。",
+      "育幼工作量统一2+ceil(幼体/6)；个体物种常规按只、群计价物种按完整责任群算WU，实际体积/食料/生态个体不缩减。培训/工资倍率/休息与疲劳见正文，不能额外满额研究。",
+      "舞台/彩旗/雕像活动详GDD第8节，原表的全园SA/科普额外客流不并行生效：仅真实参加活动者增满意、同钱包与时间不变。育幼室无虚拟水体/飞行容量，大型陆生不凭标准位绕过原馆面积。六客群“休憩与卫生敏感/洗手间偏好”（family、senior等）以 P10/P13 的卫生满足率/洗手间可达容量/清洁负荷展示与 06 `inc_sanitation`/`inc_fall`/`inc_foodpoison` 等预警/修正体现；本版只做派生展示与预警，不新增 Hi 卫生项、不改 Hi 数值。",
+      "## LT2.4 产品决策回填注（不改变对象计数47/11/6）\n\n1. **派对新规（PD-06）**：滚动7个经营日（当前经营日及之前6日）内按场次排序，最多3场“满额”派对（第1–3场舞台基础M_ad=12/15/18）；第4场起超出场次仅**舞台基础M_ad**减半：`floor(12/2)=6`、`floor(15/2)=7`、`floor(18/2)=9`；无主持在该结果上再按既有半取整：`floor(6/2)=3`、`floor(7/2)=3`、`floor(9/2)=4`；**合格主持+6、彩旗≥3格+3、连通雕像+3、本地定向宣传+mkt_local+6另计且不折半**，`M_ad`总封顶30不变；派对参与者SA满意加成（舞台8/10/12无主持半、主持+4、雕像+2）另按原公式不改数值。D100成熟园单日舞台派对为滚动窗内第1场（满额），`M_ad=24`、净+1555、扣150G后+1405的旧算例保持不变；连续派对递减/上限与边界算例见08。\n2. **票务/限流新字段（PD-01）**：`bld_ticket` 行同步 `ticket_price` 与 `entry_cap`；新档默认 `ticket_price=20`（与08早期纸面一致；D100成熟表 `P=25` 是玩家/夹具手设值，不因默认改变旧算例）与默认 `entry_cap=0/自动`（按入口/售票/路段自然容量；可手设当日上限，0/关闭=自动）；入口自助30人/日首周足够，新档默认不建售票处；08 §1/§2.1 的 25/36/44/44/49 为纸面教学/夹具手设值。字段仅定义默认/保存/生效时点，不改00/01唯一客流基式。\n3. **卫生可见性（P1-6）**：`bld_restroom`卫生容量、`wrk_cleaner`卫生负荷12/15（休息室15）、`bld_recycling`负荷×0.8与六客群卫生敏感说明，与 `02/11 P10/P13` 的“卫生满足率/洗手间可达容量/清洁负荷/建议”展示口径对齐；本版不改Hi数值与公式，只增只读展示、预警与建议；预警阈值/事故后果仍以06为准。"
+    ]
+  },
+  "buildings": [
+    {
+      "id": "bld_stone_path",
+      "nameZh": "石板路",
+      "nameEn": "Stone Path",
+      "category": "道路",
+      "categoryRaw": "石板路/道路",
+      "assetSlug": "bld_stone_path",
+      "suggestedFileName": "bld_stone_path.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 0,
+      "costG": 10,
+      "maintenanceRaw": "0",
+      "maintenanceByLevel": [
+        0
+      ],
+      "upgradeCostRaw": "—",
+      "upgradeCostByLevel": [],
+      "capacityOrEffectRaw": "通行 25 人/日/格",
+      "structuredCapacity": {
+        "roadThroughputPerDay": 25
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_stone_path | 石板路/道路 | 1×1(否) | 0 | 10 | 0 | — | 通行 25 人/日/格 | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_avenue",
+      "nameZh": "林荫大道",
+      "nameEn": "Tree-lined Avenue",
+      "category": "道路",
+      "categoryRaw": "林荫大道/道路",
+      "assetSlug": "bld_avenue",
+      "suggestedFileName": "bld_avenue.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 0,
+      "costG": 30,
+      "maintenanceRaw": "0",
+      "maintenanceByLevel": [
+        0
+      ],
+      "upgradeCostRaw": "—",
+      "upgradeCostByLevel": [],
+      "capacityOrEffectRaw": "通行 45；景观 1/格；4-邻栖地计环境景观",
+      "structuredCapacity": {
+        "roadThroughputPerDay": 45,
+        "landscapeValue": 1
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_avenue | 林荫大道/道路 | 1×1(否) | 0 | 30 | 0 | — | 通行 45；景观 1/格；4-邻栖地计环境景观 | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_flag_path",
+      "nameZh": "派对彩旗路",
+      "nameEn": "Party Flag Path",
+      "category": "道路",
+      "categoryRaw": "派对彩旗路/道路",
+      "assetSlug": "bld_flag_path",
+      "suggestedFileName": "bld_flag_path.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 0,
+      "costG": 45,
+      "maintenanceRaw": "0",
+      "maintenanceByLevel": [
+        0
+      ],
+      "upgradeCostRaw": "—",
+      "upgradeCostByLevel": [],
+      "capacityOrEffectRaw": "通行 35；景观 2/格；4-邻栖地计环境景观；派对日连通≥3格派对客流+3",
+      "structuredCapacity": {
+        "roadThroughputPerDay": 35,
+        "landscapeValue": 2
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "口碑≥50 或 Day≥5",
+      "rawRow": "| bld_flag_path | 派对彩旗路/道路 | 1×1(否) | 0 | 45 | 0 | — | 通行 35；景观 2/格；4-邻栖地计环境景观；派对日连通≥3格派对客流+3 | 按动物卡硬条件与岗位覆盖/WU | 口碑≥50 或 Day≥5 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_hab_small",
+      "nameZh": "小型栖地",
+      "nameEn": "Small Habitat",
+      "category": "栖地",
+      "categoryRaw": "小型栖地/栖地",
+      "assetSlug": "bld_hab_small",
+      "suggestedFileName": "bld_hab_small.png",
+      "sizeRaw": "2×2(方形/视觉旋转)",
+      "footprint": {
+        "width": 2,
+        "height": 2,
+        "rotatable": false,
+        "visualRotationOnly": true
+      },
+      "constructionMinutes": 240,
+      "costG": 120,
+      "maintenanceRaw": "3/4/5",
+      "maintenanceByLevel": [
+        3,
+        4,
+        5
+      ],
+      "upgradeCostRaw": "96/144",
+      "upgradeCostByLevel": [
+        96,
+        144
+      ],
+      "capacityOrEffectRaw": "容纳2/3/4；观赏60/75/90",
+      "structuredCapacity": {
+        "containCapacityByLevel": [
+          2,
+          3,
+          4
+        ],
+        "viewingCapacityByLevel": [
+          60,
+          75,
+          90
+        ]
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_hab_small | 小型栖地/栖地 | 2×2(方形/视觉旋转) | 240 | 120 | 3/4/5 | 96/144 | 容纳2/3/4；观赏60/75/90 | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_hab_medium",
+      "nameZh": "中型栖地",
+      "nameEn": "Medium Habitat",
+      "category": "栖地",
+      "categoryRaw": "中型栖地/栖地",
+      "assetSlug": "bld_hab_medium",
+      "suggestedFileName": "bld_hab_medium.png",
+      "sizeRaw": "2×3(可转3×2)",
+      "footprint": {
+        "width": 2,
+        "height": 3,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 260,
+      "maintenanceRaw": "6/7/8",
+      "maintenanceByLevel": [
+        6,
+        7,
+        8
+      ],
+      "upgradeCostRaw": "208/312",
+      "upgradeCostByLevel": [
+        208,
+        312
+      ],
+      "capacityOrEffectRaw": "容纳4/5/6；观赏110/138/165",
+      "structuredCapacity": {
+        "containCapacityByLevel": [
+          4,
+          5,
+          6
+        ],
+        "viewingCapacityByLevel": [
+          110,
+          138,
+          165
+        ]
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_hab_medium | 中型栖地/栖地 | 2×3(可转3×2) | 240 | 260 | 6/7/8 | 208/312 | 容纳4/5/6；观赏110/138/165 | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_hab_large",
+      "nameZh": "大型栖地",
+      "nameEn": "Large Habitat",
+      "category": "栖地",
+      "categoryRaw": "大型栖地/栖地",
+      "assetSlug": "bld_hab_large",
+      "suggestedFileName": "bld_hab_large.png",
+      "sizeRaw": "3×3(方形/视觉旋转)",
+      "footprint": {
+        "width": 3,
+        "height": 3,
+        "rotatable": false,
+        "visualRotationOnly": true
+      },
+      "constructionMinutes": 480,
+      "costG": 480,
+      "maintenanceRaw": "10/11/12",
+      "maintenanceByLevel": [
+        10,
+        11,
+        12
+      ],
+      "upgradeCostRaw": "384/576",
+      "upgradeCostByLevel": [
+        384,
+        576
+      ],
+      "capacityOrEffectRaw": "容纳5/6/7；观赏180/225/270",
+      "structuredCapacity": {
+        "containCapacityByLevel": [
+          5,
+          6,
+          7
+        ],
+        "viewingCapacityByLevel": [
+          180,
+          225,
+          270
+        ]
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "口碑≥55 或 Day≥8",
+      "rawRow": "| bld_hab_large | 大型栖地/栖地 | 3×3(方形/视觉旋转) | 480 | 480 | 10/11/12 | 384/576 | 容纳5/6/7；观赏180/225/270 | 按动物卡硬条件与岗位覆盖/WU | 口碑≥55 或 Day≥8 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_pool",
+      "nameZh": "水栖池",
+      "nameEn": "Aquatic Pool",
+      "category": "栖地",
+      "categoryRaw": "水栖池/栖地",
+      "assetSlug": "bld_pool",
+      "suggestedFileName": "bld_pool.png",
+      "sizeRaw": "3×3(方形/视觉旋转)",
+      "footprint": {
+        "width": 3,
+        "height": 3,
+        "rotatable": false,
+        "visualRotationOnly": true
+      },
+      "constructionMinutes": 240,
+      "costG": 320,
+      "maintenanceRaw": "8/9/10",
+      "maintenanceByLevel": [
+        8,
+        9,
+        10
+      ],
+      "upgradeCostRaw": "256/384",
+      "upgradeCostByLevel": [
+        256,
+        384
+      ],
+      "capacityOrEffectRaw": "容纳4/5/6；观赏120/150/180",
+      "structuredCapacity": {
+        "containCapacityByLevel": [
+          4,
+          5,
+          6
+        ],
+        "viewingCapacityByLevel": [
+          120,
+          150,
+          180
+        ]
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "口碑≥45 或 Day≥3",
+      "rawRow": "| bld_pool | 水栖池/栖地 | 3×3(方形/视觉旋转) | 240 | 320 | 8/9/10 | 256/384 | 容纳4/5/6；观赏120/150/180 | 按动物卡硬条件与岗位覆盖/WU | 口碑≥45 或 Day≥3 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_tropical",
+      "nameZh": "热带温室",
+      "nameEn": "Tropical Greenhouse",
+      "category": "栖地",
+      "categoryRaw": "热带温室/栖地",
+      "assetSlug": "bld_tropical",
+      "suggestedFileName": "bld_tropical.png",
+      "sizeRaw": "3×3(方形/视觉旋转)",
+      "footprint": {
+        "width": 3,
+        "height": 3,
+        "rotatable": false,
+        "visualRotationOnly": true
+      },
+      "constructionMinutes": 480,
+      "costG": 420,
+      "maintenanceRaw": "9/10/11",
+      "maintenanceByLevel": [
+        9,
+        10,
+        11
+      ],
+      "upgradeCostRaw": "336/504",
+      "upgradeCostByLevel": [
+        336,
+        504
+      ],
+      "capacityOrEffectRaw": "容纳4/5/6；观赏110/138/165",
+      "structuredCapacity": {
+        "containCapacityByLevel": [
+          4,
+          5,
+          6
+        ],
+        "viewingCapacityByLevel": [
+          110,
+          138,
+          165
+        ]
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "口碑≥55 或 Day≥8",
+      "rawRow": "| bld_tropical | 热带温室/栖地 | 3×3(方形/视觉旋转) | 480 | 420 | 9/10/11 | 336/504 | 容纳4/5/6；观赏110/138/165 | 按动物卡硬条件与岗位覆盖/WU | 口碑≥55 或 Day≥8 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_ticket",
+      "nameZh": "售票处",
+      "nameEn": "Ticket Booth",
+      "category": "功能设施",
+      "categoryRaw": "售票处/功能设施",
+      "assetSlug": "bld_ticket",
+      "suggestedFileName": "bld_ticket.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 40,
+      "maintenanceRaw": "2/3/4",
+      "maintenanceByLevel": [
+        2,
+        3,
+        4
+      ],
+      "upgradeCostRaw": "32/48",
+      "upgradeCostByLevel": [
+        32,
+        48
+      ],
+      "capacityOrEffectRaw": "售票容量80/120/160(需售票员；未完成2WU/日则本座容量0，仅入口自助30人/日)；**新档默认不建售票处**：入口自助30人/日足够首周，预计N>30或排队时再建；保存字段 `ticket_price`（票价P 0–80步进5，**新档默认20**，显示实时预估今日D/N、票务收入、满意度/口碑影响，修改自下一合法15分钟批次生效）与 `entry_cap`（日入园限流：**新档默认0/自动=按入口/售票/路段自然容量**，可手设当日上限，0/关闭=自动，显示预约/到访预测；08 §1/§2.1 的 25/36/44/44/49 为纸面教学/夹具手设值）",
+      "structuredCapacity": {
+        "ticketCapacityByLevel": [
+          80,
+          120,
+          160
+        ]
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_ticket | 售票处/功能设施 | 1×1(否) | 240 | 40 | 2/3/4 | 32/48 | 售票容量80/120/160(需售票员；未完成2WU/日则本座容量0，仅入口自助30人/日)；**新档默认不建售票处**：入口自助30人/日足够首周，预计N>30或排队时再建；保存字段 `ticket_price`（票价P 0–80步进5，**新档默认20**，显示实时预估今日D/N、票务收入、满意度/口碑影响，修改自下一合法15分钟批次生效）与 `entry_cap`（日入园限流：**新档默认0/自动=按入口/售票/路段自然容量**，可手设当日上限，0/关闭=自动，显示预约/到访预测；08 §1/§2.1 的 25/36/44/44/49 为纸面教学/夹具手设值） | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_restroom",
+      "nameZh": "洗手间",
+      "nameEn": "Restroom",
+      "category": "功能设施",
+      "categoryRaw": "洗手间/功能设施",
+      "assetSlug": "bld_restroom",
+      "suggestedFileName": "bld_restroom.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 60,
+      "maintenanceRaw": "3/4/5",
+      "maintenanceByLevel": [
+        3,
+        4,
+        5
+      ],
+      "upgradeCostRaw": "48/72",
+      "upgradeCostByLevel": [
+        48,
+        72
+      ],
+      "capacityOrEffectRaw": "卫生容量80/120/160×a(d)；P10/P13 派生展示“卫生满足率/洗手间可达容量/清洁负荷/建议”（只读展示与预警，本版不改 Hi 数值与公式）",
+      "structuredCapacity": {
+        "restroomCapacityByLevel": [
+          80,
+          120,
+          160
+        ]
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_restroom | 洗手间/功能设施 | 1×1(否) | 240 | 60 | 3/4/5 | 48/72 | 卫生容量80/120/160×a(d)；P10/P13 派生展示“卫生满足率/洗手间可达容量/清洁负荷/建议”（只读展示与预警，本版不改 Hi 数值与公式） | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_snack",
+      "nameZh": "餐饮店",
+      "nameEn": "Snack Shop",
+      "category": "功能设施",
+      "categoryRaw": "餐饮店/功能设施",
+      "assetSlug": "bld_snack",
+      "suggestedFileName": "bld_snack.png",
+      "sizeRaw": "2×1(可转1×2)",
+      "footprint": {
+        "width": 2,
+        "height": 1,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 90,
+      "maintenanceRaw": "4/5/6",
+      "maintenanceByLevel": [
+        4,
+        5,
+        6
+      ],
+      "upgradeCostRaw": "72/108",
+      "upgradeCostByLevel": [
+        72,
+        108
+      ],
+      "capacityOrEffectRaw": "服务容量60/90/120×a(d)；客单15 G",
+      "structuredCapacity": {
+        "serviceCapacityByLevel": [
+          60,
+          90,
+          120
+        ]
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_snack | 餐饮店/功能设施 | 2×1(可转1×2) | 240 | 90 | 4/5/6 | 72/108 | 服务容量60/90/120×a(d)；客单15 G | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_gift",
+      "nameZh": "纪念品店",
+      "nameEn": "Gift Shop",
+      "category": "功能设施",
+      "categoryRaw": "纪念品店/功能设施",
+      "assetSlug": "bld_gift",
+      "suggestedFileName": "bld_gift.png",
+      "sizeRaw": "2×1(可转1×2)",
+      "footprint": {
+        "width": 2,
+        "height": 1,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 110,
+      "maintenanceRaw": "4/5/6",
+      "maintenanceByLevel": [
+        4,
+        5,
+        6
+      ],
+      "upgradeCostRaw": "88/132",
+      "upgradeCostByLevel": [
+        88,
+        132
+      ],
+      "capacityOrEffectRaw": "服务容量40/60/80×a(d)；客单22 G",
+      "structuredCapacity": {
+        "serviceCapacityByLevel": [
+          40,
+          60,
+          80
+        ]
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_gift | 纪念品店/功能设施 | 2×1(可转1×2) | 240 | 110 | 4/5/6 | 88/132 | 服务容量40/60/80×a(d)；客单22 G | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_firstaid",
+      "nameZh": "医务室",
+      "nameEn": "First Aid Station",
+      "category": "功能设施",
+      "categoryRaw": "医务室/功能设施",
+      "assetSlug": "bld_firstaid",
+      "suggestedFileName": "bld_firstaid.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 80,
+      "maintenanceRaw": "3/4/5",
+      "maintenanceByLevel": [
+        3,
+        4,
+        5
+      ],
+      "upgradeCostRaw": "64/96",
+      "upgradeCostByLevel": [
+        64,
+        96
+      ],
+      "capacityOrEffectRaw": "d≤8且≥1兽医在岗：3类游客事故损失减免50/60/70%",
+      "structuredCapacity": {},
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "口碑≥50 或 Day≥5",
+      "rawRow": "| bld_firstaid | 医务室/功能设施 | 1×1(否) | 240 | 80 | 3/4/5 | 64/96 | d≤8且≥1兽医在岗：3类游客事故损失减免50/60/70% | 按动物卡硬条件与岗位覆盖/WU | 口碑≥50 或 Day≥5 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_security",
+      "nameZh": "保安亭",
+      "nameEn": "Security Booth",
+      "category": "功能设施",
+      "categoryRaw": "保安亭/功能设施",
+      "assetSlug": "bld_security",
+      "suggestedFileName": "bld_security.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 70,
+      "maintenanceRaw": "3/4/5",
+      "maintenanceByLevel": [
+        3,
+        4,
+        5
+      ],
+      "upgradeCostRaw": "56/84",
+      "upgradeCostByLevel": [
+        56,
+        84
+      ],
+      "capacityOrEffectRaw": "d≤8且≥1保安在岗：安保值+5/+8/+12(多座取最高)",
+      "structuredCapacity": {},
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_security | 保安亭/功能设施 | 1×1(否) | 240 | 70 | 3/4/5 | 56/84 | d≤8且≥1保安在岗：安保值+5/+8/+12(多座取最高) | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_feedstore",
+      "nameZh": "饲料仓库",
+      "nameEn": "Feed Warehouse",
+      "category": "功能设施",
+      "categoryRaw": "饲料仓库/功能设施",
+      "assetSlug": "bld_feedstore",
+      "suggestedFileName": "bld_feedstore.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 65,
+      "maintenanceRaw": "2",
+      "maintenanceByLevel": [
+        2
+      ],
+      "upgradeCostRaw": "—",
+      "upgradeCostByLevel": [],
+      "capacityOrEffectRaw": "动物日成本×0.9；全园最多1座生效",
+      "structuredCapacity": {},
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_feedstore | 饲料仓库/功能设施 | 1×1(否) | 240 | 65 | 2 | — | 动物日成本×0.9；全园最多1座生效 | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_vetclinic",
+      "nameZh": "兽医站",
+      "nameEn": "Vet Clinic",
+      "category": "功能设施",
+      "categoryRaw": "兽医站/功能设施",
+      "assetSlug": "bld_vetclinic",
+      "suggestedFileName": "bld_vetclinic.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 100,
+      "maintenanceRaw": "4/5/6",
+      "maintenanceByLevel": [
+        4,
+        5,
+        6
+      ],
+      "upgradeCostRaw": "80/120",
+      "upgradeCostByLevel": [
+        80,
+        120
+      ],
+      "capacityOrEffectRaw": "≥1兽医在岗：全园疾病概率×0.7/×0.6/×0.5",
+      "structuredCapacity": {},
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "口碑≥50 或 Day≥5",
+      "rawRow": "| bld_vetclinic | 兽医站/功能设施 | 1×1(否) | 240 | 100 | 4/5/6 | 80/120 | ≥1兽医在岗：全园疾病概率×0.7/×0.6/×0.5 | 按动物卡硬条件与岗位覆盖/WU | 口碑≥50 或 Day≥5 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_staffroom",
+      "nameZh": "员工休息室",
+      "nameEn": "Staff Room",
+      "category": "功能设施",
+      "categoryRaw": "员工休息室/功能设施",
+      "assetSlug": "bld_staffroom",
+      "suggestedFileName": "bld_staffroom.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 75,
+      "maintenanceRaw": "3",
+      "maintenanceByLevel": [
+        3
+      ],
+      "upgradeCostRaw": "—",
+      "upgradeCostByLevel": [],
+      "capacityOrEffectRaw": "最多1座：饲养员3→4、兽医4→5、清洁工12→15；欠薪效率×0.5→×0.75；`inc_staffinjury`×0.7",
+      "structuredCapacity": {},
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "Day≥8 或 员工≥3",
+      "rawRow": "| bld_staffroom | 员工休息室/功能设施 | 1×1(否) | 240 | 75 | 3 | — | 最多1座：饲养员3→4、兽医4→5、清洁工12→15；欠薪效率×0.5→×0.75；`inc_staffinjury`×0.7 | 按动物卡硬条件与岗位覆盖/WU | Day≥8 或 员工≥3 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_party_stage",
+      "nameZh": "派对舞台",
+      "nameEn": "Party Stage",
+      "category": "功能设施",
+      "categoryRaw": "派对舞台/功能设施",
+      "assetSlug": "bld_party_stage",
+      "suggestedFileName": "bld_party_stage.png",
+      "sizeRaw": "2×1(可转1×2)",
+      "footprint": {
+        "width": 2,
+        "height": 1,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 150,
+      "maintenanceRaw": "5/6/7",
+      "maintenanceByLevel": [
+        5,
+        6,
+        7
+      ],
+      "upgradeCostRaw": "120/180",
+      "upgradeCostByLevel": [
+        120,
+        180
+      ],
+      "capacityOrEffectRaw": "派对必需；客流加成12/15/18、SA加成8/10/12（无主持基础均减半）；主持+6/+4/+0.05；**滚动7个经营日（当前经营日及之前6日）内按场次排序：第1–3场舞台基础M_ad满额（12/15/18），第4场起超出场次仅舞台基础M_ad减半：12/15/18→floor半=6/7/9；无主持在该结果上再按既有半取整=3/3/4；合格主持+6、彩旗≥3格+3、连通雕像+3、本地定向宣传mkt_local+6另计不折半；M_ad总封顶30不变；D100单日派对为窗口第1场，原M_ad=24及+1555/+1405不变**；SA加成/主持/雕像满意项仍按原表，不由本规则改数值；4-邻栖地派对日W−10、inc_noise风险升",
+      "structuredCapacity": {},
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "Day≥10 且 口碑≥60",
+      "rawRow": "| bld_party_stage | 派对舞台/功能设施 | 2×1(可转1×2) | 480 | 150 | 5/6/7 | 120/180 | 派对必需；客流加成12/15/18、SA加成8/10/12（无主持基础均减半）；主持+6/+4/+0.05；**滚动7个经营日（当前经营日及之前6日）内按场次排序：第1–3场舞台基础M_ad满额（12/15/18），第4场起超出场次仅舞台基础M_ad减半：12/15/18→floor半=6/7/9；无主持在该结果上再按既有半取整=3/3/4；合格主持+6、彩旗≥3格+3、连通雕像+3、本地定向宣传mkt_local+6另计不折半；M_ad总封顶30不变；D100单日派对为窗口第1场，原M_ad=24及+1555/+1405不变**；SA加成/主持/雕像满意项仍按原表，不由本规则改数值；4-邻栖地派对日W−10、inc_noise风险升 | 按动物卡硬条件与岗位覆盖/WU | Day≥10 且 口碑≥60 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_science",
+      "nameZh": "科普馆",
+      "nameEn": "Science Hall",
+      "category": "功能设施",
+      "categoryRaw": "科普馆/功能设施",
+      "assetSlug": "bld_science",
+      "suggestedFileName": "bld_science.png",
+      "sizeRaw": "2×1(可转1×2)",
+      "footprint": {
+        "width": 2,
+        "height": 1,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 130,
+      "maintenanceRaw": "5/6/7",
+      "maintenanceByLevel": [
+        5,
+        6,
+        7
+      ],
+      "upgradeCostRaw": "104/156",
+      "upgradeCostByLevel": [
+        104,
+        156
+      ],
+      "capacityOrEffectRaw": "d≤8且≥1导览员：研究工位1/2/3；实际讲解与捐赠倍率1.3/1.45/1.6；每物种5主题科普词条位 `edu_topic_1..5`（LT2）；`exp_guided_tour` 前置Lv≥1；不再加旧科普客流",
+      "structuredCapacity": {
+        "researchWorkstationsByLevel": [
+          1,
+          2,
+          3
+        ]
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "Day≥6 且 口碑≥50",
+      "rawRow": "| bld_science | 科普馆/功能设施 | 2×1(可转1×2) | 480 | 130 | 5/6/7 | 104/156 | d≤8且≥1导览员：研究工位1/2/3；实际讲解与捐赠倍率1.3/1.45/1.6；每物种5主题科普词条位 `edu_topic_1..5`（LT2）；`exp_guided_tour` 前置Lv≥1；不再加旧科普客流 | 按动物卡硬条件与岗位覆盖/WU | Day≥6 且 口碑≥50 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_recycling",
+      "nameZh": "垃圾回收站",
+      "nameEn": "Recycling Station",
+      "category": "功能设施",
+      "categoryRaw": "垃圾回收站/功能设施",
+      "assetSlug": "bld_recycling",
+      "suggestedFileName": "bld_recycling.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 50,
+      "maintenanceRaw": "2",
+      "maintenanceByLevel": [
+        2
+      ],
+      "upgradeCostRaw": "—",
+      "upgradeCostByLevel": [],
+      "capacityOrEffectRaw": "卫生负荷×0.8；全园最多1座生效",
+      "structuredCapacity": {},
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_recycling | 垃圾回收站/功能设施 | 1×1(否) | 240 | 50 | 2 | — | 卫生负荷×0.8；全园最多1座生效 | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_flowerbed",
+      "nameZh": "花坛",
+      "nameEn": "Flowerbed",
+      "category": "景观",
+      "categoryRaw": "花坛/景观",
+      "assetSlug": "bld_flowerbed",
+      "suggestedFileName": "bld_flowerbed.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 0,
+      "costG": 15,
+      "maintenanceRaw": "0",
+      "maintenanceByLevel": [
+        0
+      ],
+      "upgradeCostRaw": "—",
+      "upgradeCostByLevel": [],
+      "capacityOrEffectRaw": "景观2；4-邻栖地提供环境景观",
+      "structuredCapacity": {
+        "landscapeValue": 2
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_flowerbed | 花坛/景观 | 1×1(否) | 0 | 15 | 0 | — | 景观2；4-邻栖地提供环境景观 | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_shade",
+      "nameZh": "遮阳棚",
+      "nameEn": "Shade Canopy",
+      "category": "景观",
+      "categoryRaw": "遮阳棚/景观",
+      "assetSlug": "bld_shade",
+      "suggestedFileName": "bld_shade.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 0,
+      "costG": 20,
+      "maintenanceRaw": "0",
+      "maintenanceByLevel": [
+        0
+      ],
+      "upgradeCostRaw": "—",
+      "upgradeCostByLevel": [],
+      "capacityOrEffectRaw": "景观2；4-邻栖地计环境景观；休憩30人/日(4-邻连通道路×a(d))",
+      "structuredCapacity": {
+        "restCapacityPerDay": 30,
+        "landscapeValue": 2
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_shade | 遮阳棚/景观 | 1×1(否) | 0 | 20 | 0 | — | 景观2；4-邻栖地计环境景观；休憩30人/日(4-邻连通道路×a(d)) | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_fountain",
+      "nameZh": "喷泉广场",
+      "nameEn": "Fountain Plaza",
+      "category": "景观",
+      "categoryRaw": "喷泉广场/景观",
+      "assetSlug": "bld_fountain",
+      "suggestedFileName": "bld_fountain.png",
+      "sizeRaw": "2×2(方形/视觉旋转)",
+      "footprint": {
+        "width": 2,
+        "height": 2,
+        "rotatable": false,
+        "visualRotationOnly": true
+      },
+      "constructionMinutes": 0,
+      "costG": 120,
+      "maintenanceRaw": "1",
+      "maintenanceByLevel": [
+        1
+      ],
+      "upgradeCostRaw": "—",
+      "upgradeCostByLevel": [],
+      "capacityOrEffectRaw": "景观8；休憩40人/日(4-邻连通道路×a(d))；4-邻栖地计环境景观",
+      "structuredCapacity": {
+        "restCapacityPerDay": 40,
+        "landscapeValue": 8
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_fountain | 喷泉广场/景观 | 2×2(方形/视觉旋转) | 0 | 120 | 1 | — | 景观8；休憩40人/日(4-邻连通道路×a(d))；4-邻栖地计环境景观 | 按动物卡硬条件与岗位覆盖/WU | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_statue",
+      "nameZh": "吉祥物雕像",
+      "nameEn": "Mascot Statue",
+      "category": "景观",
+      "categoryRaw": "吉祥物雕像/景观",
+      "assetSlug": "bld_statue",
+      "suggestedFileName": "bld_statue.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 0,
+      "costG": 90,
+      "maintenanceRaw": "1",
+      "maintenanceByLevel": [
+        1
+      ],
+      "upgradeCostRaw": "—",
+      "upgradeCostByLevel": [],
+      "capacityOrEffectRaw": "景观6；连通且举办派对：派对客流+3、派对SA+2；4-邻栖地计环境景观",
+      "structuredCapacity": {
+        "landscapeValue": 6
+      },
+      "staffResponsibilityRaw": "按动物卡硬条件与岗位覆盖/WU",
+      "unlockRaw": "口碑≥60",
+      "rawRow": "| bld_statue | 吉祥物雕像/景观 | 1×1(否) | 0 | 90 | 1 | — | 景观6；连通且举办派对：派对客流+3、派对SA+2；4-邻栖地计环境景观 | 按动物卡硬条件与岗位覆盖/WU | 口碑≥60 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_av_large",
+      "nameZh": "大型飞鸟舍",
+      "nameEn": "Large Aviary",
+      "category": "飞行鸟舍",
+      "categoryRaw": "大型飞鸟舍/飞行鸟舍",
+      "assetSlug": "bld_av_large",
+      "suggestedFileName": "bld_av_large.png",
+      "sizeRaw": "6×6(方形)",
+      "footprint": {
+        "width": 6,
+        "height": 6,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 900,
+      "maintenanceRaw": "18/19/20",
+      "maintenanceByLevel": [
+        18,
+        19,
+        20
+      ],
+      "upgradeCostRaw": "720/1080",
+      "upgradeCostByLevel": [
+        720,
+        1080
+      ],
+      "capacityOrEffectRaw": "飞行空间120/150/180；观赏200/250/300；AIR；内置温区适配（热带/温带可调，无额外设备）",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          200,
+          250,
+          300
+        ],
+        "flightSpaceByLevel": [
+          120,
+          150,
+          180
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aviculturist` 覆盖",
+      "unlockRaw": "Rep≥55 或 Day≥8",
+      "rawRow": "| bld_av_large | 大型飞鸟舍/飞行鸟舍 | 6×6(方形) | 480 | 900 | 18/19/20 | 720/1080 | 飞行空间120/150/180；观赏200/250/300；AIR；内置温区适配（热带/温带可调，无额外设备） | `wrk_aviculturist` 覆盖 | Rep≥55 或 Day≥8 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_av_walk",
+      "nameZh": "步入式鸟园",
+      "nameEn": "Walk-in Aviary",
+      "category": "飞行鸟舍",
+      "categoryRaw": "步入式鸟园/飞行鸟舍",
+      "assetSlug": "bld_av_walk",
+      "suggestedFileName": "bld_av_walk.png",
+      "sizeRaw": "4×4(方形)",
+      "footprint": {
+        "width": 4,
+        "height": 4,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 520,
+      "maintenanceRaw": "10/11/12",
+      "maintenanceByLevel": [
+        10,
+        11,
+        12
+      ],
+      "upgradeCostRaw": "416/624",
+      "upgradeCostByLevel": [
+        416,
+        624
+      ],
+      "capacityOrEffectRaw": "飞行空间40/55/70；观赏120/150/180；游客步入；AIR",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          120,
+          150,
+          180
+        ],
+        "flightSpaceByLevel": [
+          40,
+          55,
+          70
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aviculturist` 覆盖",
+      "unlockRaw": "Day≥3 或 Rep≥42",
+      "rawRow": "| bld_av_walk | 步入式鸟园/飞行鸟舍 | 4×4(方形) | 480 | 520 | 10/11/12 | 416/624 | 飞行空间40/55/70；观赏120/150/180；游客步入；AIR | `wrk_aviculturist` 覆盖 | Day≥3 或 Rep≥42 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_aviary_wetland",
+      "nameZh": "湿地鸟舍",
+      "nameEn": "Wetland Aviary",
+      "category": "飞行鸟舍",
+      "categoryRaw": "湿地鸟舍/飞行鸟舍",
+      "assetSlug": "bld_aviary_wetland",
+      "suggestedFileName": "bld_aviary_wetland.png",
+      "sizeRaw": "3×4(可转4×3)",
+      "footprint": {
+        "width": 3,
+        "height": 4,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 560,
+      "maintenanceRaw": "10/11/12",
+      "maintenanceByLevel": [
+        10,
+        11,
+        12
+      ],
+      "upgradeCostRaw": "448/672",
+      "upgradeCostByLevel": [
+        448,
+        672
+      ],
+      "capacityOrEffectRaw": "飞行空间90/120/150；水体30吨；WQ/AIR；内置挡风/温带适配（无额外设备）；容≤6/8/10；观160/200/240",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          160,
+          200,
+          240
+        ],
+        "waterVolumeTonsByLevel": 30,
+        "flightSpaceByLevel": [
+          90,
+          120,
+          150
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aviculturist` 覆盖",
+      "unlockRaw": "Rep≥50 且 Day≥7",
+      "rawRow": "| bld_aviary_wetland | 湿地鸟舍/飞行鸟舍 | 3×4(可转4×3) | 480 | 560 | 10/11/12 | 448/672 | 飞行空间90/120/150；水体30吨；WQ/AIR；内置挡风/温带适配（无额外设备）；容≤6/8/10；观160/200/240 | `wrk_aviculturist` 覆盖 | Rep≥50 且 Day≥7 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_av_nocturnal",
+      "nameZh": "夜行鸟舍",
+      "nameEn": "Nocturnal Aviary",
+      "category": "飞行鸟舍",
+      "categoryRaw": "夜行鸟舍/飞行鸟舍",
+      "assetSlug": "bld_av_nocturnal",
+      "suggestedFileName": "bld_av_nocturnal.png",
+      "sizeRaw": "4×4(方形)",
+      "footprint": {
+        "width": 4,
+        "height": 4,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 480,
+      "maintenanceRaw": "9/10/11",
+      "maintenanceByLevel": [
+        9,
+        10,
+        11
+      ],
+      "upgradeCostRaw": "384/576",
+      "upgradeCostByLevel": [
+        384,
+        576
+      ],
+      "capacityOrEffectRaw": "飞行空间50/65/80；观120/150/180；低光/反转昼夜；AIR",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          120,
+          150,
+          180
+        ],
+        "flightSpaceByLevel": [
+          50,
+          65,
+          80
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aviculturist` 覆盖",
+      "unlockRaw": "Rep≥48 或 Day≥6",
+      "rawRow": "| bld_av_nocturnal | 夜行鸟舍/飞行鸟舍 | 4×4(方形) | 240 | 480 | 9/10/11 | 384/576 | 飞行空间50/65/80；观120/150/180；低光/反转昼夜；AIR | `wrk_aviculturist` 覆盖 | Rep≥48 或 Day≥6 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_aq_fw_school",
+      "nameZh": "淡水鱼群缸",
+      "nameEn": "Freshwater School Tank",
+      "category": "水族馆",
+      "categoryRaw": "淡水鱼群缸/水族馆",
+      "assetSlug": "bld_aq_fw_school",
+      "suggestedFileName": "bld_aq_fw_school.png",
+      "sizeRaw": "2×2(方形)",
+      "footprint": {
+        "width": 2,
+        "height": 2,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 180,
+      "maintenanceRaw": "5/6/7",
+      "maintenanceByLevel": [
+        5,
+        6,
+        7
+      ],
+      "upgradeCostRaw": "144/216",
+      "upgradeCostByLevel": [
+        144,
+        216
+      ],
+      "capacityOrEffectRaw": "水体40/55/70吨；观80/110/140；WQ；内置恒温加热适配（淡水热带可调，无额外加热器）；滤材位2",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          80,
+          110,
+          140
+        ],
+        "waterVolumeTonsByLevel": [
+          40,
+          55,
+          70
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aquarist` 覆盖",
+      "unlockRaw": "初始（Day1）",
+      "rawRow": "| bld_aq_fw_school | 淡水鱼群缸/水族馆 | 2×2(方形) | 240 | 180 | 5/6/7 | 144/216 | 水体40/55/70吨；观80/110/140；WQ；内置恒温加热适配（淡水热带可调，无额外加热器）；滤材位2 | `wrk_aquarist` 覆盖 | 初始（Day1） |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_aq_tank_l",
+      "nameZh": "淡水大型缸",
+      "nameEn": "Large Freshwater Tank",
+      "category": "水族馆",
+      "categoryRaw": "淡水大型缸/水族馆",
+      "assetSlug": "bld_aq_tank_l",
+      "suggestedFileName": "bld_aq_tank_l.png",
+      "sizeRaw": "4×3(可转3×4)",
+      "footprint": {
+        "width": 4,
+        "height": 3,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 520,
+      "maintenanceRaw": "12/13/14",
+      "maintenanceByLevel": [
+        12,
+        13,
+        14
+      ],
+      "upgradeCostRaw": "416/624",
+      "upgradeCostByLevel": [
+        416,
+        624
+      ],
+      "capacityOrEffectRaw": "水体120/160/200吨；观200/260/320；大型单位≤3/4/5；WQ；内置恒温循环（可调加热；冷水物种另装 equip_chiller）",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          200,
+          260,
+          320
+        ],
+        "waterVolumeTonsByLevel": [
+          120,
+          160,
+          200
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aquarist` 覆盖",
+      "unlockRaw": "Rep≥55 或 Day≥8",
+      "rawRow": "| bld_aq_tank_l | 淡水大型缸/水族馆 | 4×3(可转3×4) | 480 | 520 | 12/13/14 | 416/624 | 水体120/160/200吨；观200/260/320；大型单位≤3/4/5；WQ；内置恒温循环（可调加热；冷水物种另装 equip_chiller） | `wrk_aquarist` 覆盖 | Rep≥55 或 Day≥8 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_aq_reef",
+      "nameZh": "珊瑚礁海水缸",
+      "nameEn": "Coral Reef Tank",
+      "category": "水族馆",
+      "categoryRaw": "珊瑚礁海水缸/水族馆",
+      "assetSlug": "bld_aq_reef",
+      "suggestedFileName": "bld_aq_reef.png",
+      "sizeRaw": "3×3(方形)",
+      "footprint": {
+        "width": 3,
+        "height": 3,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 420,
+      "maintenanceRaw": "12/13/14",
+      "maintenanceByLevel": [
+        12,
+        13,
+        14
+      ],
+      "upgradeCostRaw": "336/504",
+      "upgradeCostByLevel": [
+        336,
+        504
+      ],
+      "capacityOrEffectRaw": "水体80/100/120吨；观160/200/240；WQ/SAL；光照",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          160,
+          200,
+          240
+        ],
+        "waterVolumeTonsByLevel": [
+          80,
+          100,
+          120
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aquarist` 覆盖",
+      "unlockRaw": "Rep≥48 或 Day≥6",
+      "rawRow": "| bld_aq_reef | 珊瑚礁海水缸/水族馆 | 3×3(方形) | 480 | 420 | 12/13/14 | 336/504 | 水体80/100/120吨；观160/200/240；WQ/SAL；光照 | `wrk_aquarist` 覆盖 | Rep≥48 或 Day≥6 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_aq_predator",
+      "nameZh": "海水掠食大缸",
+      "nameEn": "Marine Predator Tank",
+      "category": "水族馆",
+      "categoryRaw": "海水掠食大缸/水族馆",
+      "assetSlug": "bld_aq_predator",
+      "suggestedFileName": "bld_aq_predator.png",
+      "sizeRaw": "6×5(可转5×6)",
+      "footprint": {
+        "width": 6,
+        "height": 5,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 980,
+      "maintenanceRaw": "24/26/28",
+      "maintenanceByLevel": [
+        24,
+        26,
+        28
+      ],
+      "upgradeCostRaw": "784/1176",
+      "upgradeCostByLevel": [
+        784,
+        1176
+      ],
+      "capacityOrEffectRaw": "水体240/320/400吨；观280/350/420；大型单位≤4/5/6；WQ/SAL",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          280,
+          350,
+          420
+        ],
+        "waterVolumeTonsByLevel": [
+          240,
+          320,
+          400
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aquarist` 覆盖",
+      "unlockRaw": "Rep≥62 且 Day≥11",
+      "rawRow": "| bld_aq_predator | 海水掠食大缸/水族馆 | 6×5(可转5×6) | 480 | 980 | 24/26/28 | 784/1176 | 水体240/320/400吨；观280/350/420；大型单位≤4/5/6；WQ/SAL | `wrk_aquarist` 覆盖 | Rep≥62 且 Day≥11 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_aq_spec",
+      "nameZh": "海马/头足专用缸",
+      "nameEn": "Seahorse/Cephalopod Tank",
+      "category": "水族馆",
+      "categoryRaw": "海马/头足专用缸/水族馆",
+      "assetSlug": "bld_aq_spec",
+      "suggestedFileName": "bld_aq_spec.png",
+      "sizeRaw": "2×2(方形)",
+      "footprint": {
+        "width": 2,
+        "height": 2,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 260,
+      "maintenanceRaw": "8/9/10",
+      "maintenanceByLevel": [
+        8,
+        9,
+        10
+      ],
+      "upgradeCostRaw": "208/312",
+      "upgradeCostByLevel": [
+        208,
+        312
+      ],
+      "capacityOrEffectRaw": "水体20/28/36吨；观80/110/140；WQ/SAL；防逃锁（章鱼）",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          80,
+          110,
+          140
+        ],
+        "waterVolumeTonsByLevel": [
+          20,
+          28,
+          36
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aquarist` 覆盖",
+      "unlockRaw": "Rep≥42 或 Day≥5",
+      "rawRow": "| bld_aq_spec | 海马/头足专用缸/水族馆 | 2×2(方形) | 240 | 260 | 8/9/10 | 208/312 | 水体20/28/36吨；观80/110/140；WQ/SAL；防逃锁（章鱼） | `wrk_aquarist` 覆盖 | Rep≥42 或 Day≥5 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_aq_jelly",
+      "nameZh": "水母浮游缸",
+      "nameEn": "Jellyfish Tank",
+      "category": "水族馆",
+      "categoryRaw": "水母浮游缸/水族馆",
+      "assetSlug": "bld_aq_jelly",
+      "suggestedFileName": "bld_aq_jelly.png",
+      "sizeRaw": "2×2(方形)",
+      "footprint": {
+        "width": 2,
+        "height": 2,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 240,
+      "maintenanceRaw": "7/8/9",
+      "maintenanceByLevel": [
+        7,
+        8,
+        9
+      ],
+      "upgradeCostRaw": "192/288",
+      "upgradeCostByLevel": [
+        192,
+        288
+      ],
+      "capacityOrEffectRaw": "水体30/40/50吨；观90/120/150；WQ/SAL；圆形水流",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          90,
+          120,
+          150
+        ],
+        "waterVolumeTonsByLevel": [
+          30,
+          40,
+          50
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aquarist` 覆盖",
+      "unlockRaw": "Rep≥38 或 Day≥4",
+      "rawRow": "| bld_aq_jelly | 水母浮游缸/水族馆 | 2×2(方形) | 240 | 240 | 7/8/9 | 192/288 | 水体30/40/50吨；观90/120/150；WQ/SAL；圆形水流 | `wrk_aquarist` 覆盖 | Rep≥38 或 Day≥4 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_aq_turtle",
+      "nameZh": "海龟康复池",
+      "nameEn": "Sea Turtle Rehab Pool",
+      "category": "水族馆",
+      "categoryRaw": "海龟康复池/水族馆",
+      "assetSlug": "bld_aq_turtle",
+      "suggestedFileName": "bld_aq_turtle.png",
+      "sizeRaw": "4×4(方形)",
+      "footprint": {
+        "width": 4,
+        "height": 4,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 620,
+      "maintenanceRaw": "14/15/16",
+      "maintenanceByLevel": [
+        14,
+        15,
+        16
+      ],
+      "upgradeCostRaw": "496/744",
+      "upgradeCostByLevel": [
+        496,
+        744
+      ],
+      "capacityOrEffectRaw": "水体60/80/100吨+岸台；观160/200/240；WQ/SAL",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          160,
+          200,
+          240
+        ],
+        "waterVolumeTonsByLevel": [
+          60,
+          80,
+          100
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aquarist` 覆盖",
+      "unlockRaw": "Rep≥55 且 Day≥9",
+      "rawRow": "| bld_aq_turtle | 海龟康复池/水族馆 | 4×4(方形) | 480 | 620 | 14/15/16 | 496/744 | 水体60/80/100吨+岸台；观160/200/240；WQ/SAL | `wrk_aquarist` 覆盖 | Rep≥55 且 Day≥9 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_aq_mammal",
+      "nameZh": "海牛/儒艮大型海兽池",
+      "nameEn": "Manatee/Dugong Pool",
+      "category": "水族馆",
+      "categoryRaw": "海牛/儒艮大型海兽池/水族馆",
+      "assetSlug": "bld_aq_mammal",
+      "suggestedFileName": "bld_aq_mammal.png",
+      "sizeRaw": "6×5(可转5×6)",
+      "footprint": {
+        "width": 6,
+        "height": 5,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 1100,
+      "maintenanceRaw": "28/30/32",
+      "maintenanceByLevel": [
+        28,
+        30,
+        32
+      ],
+      "upgradeCostRaw": "880/1320",
+      "upgradeCostByLevel": [
+        880,
+        1320
+      ],
+      "capacityOrEffectRaw": "水体200/260/320吨；观300/380/460；温海水草/浅水台；WQ/SAL（河口适配标签，SAL稳定度≥80）",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          300,
+          380,
+          460
+        ],
+        "waterVolumeTonsByLevel": [
+          200,
+          260,
+          320
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aquarist` + `wrk_conservation_specialist`（珍稀）",
+      "unlockRaw": "Rep≥66 且 Day≥13",
+      "rawRow": "| bld_aq_mammal | 海牛/儒艮大型海兽池/水族馆 | 6×5(可转5×6) | 480 | 1100 | 28/30/32 | 880/1320 | 水体200/260/320吨；观300/380/460；温海水草/浅水台；WQ/SAL（河口适配标签，SAL稳定度≥80） | `wrk_aquarist` + `wrk_conservation_specialist`（珍稀） | Rep≥66 且 Day≥13 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_aq_touch",
+      "nameZh": "浅海鲎/触摸缸",
+      "nameEn": "Horseshoe Crab Touch Tank",
+      "category": "水族馆",
+      "categoryRaw": "浅海鲎/触摸缸/水族馆",
+      "assetSlug": "bld_aq_touch",
+      "suggestedFileName": "bld_aq_touch.png",
+      "sizeRaw": "2×2(方形)",
+      "footprint": {
+        "width": 2,
+        "height": 2,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 200,
+      "maintenanceRaw": "6/7/8",
+      "maintenanceByLevel": [
+        6,
+        7,
+        8
+      ],
+      "upgradeCostRaw": "160/240",
+      "upgradeCostByLevel": [
+        160,
+        240
+      ],
+      "capacityOrEffectRaw": "水体30/40/50吨；观60/80/100；沙底浅水；WQ/SAL",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          60,
+          80,
+          100
+        ],
+        "waterVolumeTonsByLevel": [
+          30,
+          40,
+          50
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_aquarist` 覆盖",
+      "unlockRaw": "Rep≥44 且 Day≥6",
+      "rawRow": "| bld_aq_touch | 浅海鲎/触摸缸/水族馆 | 2×2(方形) | 240 | 200 | 6/7/8 | 160/240 | 水体30/40/50吨；观60/80/100；沙底浅水；WQ/SAL | `wrk_aquarist` 覆盖 | Rep≥44 且 Day≥6 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_ex_terrarium",
+      "nameZh": "爬行动物展箱",
+      "nameEn": "Reptile Terrarium",
+      "category": "小型展示",
+      "categoryRaw": "爬行动物展箱/小型展示",
+      "assetSlug": "bld_ex_terrarium",
+      "suggestedFileName": "bld_ex_terrarium.png",
+      "sizeRaw": "2×1(可转1×2)",
+      "footprint": {
+        "width": 2,
+        "height": 1,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 150,
+      "maintenanceRaw": "5/6/7",
+      "maintenanceByLevel": [
+        5,
+        6,
+        7
+      ],
+      "upgradeCostRaw": "120/180",
+      "upgradeCostByLevel": [
+        120,
+        180
+      ],
+      "capacityOrEffectRaw": "展箱位3/4/5；观60/80/100；AIR/温区（干热/雨林可调，内置）",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          60,
+          80,
+          100
+        ],
+        "exhibitSlotsByLevel": [
+          3,
+          4,
+          5
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_exhibitry` 覆盖",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_ex_terrarium | 爬行动物展箱/小型展示 | 2×1(可转1×2) | 240 | 150 | 5/6/7 | 120/180 | 展箱位3/4/5；观60/80/100；AIR/温区（干热/雨林可调，内置） | `wrk_exhibitry` 覆盖 | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_ex_paludarium",
+      "nameZh": "两栖水陆缸",
+      "nameEn": "Amphibian Paludarium",
+      "category": "小型展示",
+      "categoryRaw": "两栖水陆缸/小型展示",
+      "assetSlug": "bld_ex_paludarium",
+      "suggestedFileName": "bld_ex_paludarium.png",
+      "sizeRaw": "2×1(可转1×2)",
+      "footprint": {
+        "width": 2,
+        "height": 1,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 170,
+      "maintenanceRaw": "6/7/8",
+      "maintenanceByLevel": [
+        6,
+        7,
+        8
+      ],
+      "upgradeCostRaw": "136/204",
+      "upgradeCostByLevel": [
+        136,
+        204
+      ],
+      "capacityOrEffectRaw": "展箱位2/3/4；观60/80/100；AIR/WQ；Lv2 可养大型水栖两栖（2位）；内置雨林/两栖温区适配",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          60,
+          80,
+          100
+        ],
+        "exhibitSlotsByLevel": [
+          2,
+          3,
+          4
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_exhibitry` 覆盖",
+      "unlockRaw": "Day≥2 或 Rep≥38",
+      "rawRow": "| bld_ex_paludarium | 两栖水陆缸/小型展示 | 2×1(可转1×2) | 240 | 170 | 6/7/8 | 136/204 | 展箱位2/3/4；观60/80/100；AIR/WQ；Lv2 可养大型水栖两栖（2位）；内置雨林/两栖温区适配 | `wrk_exhibitry` 覆盖 | Day≥2 或 Rep≥38 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_ex_insect",
+      "nameZh": "昆虫/蛛形展箱",
+      "nameEn": "Insect/Arachnid Exhibit",
+      "category": "小型展示",
+      "categoryRaw": "昆虫/蛛形展箱/小型展示",
+      "assetSlug": "bld_ex_insect",
+      "suggestedFileName": "bld_ex_insect.png",
+      "sizeRaw": "2×1(可转1×2)",
+      "footprint": {
+        "width": 2,
+        "height": 1,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 130,
+      "maintenanceRaw": "4/5/6",
+      "maintenanceByLevel": [
+        4,
+        5,
+        6
+      ],
+      "upgradeCostRaw": "104/156",
+      "upgradeCostByLevel": [
+        104,
+        156
+      ],
+      "capacityOrEffectRaw": "展箱位4/6/8；观70/95/120；AIR/防逃；内置常温/热带温区与湿度适配（无额外加热设备）",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          70,
+          95,
+          120
+        ],
+        "exhibitSlotsByLevel": [
+          4,
+          6,
+          8
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_exhibitry` 覆盖",
+      "unlockRaw": "初始",
+      "rawRow": "| bld_ex_insect | 昆虫/蛛形展箱/小型展示 | 2×1(可转1×2) | 240 | 130 | 4/5/6 | 104/156 | 展箱位4/6/8；观70/95/120；AIR/防逃；内置常温/热带温区与湿度适配（无额外加热设备） | `wrk_exhibitry` 覆盖 | 初始 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_ex_butterfly",
+      "nameZh": "蝴蝶温室",
+      "nameEn": "Butterfly Greenhouse",
+      "category": "小型展示",
+      "categoryRaw": "蝴蝶温室/小型展示",
+      "assetSlug": "bld_ex_butterfly",
+      "suggestedFileName": "bld_ex_butterfly.png",
+      "sizeRaw": "4×4(方形)",
+      "footprint": {
+        "width": 4,
+        "height": 4,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 560,
+      "maintenanceRaw": "12/13/14",
+      "maintenanceByLevel": [
+        12,
+        13,
+        14
+      ],
+      "upgradeCostRaw": "448/672",
+      "upgradeCostByLevel": [
+        448,
+        672
+      ],
+      "capacityOrEffectRaw": "群位6/8/10（8只/群，48/64/80只）；观180/230/280；AIR/植物",
+      "structuredCapacity": {
+        "viewingCapacityByLevel": [
+          180,
+          230,
+          280
+        ],
+        "groupSlotsByLevel": [
+          6,
+          8,
+          10
+        ],
+        "groupSize": 8,
+        "totalAnimalsByLevel": [
+          48,
+          64,
+          80
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_exhibitry` 覆盖",
+      "unlockRaw": "Rep≥50 且 Day≥8",
+      "rawRow": "| bld_ex_butterfly | 蝴蝶温室/小型展示 | 4×4(方形) | 480 | 560 | 12/13/14 | 448/672 | 群位6/8/10（8只/群，48/64/80只）；观180/230/280；AIR/植物 | `wrk_exhibitry` 覆盖 | Rep≥50 且 Day≥8 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_quarantine",
+      "nameZh": "检疫站",
+      "nameEn": "Quarantine Station",
+      "category": "功能设施",
+      "categoryRaw": "检疫站/功能设施",
+      "assetSlug": "bld_quarantine",
+      "suggestedFileName": "bld_quarantine.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 120,
+      "maintenanceRaw": "4/5/6",
+      "maintenanceByLevel": [
+        4,
+        5,
+        6
+      ],
+      "upgradeCostRaw": "96/144",
+      "upgradeCostByLevel": [
+        96,
+        144
+      ],
+      "capacityOrEffectRaw": "检疫容量2/4/6只/日；`item_quarantine_kit`；珍稀新引进前置",
+      "structuredCapacity": {
+        "quarantineCapacityByLevel": [
+          2,
+          4,
+          6
+        ]
+      },
+      "staffResponsibilityRaw": "无需岗位；兽医在岗更佳",
+      "unlockRaw": "初始（珍稀引进前置）",
+      "rawRow": "| bld_quarantine | 检疫站/功能设施 | 1×1(否) | 240 | 120 | 4/5/6 | 96/144 | 检疫容量2/4/6只/日；`item_quarantine_kit`；珍稀新引进前置 | 无需岗位；兽医在岗更佳 | 初始（珍稀引进前置） |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_conservation_center",
+      "nameZh": "保育合作中心",
+      "nameEn": "Conservation Center",
+      "category": "功能设施",
+      "categoryRaw": "保育合作中心/功能设施",
+      "assetSlug": "bld_conservation_center",
+      "suggestedFileName": "bld_conservation_center.png",
+      "sizeRaw": "2×1(可转1×2)",
+      "footprint": {
+        "width": 2,
+        "height": 1,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 220,
+      "maintenanceRaw": "8/10/12",
+      "maintenanceByLevel": [
+        8,
+        10,
+        12
+      ],
+      "upgradeCostRaw": "176/264",
+      "upgradeCostByLevel": [
+        176,
+        264
+      ],
+      "capacityOrEffectRaw": "保育合作槽1/2/3（每槽1个珍稀物种项目）；Lv2 放归/繁育加成；珍稀引进前置",
+      "structuredCapacity": {
+        "conservationSlotsByLevel": [
+          1,
+          2,
+          3
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_conservation_specialist` 挂钩",
+      "unlockRaw": "Day≥6 或 Rep≥50",
+      "rawRow": "| bld_conservation_center | 保育合作中心/功能设施 | 2×1(可转1×2) | 480 | 220 | 8/10/12 | 176/264 | 保育合作槽1/2/3（每槽1个珍稀物种项目）；Lv2 放归/繁育加成；珍稀引进前置 | `wrk_conservation_specialist` 挂钩 | Day≥6 或 Rep≥50 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_rare_nursery",
+      "nameZh": "育幼室",
+      "nameEn": "Rare Nursery",
+      "category": "功能设施",
+      "categoryRaw": "育幼室/功能设施",
+      "assetSlug": "bld_rare_nursery",
+      "suggestedFileName": "bld_rare_nursery.png",
+      "sizeRaw": "1×1(否)",
+      "footprint": {
+        "width": 1,
+        "height": 1,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 140,
+      "maintenanceRaw": "5/6/7",
+      "maintenanceByLevel": [
+        5,
+        6,
+        7
+      ],
+      "upgradeCostRaw": "112/168",
+      "upgradeCostByLevel": [
+        112,
+        168
+      ],
+      "capacityOrEffectRaw": "标准幼体位2/4/6；每幼体占max(1,ceil(成年日费/30))，环境/岗位仍校验",
+      "structuredCapacity": {
+        "standardNurserySlotsByLevel": [
+          2,
+          4,
+          6
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_conservation_specialist` 覆盖范围外的前置",
+      "unlockRaw": "`bld_conservation_center` Lv1",
+      "rawRow": "| bld_rare_nursery | 育幼室/功能设施 | 1×1(否) | 240 | 140 | 5/6/7 | 112/168 | 标准幼体位2/4/6；每幼体占max(1,ceil(成年日费/30))，环境/岗位仍校验 | `wrk_conservation_specialist` 覆盖范围外的前置 | `bld_conservation_center` Lv1 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_diet_kitchen",
+      "nameZh": "特配厨房",
+      "nameEn": "Diet Kitchen",
+      "category": "功能设施",
+      "categoryRaw": "特配厨房/功能设施",
+      "assetSlug": "bld_diet_kitchen",
+      "suggestedFileName": "bld_diet_kitchen.png",
+      "sizeRaw": "2×1(可转1×2)",
+      "footprint": {
+        "width": 2,
+        "height": 1,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 240,
+      "costG": 130,
+      "maintenanceRaw": "5/6/7",
+      "maintenanceByLevel": [
+        5,
+        6,
+        7
+      ],
+      "upgradeCostRaw": "104/156",
+      "upgradeCostByLevel": [
+        104,
+        156
+      ],
+      "capacityOrEffectRaw": "Lv1 无折扣；Lv2 采购结算时稀有耗材实付×0.85；Lv3 ×0.75；全园取最高等级一座；升级不重估旧库存；仅 K 集合稀有 item，不折基础饲料/维护/设备",
+      "structuredCapacity": {},
+      "staffResponsibilityRaw": "无需岗位（自动）",
+      "unlockRaw": "Day≥4 或 Rep≥42",
+      "rawRow": "| bld_diet_kitchen | 特配厨房/功能设施 | 2×1(可转1×2) | 240 | 130 | 5/6/7 | 104/156 | Lv1 无折扣；Lv2 采购结算时稀有耗材实付×0.85；Lv3 ×0.75；全园取最高等级一座；升级不重估旧库存；仅 K 集合稀有 item，不折基础饲料/维护/设备 | 无需岗位（自动） | Day≥4 或 Rep≥42 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_pool_large",
+      "nameZh": "大型半水栖池",
+      "nameEn": "Large Semi-aquatic Pool",
+      "category": "栖地（半水生）",
+      "categoryRaw": "大型半水栖池/栖地（半水生）",
+      "assetSlug": "bld_pool_large",
+      "suggestedFileName": "bld_pool_large.png",
+      "sizeRaw": "3×4（可转 4×3，12格）",
+      "footprint": {
+        "width": 3,
+        "height": 4,
+        "rotatable": true,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 680,
+      "maintenanceRaw": "14/15/16",
+      "maintenanceByLevel": [
+        14,
+        15,
+        16
+      ],
+      "upgradeCostRaw": "544/816",
+      "upgradeCostByLevel": [
+        544,
+        816
+      ],
+      "capacityOrEffectRaw": "6/8/10 只；200/250/300；`PL` 大型半水栖池；自带深水池+岸台/泥岸/日光台；淡水/半海水模式（建筑标签）",
+      "structuredCapacity": {
+        "containCapacityByLevel": [
+          6,
+          8,
+          10
+        ],
+        "viewingCapacityByLevel": [
+          200,
+          250,
+          300
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_keeper` 覆盖（3/4名额）、`wrk_vet` 覆盖（4/5名额）、危险物种需 `wrk_guard` 安保供给",
+      "unlockRaw": "口碑≥55 或 Day≥8",
+      "rawRow": "| bld_pool_large | 大型半水栖池/栖地（半水生） | 3×4（可转 4×3，12格） | 480 | 680 | 14/15/16 | 544/816 | 6/8/10 只；200/250/300；`PL` 大型半水栖池；自带深水池+岸台/泥岸/日光台；淡水/半海水模式（建筑标签） | `wrk_keeper` 覆盖（3/4名额）、`wrk_vet` 覆盖（4/5名额）、危险物种需 `wrk_guard` 安保供给 | 口碑≥55 或 Day≥8 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    },
+    {
+      "id": "bld_cold_house",
+      "nameZh": "寒带/极地馆",
+      "nameEn": "Cold/Polar House",
+      "category": "栖地（寒带/极地）",
+      "categoryRaw": "寒带/极地馆/栖地（寒带/极地）",
+      "assetSlug": "bld_cold_house",
+      "suggestedFileName": "bld_cold_house.png",
+      "sizeRaw": "3×3（方形，9格）",
+      "footprint": {
+        "width": 3,
+        "height": 3,
+        "rotatable": false,
+        "visualRotationOnly": false
+      },
+      "constructionMinutes": 480,
+      "costG": 580,
+      "maintenanceRaw": "15/16/17",
+      "maintenanceByLevel": [
+        15,
+        16,
+        17
+      ],
+      "upgradeCostRaw": "464/696",
+      "upgradeCostByLevel": [
+        464,
+        696
+      ],
+      "capacityOrEffectRaw": "4/5/6 只；130/160/190；`C` 寒带/极地馆；固定寒带环境+内置冷水池（供企鹅）；无新增温度资源",
+      "structuredCapacity": {
+        "containCapacityByLevel": [
+          4,
+          5,
+          6
+        ],
+        "viewingCapacityByLevel": [
+          130,
+          160,
+          190
+        ]
+      },
+      "staffResponsibilityRaw": "`wrk_keeper` 覆盖、`wrk_vet` 覆盖、危险物种需 `wrk_guard` 安保供给；雪豹（R4）另需 `wrk_conservation_specialist`",
+      "unlockRaw": "口碑≥55 或 Day≥8",
+      "rawRow": "| bld_cold_house | 寒带/极地馆/栖地（寒带/极地） | 3×3（方形，9格） | 480 | 580 | 15/16/17 | 464/696 | 4/5/6 只；130/160/190；`C` 寒带/极地馆；固定寒带环境+内置冷水池（供企鹅）；无新增温度资源 | `wrk_keeper` 覆盖、`wrk_vet` 覆盖、危险物种需 `wrk_guard` 安保供给；雪豹（R4）另需 `wrk_conservation_specialist` | 口碑≥55 或 Day≥8 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#建筑47种"
+    }
+  ]
+}

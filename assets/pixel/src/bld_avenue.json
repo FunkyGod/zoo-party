@@ -1,0 +1,398 @@
+{
+  "version": 1,
+  "name": "bld_avenue",
+  "width": 32,
+  "height": 32,
+  "palette": {
+    "k": "#2a2723",
+    "q": "#4a4238",
+    "d": "#6b4226",
+    "b": "#9a6238",
+    "w": "#c98f55",
+    "n": "#e9c08b",
+    "p": "#f4e5c6",
+    "o": "#fff9ec",
+    "g": "#2f6b4f",
+    "G": "#4c9a5f",
+    "l": "#8cc46a",
+    "L": "#c9e29a",
+    "a": "#d98a2b",
+    "A": "#f5b942",
+    "y": "#ffe39a",
+    "u": "#2f6f8f",
+    "U": "#4d9fbd",
+    "c": "#8fd3d8",
+    "C": "#d9f3ee",
+    "r": "#c8553d",
+    "R": "#ea8b6c",
+    "v": "#8a5da8",
+    "V": "#c495d3",
+    "s": "#8a8578",
+    "S": "#b8b2a2"
+  },
+  "frames": [
+    {
+      "name": "still",
+      "layers": [
+        {
+          "name": "path",
+          "ops": [
+            {
+              "op": "rect",
+              "x": 9,
+              "y": 0,
+              "w": 14,
+              "h": 32,
+              "color": "n"
+            },
+            {
+              "op": "rect",
+              "x": 10,
+              "y": 1,
+              "w": 5,
+              "h": 5,
+              "color": "p"
+            },
+            {
+              "op": "rect",
+              "x": 16,
+              "y": 1,
+              "w": 6,
+              "h": 5,
+              "color": "p"
+            },
+            {
+              "op": "rect",
+              "x": 10,
+              "y": 7,
+              "w": 7,
+              "h": 6,
+              "color": "p"
+            },
+            {
+              "op": "rect",
+              "x": 18,
+              "y": 7,
+              "w": 4,
+              "h": 6,
+              "color": "p"
+            },
+            {
+              "op": "rect",
+              "x": 10,
+              "y": 14,
+              "w": 4,
+              "h": 6,
+              "color": "p"
+            },
+            {
+              "op": "rect",
+              "x": 15,
+              "y": 14,
+              "w": 7,
+              "h": 6,
+              "color": "p"
+            },
+            {
+              "op": "rect",
+              "x": 10,
+              "y": 21,
+              "w": 8,
+              "h": 5,
+              "color": "p"
+            },
+            {
+              "op": "rect",
+              "x": 19,
+              "y": 21,
+              "w": 3,
+              "h": 5,
+              "color": "p"
+            },
+            {
+              "op": "rect",
+              "x": 10,
+              "y": 27,
+              "w": 5,
+              "h": 4,
+              "color": "p"
+            },
+            {
+              "op": "rect",
+              "x": 16,
+              "y": 27,
+              "w": 6,
+              "h": 4,
+              "color": "p"
+            }
+          ]
+        },
+        {
+          "name": "treeL",
+          "ops": [
+            {
+              "op": "rect",
+              "x": 4,
+              "y": 14,
+              "w": 3,
+              "h": 15,
+              "color": "d"
+            },
+            {
+              "op": "line",
+              "x": 5,
+              "y": 17,
+              "x2": 5,
+              "y2": 27,
+              "color": "w"
+            },
+            {
+              "op": "ellipse",
+              "x": 1,
+              "y": 4,
+              "w": 8,
+              "h": 11,
+              "color": "G"
+            },
+            {
+              "op": "ellipse",
+              "x": 2,
+              "y": 6,
+              "w": 5,
+              "h": 7,
+              "color": "g"
+            },
+            {
+              "op": "ellipse",
+              "x": 2,
+              "y": 5,
+              "w": 4,
+              "h": 5,
+              "color": "l"
+            },
+            {
+              "op": "outline",
+              "color": "k"
+            }
+          ]
+        },
+        {
+          "name": "treeR",
+          "ops": [
+            {
+              "op": "rect",
+              "x": 26,
+              "y": 19,
+              "w": 2,
+              "h": 10,
+              "color": "d"
+            },
+            {
+              "op": "line",
+              "x": 27,
+              "y": 21,
+              "x2": 27,
+              "y2": 27,
+              "color": "w"
+            },
+            {
+              "op": "ellipse",
+              "x": 23,
+              "y": 11,
+              "w": 8,
+              "h": 11,
+              "color": "G"
+            },
+            {
+              "op": "ellipse",
+              "x": 24,
+              "y": 13,
+              "w": 5,
+              "h": 6,
+              "color": "g"
+            },
+            {
+              "op": "ellipse",
+              "x": 24,
+              "y": 12,
+              "w": 4,
+              "h": 4,
+              "color": "l"
+            },
+            {
+              "op": "outline",
+              "color": "k"
+            }
+          ]
+        },
+        {
+          "name": "detail",
+          "ops": [
+            {
+              "op": "pixel",
+              "x": 3,
+              "y": 6,
+              "color": "L"
+            },
+            {
+              "op": "pixel",
+              "x": 5,
+              "y": 7,
+              "color": "o"
+            },
+            {
+              "op": "pixel",
+              "x": 2,
+              "y": 10,
+              "color": "g"
+            },
+            {
+              "op": "pixel",
+              "x": 6,
+              "y": 11,
+              "color": "g"
+            },
+            {
+              "op": "pixel",
+              "x": 25,
+              "y": 13,
+              "color": "L"
+            },
+            {
+              "op": "pixel",
+              "x": 27,
+              "y": 14,
+              "color": "o"
+            },
+            {
+              "op": "pixel",
+              "x": 26,
+              "y": 17,
+              "color": "g"
+            },
+            {
+              "op": "pixel",
+              "x": 29,
+              "y": 18,
+              "color": "g"
+            },
+            {
+              "op": "line",
+              "x": 6,
+              "y": 29,
+              "x2": 6,
+              "y2": 27,
+              "color": "G"
+            },
+            {
+              "op": "line",
+              "x": 7,
+              "y": 29,
+              "x2": 8,
+              "y2": 28,
+              "color": "l"
+            },
+            {
+              "op": "pixel",
+              "x": 1,
+              "y": 29,
+              "color": "A"
+            },
+            {
+              "op": "line",
+              "x": 1,
+              "y": 30,
+              "x2": 2,
+              "y2": 29,
+              "color": "G"
+            },
+            {
+              "op": "pixel",
+              "x": 30,
+              "y": 28,
+              "color": "R"
+            },
+            {
+              "op": "line",
+              "x": 30,
+              "y": 30,
+              "x2": 30,
+              "y2": 29,
+              "color": "G"
+            },
+            {
+              "op": "pixel",
+              "x": 24,
+              "y": 29,
+              "color": "V"
+            },
+            {
+              "op": "line",
+              "x": 24,
+              "y": 31,
+              "x2": 24,
+              "y2": 30,
+              "color": "G"
+            },
+            {
+              "op": "pixel",
+              "x": 12,
+              "y": 3,
+              "color": "w"
+            },
+            {
+              "op": "pixel",
+              "x": 19,
+              "y": 4,
+              "color": "w"
+            },
+            {
+              "op": "pixel",
+              "x": 13,
+              "y": 10,
+              "color": "w"
+            },
+            {
+              "op": "pixel",
+              "x": 19,
+              "y": 11,
+              "color": "w"
+            },
+            {
+              "op": "pixel",
+              "x": 11,
+              "y": 16,
+              "color": "w"
+            },
+            {
+              "op": "pixel",
+              "x": 18,
+              "y": 17,
+              "color": "w"
+            },
+            {
+              "op": "pixel",
+              "x": 14,
+              "y": 23,
+              "color": "w"
+            },
+            {
+              "op": "pixel",
+              "x": 20,
+              "y": 24,
+              "color": "w"
+            },
+            {
+              "op": "pixel",
+              "x": 17,
+              "y": 29,
+              "color": "w"
+            }
+          ]
+        }
+      ],
+      "duration": 100
+    }
+  ],
+  "animations": {}
+}

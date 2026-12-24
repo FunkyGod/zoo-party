@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "name": "icon_cash",
+  "width": 24,
+  "height": 24,
+  "palette": {
+    "k": "#2a2723",
+    "q": "#4a4238",
+    "d": "#6b4226",
+    "b": "#9a6238",
+    "w": "#c98f55",
+    "n": "#e9c08b",
+    "p": "#f4e5c6",
+    "o": "#fff9ec",
+    "g": "#2f6b4f",
+    "G": "#4c9a5f",
+    "l": "#8cc46a",
+    "L": "#c9e29a",
+    "a": "#d98a2b",
+    "A": "#f5b942",
+    "y": "#ffe39a",
+    "u": "#2f6f8f",
+    "U": "#4d9fbd",
+    "c": "#8fd3d8",
+    "C": "#d9f3ee",
+    "r": "#c8553d",
+    "R": "#ea8b6c",
+    "v": "#8a5da8",
+    "V": "#c495d3",
+    "s": "#8a8578",
+    "S": "#b8b2a2",
+    "e": "#3d4a3a"
+  },
+  "frames": [
+    {
+      "name": "still",
+      "layers": [
+        {
+          "name": "art",
+          "ops": [
+            {
+              "op": "ellipse",
+              "x": 3,
+              "y": 4,
+              "w": 18,
+              "h": 18,
+              "color": "k"
+            },
+            {
+              "op": "ellipse",
+              "x": 4,
+              "y": 5,
+              "w": 16,
+              "h": 16,
+              "color": "a"
+            },
+            {
+              "op": "ellipse",
+              "x": 5,
+              "y": 6,
+              "w": 14,
+              "h": 14,
+              "color": "A"
+            },
+            {
+              "op": "ellipse",
+              "x": 7,
+              "y": 8,
+              "w": 10,
+              "h": 10,
+              "color": "a"
+            },
+            {
+              "op": "ellipse",
+              "x": 8,
+              "y": 9,
+              "w": 8,
+              "h": 8,
+              "color": "A"
+            },
+            {
+              "op": "ellipse",
+              "x": 6,
+              "y": 6,
+              "w": 4,
+              "h": 2,
+              "color": "y"
+            },
+            {
+              "op": "grid",
+              "x": 10,
+              "y": 10,
+              "rows": [
+                ".kk.",
+                "kAAk",
+                "kAak",
+                ".kk."
+              ]
+            },
+            {
+              "op": "grid",
+              "x": 18,
+              "y": 3,
+              "rows": [
+                "..y..",
+                ".yoy.",
+                "yoyoy",
+                ".yoy.",
+                "..y.."
+              ]
+            }
+          ]
+        }
+      ],
+      "duration": 100
+    }
+  ],
+  "animations": {}
+}

@@ -1,0 +1,882 @@
+{
+  "meta": {
+    "source": "ui-templates/team/a3-icons-final.html",
+    "count": 51,
+    "sizes": [
+      24,
+      32,
+      48
+    ],
+    "style": "single-color pixel line icon on transparent background; semantic palette matched to paper UI",
+    "note": "48px is exact 2x pixel upscale of 24px glyph; 32px rasterized separately from same SVG geometry"
+  },
+  "icons": [
+    {
+      "symbol": "ic-cash",
+      "slug": "icon_cash",
+      "label": "现金",
+      "semantic": "资金与收入",
+      "color": "#9a6410",
+      "files": {
+        "24": "icon_cash_24.png",
+        "32": "icon_cash_32.png",
+        "48": "icon_cash_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_cash_24.json",
+        "32": "src/ui-icons/icon_cash_32.json",
+        "48": "src/ui-icons/icon_cash_48.json"
+      }
+    },
+    {
+      "symbol": "ic-guest",
+      "slug": "icon_guest",
+      "label": "游客",
+      "semantic": "在园游客数",
+      "color": "#2f6f8f",
+      "files": {
+        "24": "icon_guest_24.png",
+        "32": "icon_guest_32.png",
+        "48": "icon_guest_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_guest_24.json",
+        "32": "src/ui-icons/icon_guest_32.json",
+        "48": "src/ui-icons/icon_guest_48.json"
+      }
+    },
+    {
+      "symbol": "ic-rep",
+      "slug": "icon_rep",
+      "label": "口碑",
+      "semantic": "园区口碑",
+      "color": "#a33a2b",
+      "files": {
+        "24": "icon_rep_24.png",
+        "32": "icon_rep_32.png",
+        "48": "icon_rep_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_rep_24.json",
+        "32": "src/ui-icons/icon_rep_32.json",
+        "48": "src/ui-icons/icon_rep_48.json"
+      }
+    },
+    {
+      "symbol": "ic-weather-sun",
+      "slug": "icon_weather_sun",
+      "label": "天气·晴",
+      "semantic": "天气与时段",
+      "color": "#a86412",
+      "files": {
+        "24": "icon_weather_sun_24.png",
+        "32": "icon_weather_sun_32.png",
+        "48": "icon_weather_sun_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_weather_sun_24.json",
+        "32": "src/ui-icons/icon_weather_sun_32.json",
+        "48": "src/ui-icons/icon_weather_sun_48.json"
+      }
+    },
+    {
+      "symbol": "ic-welfare",
+      "slug": "icon_welfare",
+      "label": "福利",
+      "semantic": "动物福利均值",
+      "color": "#a33a2b",
+      "files": {
+        "24": "icon_welfare_24.png",
+        "32": "icon_welfare_32.png",
+        "48": "icon_welfare_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_welfare_24.json",
+        "32": "src/ui-icons/icon_welfare_32.json",
+        "48": "src/ui-icons/icon_welfare_48.json"
+      }
+    },
+    {
+      "symbol": "ic-reserve",
+      "slug": "icon_reserve",
+      "label": "责任预留",
+      "semantic": "未来责任支出预留",
+      "color": "#2f6b4f",
+      "files": {
+        "24": "icon_reserve_24.png",
+        "32": "icon_reserve_32.png",
+        "48": "icon_reserve_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_reserve_24.json",
+        "32": "src/ui-icons/icon_reserve_32.json",
+        "48": "src/ui-icons/icon_reserve_48.json"
+      }
+    },
+    {
+      "symbol": "ic-education",
+      "slug": "icon_education",
+      "label": "科普教育",
+      "semantic": "科普主题与讲解",
+      "color": "#2f6f8f",
+      "files": {
+        "24": "icon_education_24.png",
+        "32": "icon_education_32.png",
+        "48": "icon_education_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_education_24.json",
+        "32": "src/ui-icons/icon_education_32.json",
+        "48": "src/ui-icons/icon_education_48.json"
+      }
+    },
+    {
+      "symbol": "ic-panda",
+      "slug": "icon_panda",
+      "label": "小熊猫档案",
+      "semantic": "对象档案/小熊猫",
+      "color": "#2a2723",
+      "files": {
+        "24": "icon_panda_24.png",
+        "32": "icon_panda_32.png",
+        "48": "icon_panda_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_panda_24.json",
+        "32": "src/ui-icons/icon_panda_32.json",
+        "48": "src/ui-icons/icon_panda_48.json"
+      }
+    },
+    {
+      "symbol": "ic-speed-pause",
+      "slug": "icon_speed_pause",
+      "label": "暂停",
+      "semantic": "暂停游戏时间",
+      "color": "#9a6410",
+      "files": {
+        "24": "icon_speed_pause_24.png",
+        "32": "icon_speed_pause_32.png",
+        "48": "icon_speed_pause_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_speed_pause_24.json",
+        "32": "src/ui-icons/icon_speed_pause_32.json",
+        "48": "src/ui-icons/icon_speed_pause_48.json"
+      }
+    },
+    {
+      "symbol": "ic-speed-1",
+      "slug": "icon_speed_1",
+      "label": "1倍速",
+      "semantic": "正常倍速",
+      "color": "#9a6410",
+      "files": {
+        "24": "icon_speed_1_24.png",
+        "32": "icon_speed_1_32.png",
+        "48": "icon_speed_1_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_speed_1_24.json",
+        "32": "src/ui-icons/icon_speed_1_32.json",
+        "48": "src/ui-icons/icon_speed_1_48.json"
+      }
+    },
+    {
+      "symbol": "ic-speed-2",
+      "slug": "icon_speed_2",
+      "label": "2倍速",
+      "semantic": "双倍速",
+      "color": "#9a6410",
+      "files": {
+        "24": "icon_speed_2_24.png",
+        "32": "icon_speed_2_32.png",
+        "48": "icon_speed_2_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_speed_2_24.json",
+        "32": "src/ui-icons/icon_speed_2_32.json",
+        "48": "src/ui-icons/icon_speed_2_48.json"
+      }
+    },
+    {
+      "symbol": "ic-speed-4",
+      "slug": "icon_speed_4",
+      "label": "4倍速",
+      "semantic": "四倍速",
+      "color": "#9a6410",
+      "files": {
+        "24": "icon_speed_4_24.png",
+        "32": "icon_speed_4_32.png",
+        "48": "icon_speed_4_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_speed_4_24.json",
+        "32": "src/ui-icons/icon_speed_4_32.json",
+        "48": "src/ui-icons/icon_speed_4_48.json"
+      }
+    },
+    {
+      "symbol": "ic-metrics-more",
+      "slug": "icon_metrics_more",
+      "label": "更多指标",
+      "semantic": "展开更多经营指标",
+      "color": "#2f6f8f",
+      "files": {
+        "24": "icon_metrics_more_24.png",
+        "32": "icon_metrics_more_32.png",
+        "48": "icon_metrics_more_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_metrics_more_24.json",
+        "32": "src/ui-icons/icon_metrics_more_32.json",
+        "48": "src/ui-icons/icon_metrics_more_48.json"
+      }
+    },
+    {
+      "symbol": "ic-zone-climb",
+      "slug": "icon_zone_climb",
+      "label": "攀爬区",
+      "semantic": "栖地分区·攀爬区",
+      "color": "#4f7a2a",
+      "files": {
+        "24": "icon_zone_climb_24.png",
+        "32": "icon_zone_climb_32.png",
+        "48": "icon_zone_climb_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_zone_climb_24.json",
+        "32": "src/ui-icons/icon_zone_climb_32.json",
+        "48": "src/ui-icons/icon_zone_climb_48.json"
+      }
+    },
+    {
+      "symbol": "ic-zone-bamboo",
+      "slug": "icon_zone_bamboo",
+      "label": "竹林区",
+      "semantic": "栖地分区·竹林区",
+      "color": "#2f745d",
+      "files": {
+        "24": "icon_zone_bamboo_24.png",
+        "32": "icon_zone_bamboo_32.png",
+        "48": "icon_zone_bamboo_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_zone_bamboo_24.json",
+        "32": "src/ui-icons/icon_zone_bamboo_32.json",
+        "48": "src/ui-icons/icon_zone_bamboo_48.json"
+      }
+    },
+    {
+      "symbol": "ic-zone-water",
+      "slug": "icon_zone_water",
+      "label": "水池",
+      "semantic": "栖地分区·水池",
+      "color": "#356f8c",
+      "files": {
+        "24": "icon_zone_water_24.png",
+        "32": "icon_zone_water_32.png",
+        "48": "icon_zone_water_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_zone_water_24.json",
+        "32": "src/ui-icons/icon_zone_water_32.json",
+        "48": "src/ui-icons/icon_zone_water_48.json"
+      }
+    },
+    {
+      "symbol": "ic-zone-hide",
+      "slug": "icon_zone_hide",
+      "label": "躲避屋",
+      "semantic": "栖地分区·躲避屋",
+      "color": "#9a5b1d",
+      "files": {
+        "24": "icon_zone_hide_24.png",
+        "32": "icon_zone_hide_32.png",
+        "48": "icon_zone_hide_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_zone_hide_24.json",
+        "32": "src/ui-icons/icon_zone_hide_32.json",
+        "48": "src/ui-icons/icon_zone_hide_48.json"
+      }
+    },
+    {
+      "symbol": "ic-zone-view",
+      "slug": "icon_zone_view",
+      "label": "观景窗",
+      "semantic": "栖地分区·观景窗",
+      "color": "#9a6410",
+      "files": {
+        "24": "icon_zone_view_24.png",
+        "32": "icon_zone_view_32.png",
+        "48": "icon_zone_view_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_zone_view_24.json",
+        "32": "src/ui-icons/icon_zone_view_32.json",
+        "48": "src/ui-icons/icon_zone_view_48.json"
+      }
+    },
+    {
+      "symbol": "ic-zone-empty",
+      "slug": "icon_zone_empty",
+      "label": "可布置空位",
+      "semantic": "栖地分区·空位",
+      "color": "#8a6d4a",
+      "files": {
+        "24": "icon_zone_empty_24.png",
+        "32": "icon_zone_empty_32.png",
+        "48": "icon_zone_empty_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_zone_empty_24.json",
+        "32": "src/ui-icons/icon_zone_empty_32.json",
+        "48": "src/ui-icons/icon_zone_empty_48.json"
+      }
+    },
+    {
+      "symbol": "ic-zone-path",
+      "slug": "icon_zone_path",
+      "label": "后勤动线",
+      "semantic": "栖地分区·后勤动线",
+      "color": "#7a6a55",
+      "files": {
+        "24": "icon_zone_path_24.png",
+        "32": "icon_zone_path_32.png",
+        "48": "icon_zone_path_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_zone_path_24.json",
+        "32": "src/ui-icons/icon_zone_path_32.json",
+        "48": "src/ui-icons/icon_zone_path_48.json"
+      }
+    },
+    {
+      "symbol": "ic-legend-help",
+      "slug": "icon_legend_help",
+      "label": "图例说明",
+      "semantic": "打开布局图例",
+      "color": "#2f6f8f",
+      "files": {
+        "24": "icon_legend_help_24.png",
+        "32": "icon_legend_help_32.png",
+        "48": "icon_legend_help_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_legend_help_24.json",
+        "32": "src/ui-icons/icon_legend_help_32.json",
+        "48": "src/ui-icons/icon_legend_help_48.json"
+      }
+    },
+    {
+      "symbol": "ic-edit-rotate",
+      "slug": "icon_edit_rotate",
+      "label": "旋转",
+      "semantic": "布置工具·旋转",
+      "color": "#2f6f8f",
+      "files": {
+        "24": "icon_edit_rotate_24.png",
+        "32": "icon_edit_rotate_32.png",
+        "48": "icon_edit_rotate_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_edit_rotate_24.json",
+        "32": "src/ui-icons/icon_edit_rotate_32.json",
+        "48": "src/ui-icons/icon_edit_rotate_48.json"
+      }
+    },
+    {
+      "symbol": "ic-edit-move",
+      "slug": "icon_edit_move",
+      "label": "换位",
+      "semantic": "布置工具·换位",
+      "color": "#2f6b4f",
+      "files": {
+        "24": "icon_edit_move_24.png",
+        "32": "icon_edit_move_32.png",
+        "48": "icon_edit_move_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_edit_move_24.json",
+        "32": "src/ui-icons/icon_edit_move_32.json",
+        "48": "src/ui-icons/icon_edit_move_48.json"
+      }
+    },
+    {
+      "symbol": "ic-edit-remove",
+      "slug": "icon_edit_remove",
+      "label": "撤下",
+      "semantic": "布置工具·撤下",
+      "color": "#a33a2b",
+      "files": {
+        "24": "icon_edit_remove_24.png",
+        "32": "icon_edit_remove_32.png",
+        "48": "icon_edit_remove_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_edit_remove_24.json",
+        "32": "src/ui-icons/icon_edit_remove_32.json",
+        "48": "src/ui-icons/icon_edit_remove_48.json"
+      }
+    },
+    {
+      "symbol": "ic-edit-undo",
+      "slug": "icon_edit_undo",
+      "label": "还原",
+      "semantic": "布置工具·还原",
+      "color": "#9a6410",
+      "files": {
+        "24": "icon_edit_undo_24.png",
+        "32": "icon_edit_undo_32.png",
+        "48": "icon_edit_undo_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_edit_undo_24.json",
+        "32": "src/ui-icons/icon_edit_undo_32.json",
+        "48": "src/ui-icons/icon_edit_undo_48.json"
+      }
+    },
+    {
+      "symbol": "ic-cancel",
+      "slug": "icon_cancel",
+      "label": "取消",
+      "semantic": "取消当前操作",
+      "color": "#a33a2b",
+      "files": {
+        "24": "icon_cancel_24.png",
+        "32": "icon_cancel_32.png",
+        "48": "icon_cancel_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_cancel_24.json",
+        "32": "src/ui-icons/icon_cancel_32.json",
+        "48": "src/ui-icons/icon_cancel_48.json"
+      }
+    },
+    {
+      "symbol": "ic-confirm",
+      "slug": "icon_confirm",
+      "label": "确认",
+      "semantic": "确认当前操作",
+      "color": "#2f6b4f",
+      "files": {
+        "24": "icon_confirm_24.png",
+        "32": "icon_confirm_32.png",
+        "48": "icon_confirm_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_confirm_24.json",
+        "32": "src/ui-icons/icon_confirm_32.json",
+        "48": "src/ui-icons/icon_confirm_48.json"
+      }
+    },
+    {
+      "symbol": "ic-tools",
+      "slug": "icon_tools",
+      "label": "布置工具",
+      "semantic": "布置工具分组",
+      "color": "#6b4226",
+      "files": {
+        "24": "icon_tools_24.png",
+        "32": "icon_tools_32.png",
+        "48": "icon_tools_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_tools_24.json",
+        "32": "src/ui-icons/icon_tools_32.json",
+        "48": "src/ui-icons/icon_tools_48.json"
+      }
+    },
+    {
+      "symbol": "ic-care-habitat",
+      "slug": "icon_care_habitat",
+      "label": "照护栖地",
+      "semantic": "主照护入口",
+      "color": "#2f6b4f",
+      "files": {
+        "24": "icon_care_habitat_24.png",
+        "32": "icon_care_habitat_32.png",
+        "48": "icon_care_habitat_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_care_habitat_24.json",
+        "32": "src/ui-icons/icon_care_habitat_32.json",
+        "48": "src/ui-icons/icon_care_habitat_48.json"
+      }
+    },
+    {
+      "symbol": "ic-care-view",
+      "slug": "icon_care_view",
+      "label": "查看照护",
+      "semantic": "查看照护任务",
+      "color": "#2f6f8f",
+      "files": {
+        "24": "icon_care_view_24.png",
+        "32": "icon_care_view_32.png",
+        "48": "icon_care_view_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_care_view_24.json",
+        "32": "src/ui-icons/icon_care_view_32.json",
+        "48": "src/ui-icons/icon_care_view_48.json"
+      }
+    },
+    {
+      "symbol": "ic-inventory",
+      "slug": "icon_inventory",
+      "label": "补料/库存",
+      "semantic": "补料与库存",
+      "color": "#6b4226",
+      "files": {
+        "24": "icon_inventory_24.png",
+        "32": "icon_inventory_32.png",
+        "48": "icon_inventory_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_inventory_24.json",
+        "32": "src/ui-icons/icon_inventory_32.json",
+        "48": "src/ui-icons/icon_inventory_48.json"
+      }
+    },
+    {
+      "symbol": "ic-camera",
+      "slug": "icon_camera",
+      "label": "拍照",
+      "semantic": "拍照模式（需解锁）",
+      "color": "#2f6f8f",
+      "files": {
+        "24": "icon_camera_24.png",
+        "32": "icon_camera_32.png",
+        "48": "icon_camera_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_camera_24.json",
+        "32": "src/ui-icons/icon_camera_32.json",
+        "48": "src/ui-icons/icon_camera_48.json"
+      }
+    },
+    {
+      "symbol": "ic-care-leaf",
+      "slug": "icon_care_leaf",
+      "label": "照护与档案",
+      "semantic": "照护与档案分组",
+      "color": "#2f6b4f",
+      "files": {
+        "24": "icon_care_leaf_24.png",
+        "32": "icon_care_leaf_32.png",
+        "48": "icon_care_leaf_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_care_leaf_24.json",
+        "32": "src/ui-icons/icon_care_leaf_32.json",
+        "48": "src/ui-icons/icon_care_leaf_48.json"
+      }
+    },
+    {
+      "symbol": "ic-codex",
+      "slug": "icon_codex",
+      "label": "图鉴",
+      "semantic": "动物图鉴入口",
+      "color": "#6b4226",
+      "files": {
+        "24": "icon_codex_24.png",
+        "32": "icon_codex_32.png",
+        "48": "icon_codex_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_codex_24.json",
+        "32": "src/ui-icons/icon_codex_32.json",
+        "48": "src/ui-icons/icon_codex_48.json"
+      }
+    },
+    {
+      "symbol": "ic-more-actions",
+      "slug": "icon_more_actions",
+      "label": "更多操作",
+      "semantic": "展开更多操作",
+      "color": "#6b4226",
+      "files": {
+        "24": "icon_more_actions_24.png",
+        "32": "icon_more_actions_32.png",
+        "48": "icon_more_actions_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_more_actions_24.json",
+        "32": "src/ui-icons/icon_more_actions_32.json",
+        "48": "src/ui-icons/icon_more_actions_48.json"
+      }
+    },
+    {
+      "symbol": "ic-tab-intro",
+      "slug": "icon_tab_intro",
+      "label": "简介",
+      "semantic": "档案页签·简介",
+      "color": "#6b4226",
+      "files": {
+        "24": "icon_tab_intro_24.png",
+        "32": "icon_tab_intro_32.png",
+        "48": "icon_tab_intro_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_tab_intro_24.json",
+        "32": "src/ui-icons/icon_tab_intro_32.json",
+        "48": "src/ui-icons/icon_tab_intro_48.json"
+      }
+    },
+    {
+      "symbol": "ic-tab-habits",
+      "slug": "icon_tab_habits",
+      "label": "习性",
+      "semantic": "档案页签·习性",
+      "color": "#2f6b4f",
+      "files": {
+        "24": "icon_tab_habits_24.png",
+        "32": "icon_tab_habits_32.png",
+        "48": "icon_tab_habits_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_tab_habits_24.json",
+        "32": "src/ui-icons/icon_tab_habits_32.json",
+        "48": "src/ui-icons/icon_tab_habits_48.json"
+      }
+    },
+    {
+      "symbol": "ic-tab-cost",
+      "slug": "icon_tab_cost",
+      "label": "花费",
+      "semantic": "档案页签·花费",
+      "color": "#9a6410",
+      "files": {
+        "24": "icon_tab_cost_24.png",
+        "32": "icon_tab_cost_32.png",
+        "48": "icon_tab_cost_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_tab_cost_24.json",
+        "32": "src/ui-icons/icon_tab_cost_32.json",
+        "48": "src/ui-icons/icon_tab_cost_48.json"
+      }
+    },
+    {
+      "symbol": "ic-expand-stats",
+      "slug": "icon_expand_stats",
+      "label": "展开数值",
+      "semantic": "展开完整数值",
+      "color": "#2f6f8f",
+      "files": {
+        "24": "icon_expand_stats_24.png",
+        "32": "icon_expand_stats_32.png",
+        "48": "icon_expand_stats_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_expand_stats_24.json",
+        "32": "src/ui-icons/icon_expand_stats_32.json",
+        "48": "src/ui-icons/icon_expand_stats_48.json"
+      }
+    },
+    {
+      "symbol": "ic-gift-reward",
+      "slug": "icon_gift_reward",
+      "label": "查看奖励",
+      "semantic": "查看目标奖励",
+      "color": "#9a6410",
+      "files": {
+        "24": "icon_gift_reward_24.png",
+        "32": "icon_gift_reward_32.png",
+        "48": "icon_gift_reward_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_gift_reward_24.json",
+        "32": "src/ui-icons/icon_gift_reward_32.json",
+        "48": "src/ui-icons/icon_gift_reward_48.json"
+      }
+    },
+    {
+      "symbol": "ic-nav-park",
+      "slug": "icon_nav_park",
+      "label": "园区",
+      "semantic": "底部导航·园区",
+      "color": "#2f6b4f",
+      "files": {
+        "24": "icon_nav_park_24.png",
+        "32": "icon_nav_park_32.png",
+        "48": "icon_nav_park_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_nav_park_24.json",
+        "32": "src/ui-icons/icon_nav_park_32.json",
+        "48": "src/ui-icons/icon_nav_park_48.json"
+      }
+    },
+    {
+      "symbol": "ic-nav-animals",
+      "slug": "icon_nav_animals",
+      "label": "动物",
+      "semantic": "底部导航·动物",
+      "color": "#a33a2b",
+      "files": {
+        "24": "icon_nav_animals_24.png",
+        "32": "icon_nav_animals_32.png",
+        "48": "icon_nav_animals_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_nav_animals_24.json",
+        "32": "src/ui-icons/icon_nav_animals_32.json",
+        "48": "src/ui-icons/icon_nav_animals_48.json"
+      }
+    },
+    {
+      "symbol": "ic-nav-market",
+      "slug": "icon_nav_market",
+      "label": "市场",
+      "semantic": "底部导航·市场",
+      "color": "#9a6410",
+      "files": {
+        "24": "icon_nav_market_24.png",
+        "32": "icon_nav_market_32.png",
+        "48": "icon_nav_market_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_nav_market_24.json",
+        "32": "src/ui-icons/icon_nav_market_32.json",
+        "48": "src/ui-icons/icon_nav_market_48.json"
+      }
+    },
+    {
+      "symbol": "ic-nav-manage",
+      "slug": "icon_nav_manage",
+      "label": "经营总览",
+      "semantic": "底部导航·经营总览",
+      "color": "#2f6f8f",
+      "files": {
+        "24": "icon_nav_manage_24.png",
+        "32": "icon_nav_manage_32.png",
+        "48": "icon_nav_manage_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_nav_manage_24.json",
+        "32": "src/ui-icons/icon_nav_manage_32.json",
+        "48": "src/ui-icons/icon_nav_manage_48.json"
+      }
+    },
+    {
+      "symbol": "ic-nav-more",
+      "slug": "icon_nav_more",
+      "label": "更多",
+      "semantic": "底部导航·更多",
+      "color": "#6b4226",
+      "files": {
+        "24": "icon_nav_more_24.png",
+        "32": "icon_nav_more_32.png",
+        "48": "icon_nav_more_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_nav_more_24.json",
+        "32": "src/ui-icons/icon_nav_more_32.json",
+        "48": "src/ui-icons/icon_nav_more_48.json"
+      }
+    },
+    {
+      "symbol": "ic-close",
+      "slug": "icon_close",
+      "label": "关闭",
+      "semantic": "关闭抽屉/弹层",
+      "color": "#2a2723",
+      "files": {
+        "24": "icon_close_24.png",
+        "32": "icon_close_32.png",
+        "48": "icon_close_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_close_24.json",
+        "32": "src/ui-icons/icon_close_32.json",
+        "48": "src/ui-icons/icon_close_48.json"
+      }
+    },
+    {
+      "symbol": "ic-lineage",
+      "slug": "icon_lineage",
+      "label": "看谱系",
+      "semantic": "查看谱系",
+      "color": "#6b4226",
+      "files": {
+        "24": "icon_lineage_24.png",
+        "32": "icon_lineage_32.png",
+        "48": "icon_lineage_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_lineage_24.json",
+        "32": "src/ui-icons/icon_lineage_32.json",
+        "48": "src/ui-icons/icon_lineage_48.json"
+      }
+    },
+    {
+      "symbol": "ic-pairing",
+      "slug": "icon_pairing",
+      "label": "配对规划",
+      "semantic": "配对规划入口",
+      "color": "#a33a2b",
+      "files": {
+        "24": "icon_pairing_24.png",
+        "32": "icon_pairing_32.png",
+        "48": "icon_pairing_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_pairing_24.json",
+        "32": "src/ui-icons/icon_pairing_32.json",
+        "48": "src/ui-icons/icon_pairing_48.json"
+      }
+    },
+    {
+      "symbol": "ic-move-habitat",
+      "slug": "icon_move_habitat",
+      "label": "移馆",
+      "semantic": "移馆规划",
+      "color": "#2f6f8f",
+      "files": {
+        "24": "icon_move_habitat_24.png",
+        "32": "icon_move_habitat_32.png",
+        "48": "icon_move_habitat_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_move_habitat_24.json",
+        "32": "src/ui-icons/icon_move_habitat_32.json",
+        "48": "src/ui-icons/icon_move_habitat_48.json"
+      }
+    },
+    {
+      "symbol": "ic-transfer-reserve",
+      "slug": "icon_transfer_reserve",
+      "label": "普通合规移交",
+      "semantic": "普通合规移交到保护区",
+      "color": "#2f6b4f",
+      "files": {
+        "24": "icon_transfer_reserve_24.png",
+        "32": "icon_transfer_reserve_32.png",
+        "48": "icon_transfer_reserve_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_transfer_reserve_24.json",
+        "32": "src/ui-icons/icon_transfer_reserve_32.json",
+        "48": "src/ui-icons/icon_transfer_reserve_48.json"
+      }
+    },
+    {
+      "symbol": "ic-sell",
+      "slug": "icon_sell",
+      "label": "出售/移出园区",
+      "semantic": "出售或移出园区",
+      "color": "#a33a2b",
+      "files": {
+        "24": "icon_sell_24.png",
+        "32": "icon_sell_32.png",
+        "48": "icon_sell_48.png"
+      },
+      "recipes": {
+        "24": "src/ui-icons/icon_sell_24.json",
+        "32": "src/ui-icons/icon_sell_32.json",
+        "48": "src/ui-icons/icon_sell_48.json"
+      }
+    }
+  ]
+}

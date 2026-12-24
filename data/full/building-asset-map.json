@@ -1,0 +1,432 @@
+{
+  "meta": {
+    "source": "docs/design/final/04-facilities-staff-visitors.md + data/full/buildings.json",
+    "count": 47,
+    "note": "47 个建筑 ID → assetSlug/建议文件名；existingInAssetsPixel 仅记录生成时 assets/pixel 中是否已有同名文件，不代表强制命名。"
+  },
+  "assets": {
+    "bld_stone_path": {
+      "assetSlug": "bld_stone_path",
+      "suggestedFileName": "bld_stone_path.png",
+      "nameZh": "石板路",
+      "nameEn": "Stone Path",
+      "category": "道路",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_avenue": {
+      "assetSlug": "bld_avenue",
+      "suggestedFileName": "bld_avenue.png",
+      "nameZh": "林荫大道",
+      "nameEn": "Tree-lined Avenue",
+      "category": "道路",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_avenue.png"
+    },
+    "bld_flag_path": {
+      "assetSlug": "bld_flag_path",
+      "suggestedFileName": "bld_flag_path.png",
+      "nameZh": "派对彩旗路",
+      "nameEn": "Party Flag Path",
+      "category": "道路",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_hab_small": {
+      "assetSlug": "bld_hab_small",
+      "suggestedFileName": "bld_hab_small.png",
+      "nameZh": "小型栖地",
+      "nameEn": "Small Habitat",
+      "category": "栖地",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_hab_small.png"
+    },
+    "bld_hab_medium": {
+      "assetSlug": "bld_hab_medium",
+      "suggestedFileName": "bld_hab_medium.png",
+      "nameZh": "中型栖地",
+      "nameEn": "Medium Habitat",
+      "category": "栖地",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_hab_medium.png"
+    },
+    "bld_hab_large": {
+      "assetSlug": "bld_hab_large",
+      "suggestedFileName": "bld_hab_large.png",
+      "nameZh": "大型栖地",
+      "nameEn": "Large Habitat",
+      "category": "栖地",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_hab_large.png"
+    },
+    "bld_pool": {
+      "assetSlug": "bld_pool",
+      "suggestedFileName": "bld_pool.png",
+      "nameZh": "水栖池",
+      "nameEn": "Aquatic Pool",
+      "category": "栖地",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_pool.png"
+    },
+    "bld_tropical": {
+      "assetSlug": "bld_tropical",
+      "suggestedFileName": "bld_tropical.png",
+      "nameZh": "热带温室",
+      "nameEn": "Tropical Greenhouse",
+      "category": "栖地",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_tropical.png"
+    },
+    "bld_ticket": {
+      "assetSlug": "bld_ticket",
+      "suggestedFileName": "bld_ticket.png",
+      "nameZh": "售票处",
+      "nameEn": "Ticket Booth",
+      "category": "功能设施",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_restroom": {
+      "assetSlug": "bld_restroom",
+      "suggestedFileName": "bld_restroom.png",
+      "nameZh": "洗手间",
+      "nameEn": "Restroom",
+      "category": "功能设施",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_restroom.png"
+    },
+    "bld_snack": {
+      "assetSlug": "bld_snack",
+      "suggestedFileName": "bld_snack.png",
+      "nameZh": "餐饮店",
+      "nameEn": "Snack Shop",
+      "category": "功能设施",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_snack.png"
+    },
+    "bld_gift": {
+      "assetSlug": "bld_gift",
+      "suggestedFileName": "bld_gift.png",
+      "nameZh": "纪念品店",
+      "nameEn": "Gift Shop",
+      "category": "功能设施",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_gift.png"
+    },
+    "bld_firstaid": {
+      "assetSlug": "bld_firstaid",
+      "suggestedFileName": "bld_firstaid.png",
+      "nameZh": "医务室",
+      "nameEn": "First Aid Station",
+      "category": "功能设施",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_security": {
+      "assetSlug": "bld_security",
+      "suggestedFileName": "bld_security.png",
+      "nameZh": "保安亭",
+      "nameEn": "Security Booth",
+      "category": "功能设施",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_feedstore": {
+      "assetSlug": "bld_feedstore",
+      "suggestedFileName": "bld_feedstore.png",
+      "nameZh": "饲料仓库",
+      "nameEn": "Feed Warehouse",
+      "category": "功能设施",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_vetclinic": {
+      "assetSlug": "bld_vetclinic",
+      "suggestedFileName": "bld_vetclinic.png",
+      "nameZh": "兽医站",
+      "nameEn": "Vet Clinic",
+      "category": "功能设施",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_vetclinic.png"
+    },
+    "bld_staffroom": {
+      "assetSlug": "bld_staffroom",
+      "suggestedFileName": "bld_staffroom.png",
+      "nameZh": "员工休息室",
+      "nameEn": "Staff Room",
+      "category": "功能设施",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_party_stage": {
+      "assetSlug": "bld_party_stage",
+      "suggestedFileName": "bld_party_stage.png",
+      "nameZh": "派对舞台",
+      "nameEn": "Party Stage",
+      "category": "功能设施",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_science": {
+      "assetSlug": "bld_science",
+      "suggestedFileName": "bld_science.png",
+      "nameZh": "科普馆",
+      "nameEn": "Science Hall",
+      "category": "功能设施",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_science.png"
+    },
+    "bld_recycling": {
+      "assetSlug": "bld_recycling",
+      "suggestedFileName": "bld_recycling.png",
+      "nameZh": "垃圾回收站",
+      "nameEn": "Recycling Station",
+      "category": "功能设施",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_flowerbed": {
+      "assetSlug": "bld_flowerbed",
+      "suggestedFileName": "bld_flowerbed.png",
+      "nameZh": "花坛",
+      "nameEn": "Flowerbed",
+      "category": "景观",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_flowerbed.png"
+    },
+    "bld_shade": {
+      "assetSlug": "bld_shade",
+      "suggestedFileName": "bld_shade.png",
+      "nameZh": "遮阳棚",
+      "nameEn": "Shade Canopy",
+      "category": "景观",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_shade.png"
+    },
+    "bld_fountain": {
+      "assetSlug": "bld_fountain",
+      "suggestedFileName": "bld_fountain.png",
+      "nameZh": "喷泉广场",
+      "nameEn": "Fountain Plaza",
+      "category": "景观",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_statue": {
+      "assetSlug": "bld_statue",
+      "suggestedFileName": "bld_statue.png",
+      "nameZh": "吉祥物雕像",
+      "nameEn": "Mascot Statue",
+      "category": "景观",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_av_large": {
+      "assetSlug": "bld_av_large",
+      "suggestedFileName": "bld_av_large.png",
+      "nameZh": "大型飞鸟舍",
+      "nameEn": "Large Aviary",
+      "category": "飞行鸟舍",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_av_walk": {
+      "assetSlug": "bld_av_walk",
+      "suggestedFileName": "bld_av_walk.png",
+      "nameZh": "步入式鸟园",
+      "nameEn": "Walk-in Aviary",
+      "category": "飞行鸟舍",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_av_walk.png"
+    },
+    "bld_aviary_wetland": {
+      "assetSlug": "bld_aviary_wetland",
+      "suggestedFileName": "bld_aviary_wetland.png",
+      "nameZh": "湿地鸟舍",
+      "nameEn": "Wetland Aviary",
+      "category": "飞行鸟舍",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_aviary_wetland.png"
+    },
+    "bld_av_nocturnal": {
+      "assetSlug": "bld_av_nocturnal",
+      "suggestedFileName": "bld_av_nocturnal.png",
+      "nameZh": "夜行鸟舍",
+      "nameEn": "Nocturnal Aviary",
+      "category": "飞行鸟舍",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_aq_fw_school": {
+      "assetSlug": "bld_aq_fw_school",
+      "suggestedFileName": "bld_aq_fw_school.png",
+      "nameZh": "淡水鱼群缸",
+      "nameEn": "Freshwater School Tank",
+      "category": "水族馆",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_aq_fw_school.png"
+    },
+    "bld_aq_tank_l": {
+      "assetSlug": "bld_aq_tank_l",
+      "suggestedFileName": "bld_aq_tank_l.png",
+      "nameZh": "淡水大型缸",
+      "nameEn": "Large Freshwater Tank",
+      "category": "水族馆",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_aq_reef": {
+      "assetSlug": "bld_aq_reef",
+      "suggestedFileName": "bld_aq_reef.png",
+      "nameZh": "珊瑚礁海水缸",
+      "nameEn": "Coral Reef Tank",
+      "category": "水族馆",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_aq_reef.png"
+    },
+    "bld_aq_predator": {
+      "assetSlug": "bld_aq_predator",
+      "suggestedFileName": "bld_aq_predator.png",
+      "nameZh": "海水掠食大缸",
+      "nameEn": "Marine Predator Tank",
+      "category": "水族馆",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_aq_spec": {
+      "assetSlug": "bld_aq_spec",
+      "suggestedFileName": "bld_aq_spec.png",
+      "nameZh": "海马/头足专用缸",
+      "nameEn": "Seahorse/Cephalopod Tank",
+      "category": "水族馆",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_aq_jelly": {
+      "assetSlug": "bld_aq_jelly",
+      "suggestedFileName": "bld_aq_jelly.png",
+      "nameZh": "水母浮游缸",
+      "nameEn": "Jellyfish Tank",
+      "category": "水族馆",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_aq_jelly.png"
+    },
+    "bld_aq_turtle": {
+      "assetSlug": "bld_aq_turtle",
+      "suggestedFileName": "bld_aq_turtle.png",
+      "nameZh": "海龟康复池",
+      "nameEn": "Sea Turtle Rehab Pool",
+      "category": "水族馆",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_aq_turtle.png"
+    },
+    "bld_aq_mammal": {
+      "assetSlug": "bld_aq_mammal",
+      "suggestedFileName": "bld_aq_mammal.png",
+      "nameZh": "海牛/儒艮大型海兽池",
+      "nameEn": "Manatee/Dugong Pool",
+      "category": "水族馆",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_aq_touch": {
+      "assetSlug": "bld_aq_touch",
+      "suggestedFileName": "bld_aq_touch.png",
+      "nameZh": "浅海鲎/触摸缸",
+      "nameEn": "Horseshoe Crab Touch Tank",
+      "category": "水族馆",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_ex_terrarium": {
+      "assetSlug": "bld_ex_terrarium",
+      "suggestedFileName": "bld_ex_terrarium.png",
+      "nameZh": "爬行动物展箱",
+      "nameEn": "Reptile Terrarium",
+      "category": "小型展示",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_ex_terrarium.png"
+    },
+    "bld_ex_paludarium": {
+      "assetSlug": "bld_ex_paludarium",
+      "suggestedFileName": "bld_ex_paludarium.png",
+      "nameZh": "两栖水陆缸",
+      "nameEn": "Amphibian Paludarium",
+      "category": "小型展示",
+      "existingInAssetsPixel": false,
+      "existingPathIfAny": null
+    },
+    "bld_ex_insect": {
+      "assetSlug": "bld_ex_insect",
+      "suggestedFileName": "bld_ex_insect.png",
+      "nameZh": "昆虫/蛛形展箱",
+      "nameEn": "Insect/Arachnid Exhibit",
+      "category": "小型展示",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_ex_insect.png"
+    },
+    "bld_ex_butterfly": {
+      "assetSlug": "bld_ex_butterfly",
+      "suggestedFileName": "bld_ex_butterfly.png",
+      "nameZh": "蝴蝶温室",
+      "nameEn": "Butterfly Greenhouse",
+      "category": "小型展示",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_ex_butterfly.png"
+    },
+    "bld_quarantine": {
+      "assetSlug": "bld_quarantine",
+      "suggestedFileName": "bld_quarantine.png",
+      "nameZh": "检疫站",
+      "nameEn": "Quarantine Station",
+      "category": "功能设施",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_quarantine.png"
+    },
+    "bld_conservation_center": {
+      "assetSlug": "bld_conservation_center",
+      "suggestedFileName": "bld_conservation_center.png",
+      "nameZh": "保育合作中心",
+      "nameEn": "Conservation Center",
+      "category": "功能设施",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_conservation_center.png"
+    },
+    "bld_rare_nursery": {
+      "assetSlug": "bld_rare_nursery",
+      "suggestedFileName": "bld_rare_nursery.png",
+      "nameZh": "育幼室",
+      "nameEn": "Rare Nursery",
+      "category": "功能设施",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_rare_nursery.png"
+    },
+    "bld_diet_kitchen": {
+      "assetSlug": "bld_diet_kitchen",
+      "suggestedFileName": "bld_diet_kitchen.png",
+      "nameZh": "特配厨房",
+      "nameEn": "Diet Kitchen",
+      "category": "功能设施",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_diet_kitchen.png"
+    },
+    "bld_pool_large": {
+      "assetSlug": "bld_pool_large",
+      "suggestedFileName": "bld_pool_large.png",
+      "nameZh": "大型半水栖池",
+      "nameEn": "Large Semi-aquatic Pool",
+      "category": "栖地（半水生）",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_pool_large.png"
+    },
+    "bld_cold_house": {
+      "assetSlug": "bld_cold_house",
+      "suggestedFileName": "bld_cold_house.png",
+      "nameZh": "寒带/极地馆",
+      "nameEn": "Cold/Polar House",
+      "category": "栖地（寒带/极地）",
+      "existingInAssetsPixel": true,
+      "existingPathIfAny": "assets/pixel/bld_cold_house.png"
+    }
+  }
+}

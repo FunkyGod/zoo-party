@@ -1,0 +1,54 @@
+=== validate-world.py ===
+PASS: final/04 head version LT2.4 · 2026-12-22
+PASS: final/05 head version LT2.4 · 2026-12-22
+PASS: final/06 head version LT2.4 · 2026-12-22
+PASS: final/07 head version LT2.4 · 2026-12-22
+PASS: buildings: 47 unique ids
+PASS: buildings.json: 47 rows match final/04 order & ids
+PASS: buildings.json: required fields present; 47 categories=['功能设施', '小型展示', '景观', '栖地', '栖地（半水生）', '栖地（寒带/极地）', '水族馆', '道路', '飞行鸟舍']
+PASS: buildings.json: LT2.4 ticket/party/hygiene/science tokens present
+PASS: building-asset-map.json: 47/47 coverage
+PASS: building-asset-map assetSlug: 47 unique ids
+PASS: building-asset-map.json: slug==building id, filename *.png
+PASS: staff: 11 unique ids
+PASS: specialties: 7 unique ids
+PASS: staff.json: 11 staff match final/04 ids
+PASS: staff.json: 7 specialties present
+PASS: staff.json: wage/coverage/WU/absence/specialties fields present
+PASS: guests: 6 unique ids
+PASS: guests.json: 6 guests match final/04 ids
+PASS: guests.json: sharePct sums to 100
+PASS: guests.json: food/gift/party/tour rates in 0..1
+PASS: inventoryItems: 21 unique ids
+PASS: themeGoods: 11 unique ids
+PASS: experiences: 11 unique ids
+PASS: donations: 9 unique ids
+PASS: items.json/inventoryItems: 21 ids match final/05
+PASS: items.json/themeGoods: 11 ids match final/05
+PASS: items.json/experiences: 11 ids match final/05
+PASS: items.json/donations: 9 ids match final/05
+PASS: items.json: inventory split 20 core + 1 rare finished product
+PASS: items.json: experiences split 10 regular + 1 guided tour
+PASS: items.json: guided tour frozen numbers verified (15G/2G/15人/2WU/90分/1团日)
+PASS: items.json: 11 goods margin = sale - purchase
+PASS: items.json: ticket_price default 20, entry_cap default 0(auto)
+PASS: items.json: party M_ad excess half 6/7/9 & no-host 3/3/4
+PASS: incidents: 47 unique ids
+PASS: incidents.json: 47 incidents (24 main + 23 supplement) match final/06 ids
+PASS: incidents.json: kind split 24+23
+PASS: final/06: no →0日 / no D+
+PASS: incidents.json: auto-pause split P0=9 major(III) / P1=38 prompt
+PASS: incidents.json: 9 disease_tag=1 incidents match doc
+PASS: incidents.json/equipment: 13 equipment ids match final/05
+PASS: incidents.json/rsvModules: 4 rsv_* ids match final/05
+PASS: incidents.json/cpCertifications: 3 cert ids match final/05
+PASS: incidents.json: CP cert costs 10/12/15
+PASS: researchLines: 5 unique ids
+PASS: projects: 8 unique ids
+PASS: weeklyGoals: 12 unique ids
+PASS: research.json/researchLines: 5 lines match final/07
+PASS: research.json/projects: 8 projects match final/07
+PASS: research.json/projects: key numeric fields + detailsFrom21 present
+PASS: research.json/weeklyGoals: 12 WG match final/10 §6.2
+SUMMARY: checks=51 failures=0
+RESULT: PASS

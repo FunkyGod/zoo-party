@@ -1,0 +1,283 @@
+{
+  "meta": {
+    "source": "docs/design/final/04-facilities-staff-visitors.md (LT2.4) + 00-parameter-contract.md §3（成长/培训数值）",
+    "staffCount": 11,
+    "specialtyCount": 7,
+    "notes": [
+      "- 中级/高级择1；重选40G+2经营日×2WU=4WU；单类合规批任务−1WU最低1；不改病患固定治疗/事故固定代价/研究每点1WU运行费；未列岗位不可学（无“教育专长”幽灵）。",
+      "- **欠薪降效**：当日新增`Debt_wage>0`时，全部在岗员工可用WU与工作速率按×0.5降效；有有效`bld_staffroom`时按×0.75；历史欠款不额外叠加；培训/疲劳仍按00各自规则，不二次乘。",
+      "- **岗位×研究线正式资格表**（用于04“需资格”与07五线研究）：`care`=`wrk_vet`/`wrk_conservation_specialist`/`wrk_keeper`/`aviculturist`/`aquarist`/`exhibitry`（在岗且对应生态有合规在展动物）；`enrich`=`keeper/aviculturist/aquarist/exhibitry`/`conservation_specialist`；`disease`=`vet`/`conservation_specialist`；`education`=`guide`/`conservation_specialist`/`aviculturist`/`aquarist`/`exhibitry`；`efficiency`=`vet`/`guide`/`conservation_specialist`/`keeper`。物种绑定研究线见03末表；研究专长仅同项目每1440分钟一次合并批次减1WU最低1，不免点运行费。"
+    ],
+    "trainingAndLevelRulesFrom00": [
+      "所有岗位初级8WU/日，中级10、高级12。",
+      "成长工资倍率 1/1.25/1.60 后 round。",
+      "训练初→中80G、4日；中→高180G、8日；训练期间每日占2WU，工资照付。",
+      "重选专长40G+2经营日×2WU=4WU；单类合规批任务−1WU最低1。"
+    ],
+    "specialtyQualificationFormula": "岗位×研究线正式资格表见 04 表后说明；研究专长仅同项目每1440分钟一次合并批次减1WU最低1，不免点运行费。"
+  },
+  "staff": [
+    {
+      "id": "wrk_keeper",
+      "nameEn": "Keeper",
+      "nameZh": "饲养员",
+      "baseWagePerDayG": 45,
+      "coverageCapRaw": "3栖地/名；休息室4",
+      "wuTasksAndDutiesRaw": "每个有动物陆生/半水栖地：`2 + ceil(成年数/4) + ceil(幼体数/6)` WU常规照护（含喂食、饮水、馆内清洁、丰容/环境检查、专项日料与水质剂投喂；不另扣WU）；育幼室按§2.1另计。可接研究`task_research`（需资格）、保洁/搬运应急（见§5）",
+      "absenceEffectRaw": "未完成常规照护：该馆当日照护/清洁失败，W按缺失项处理（02/03/14），相关事故前置/概率修正上升（06）",
+      "allowedSpecialties": [
+        "care",
+        "enrich",
+        "disease"
+      ],
+      "rawRow": "| `wrk_keeper` | 45 | 3栖地/名；休息室4 | 每个有动物陆生/半水栖地：`2 + ceil(成年数/4) + ceil(幼体数/6)` WU常规照护（含喂食、饮水、馆内清洁、丰容/环境检查、专项日料与水质剂投喂；不另扣WU）；育幼室按§2.1另计。可接研究`task_research`（需资格）、保洁/搬运应急（见§5） | 未完成常规照护：该馆当日照护/清洁失败，W按缺失项处理（02/03/14），相关事故前置/概率修正上升（06） |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#岗位11种"
+    },
+    {
+      "id": "wrk_aviculturist",
+      "nameEn": "Aviculturist",
+      "nameZh": "鸟舍饲养员",
+      "baseWagePerDayG": 55,
+      "coverageCapRaw": "3鸟舍/名；休息室4",
+      "wuTasksAndDutiesRaw": "每个有动物飞行鸟舍：同式`2+ceil(成年/4)+ceil(幼体/6)` WU（含喂食/换水/馆内清洁/网舍巡检/栖架丰容/专项活鱼与水质剂投喂）；育幼室（鸟）另计；可接研究/讲解（需资格）",
+      "absenceEffectRaw": "同左，AIR/鸟舍事故风险按06；朱鹮等稀有照护分/专家覆盖分别计",
+      "allowedSpecialties": [
+        "care",
+        "enrich",
+        "disease",
+        "education"
+      ],
+      "rawRow": "| `wrk_aviculturist` | 55 | 3鸟舍/名；休息室4 | 每个有动物飞行鸟舍：同式`2+ceil(成年/4)+ceil(幼体/6)` WU（含喂食/换水/馆内清洁/网舍巡检/栖架丰容/专项活鱼与水质剂投喂）；育幼室（鸟）另计；可接研究/讲解（需资格） | 同左，AIR/鸟舍事故风险按06；朱鹮等稀有照护分/专家覆盖分别计 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#岗位11种"
+    },
+    {
+      "id": "wrk_aquarist",
+      "nameEn": "Aquarist",
+      "nameZh": "水族饲养员",
+      "baseWagePerDayG": 60,
+      "coverageCapRaw": "4缸/名；休息室5",
+      "wuTasksAndDutiesRaw": "每个有动物水族缸：同式WU（含投喂、过滤/水质巡检、专项活饵/海草/水质剂、清洁）；育幼室（鱼/两栖）另计；可接研究/讲解",
+      "absenceEffectRaw": "同左，WQ/SAL/停机风险按06；未完成时水质/清洁支持缺项",
+      "allowedSpecialties": [
+        "care",
+        "enrich",
+        "disease",
+        "education"
+      ],
+      "rawRow": "| `wrk_aquarist` | 60 | 4缸/名；休息室5 | 每个有动物水族缸：同式WU（含投喂、过滤/水质巡检、专项活饵/海草/水质剂、清洁）；育幼室（鱼/两栖）另计；可接研究/讲解 | 同左，WQ/SAL/停机风险按06；未完成时水质/清洁支持缺项 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#岗位11种"
+    },
+    {
+      "id": "wrk_exhibitry",
+      "nameEn": "Exhibit Specialist",
+      "nameZh": "展箱饲养员",
+      "baseWagePerDayG": 45,
+      "coverageCapRaw": "6展箱/名；休息室7",
+      "wuTasksAndDutiesRaw": "每个有动物展箱/温室：同式WU（含温湿/UVB/喷雾检查、投喂活虫/叶片/花蜜、清洁、防逃）；育幼室（小展）另计；可接研究/讲解",
+      "absenceEffectRaw": "同左，温控/逃逸/活食事故风险按06",
+      "allowedSpecialties": [
+        "care",
+        "enrich",
+        "disease",
+        "education"
+      ],
+      "rawRow": "| `wrk_exhibitry` | 45 | 6展箱/名；休息室7 | 每个有动物展箱/温室：同式WU（含温湿/UVB/喷雾检查、投喂活虫/叶片/花蜜、清洁、防逃）；育幼室（小展）另计；可接研究/讲解 | 同左，温控/逃逸/活食事故风险按06 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#岗位11种"
+    },
+    {
+      "id": "wrk_vet",
+      "nameEn": "Veterinarian",
+      "nameZh": "兽医",
+      "baseWagePerDayG": 60,
+      "coverageCapRaw": "4栖地/名；休息室5",
+      "wuTasksAndDutiesRaw": "每有动物对象医疗巡检1WU/经营日；每个患病/受伤个体另+2WU/经营日治疗；每批检疫+1WU/经营日（检疫按13共1440分钟，按批/日）；可接研究`task_research`；可接市场运输/检疫接收（1WU/批，§5）",
+      "absenceEffectRaw": "未巡检/治疗：疾病/伤势按02/14/06推进；付费06选项仍按其“在岗”前置，不因无WU自动成立",
+      "allowedSpecialties": [
+        "disease",
+        "fieldwork",
+        "vet_med"
+      ],
+      "rawRow": "| `wrk_vet` | 60 | 4栖地/名；休息室5 | 每有动物对象医疗巡检1WU/经营日；每个患病/受伤个体另+2WU/经营日治疗；每批检疫+1WU/经营日（检疫按13共1440分钟，按批/日）；可接研究`task_research`；可接市场运输/检疫接收（1WU/批，§5） | 未巡检/治疗：疾病/伤势按02/14/06推进；付费06选项仍按其“在岗”前置，不因无WU自动成立 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#岗位11种"
+    },
+    {
+      "id": "wrk_cleaner",
+      "nameEn": "Cleaner",
+      "nameZh": "清洁工",
+      "baseWagePerDayG": 30,
+      "coverageCapRaw": "卫生负荷12/名；休息室15",
+      "wuTasksAndDutiesRaw": "每个卫生责任区：`1+ceil(责任区卫生负荷/6)`WU（责任区负荷≤本人12/15容量上限；可多区）；可接设施保养`task_repair` 1WU/座；市场/馆间动物搬运`task_transport` 1WU/批（另计交通）",
+      "absenceEffectRaw": "未做清洁：该区卫生满足率下降/垃圾累积，按05/06/17；未搬运：动物/货物滞留，按同包00 §4",
+      "allowedSpecialties": [
+        "efficiency"
+      ],
+      "rawRow": "| `wrk_cleaner` | 30 | 卫生负荷12/名；休息室15 | 每个卫生责任区：`1+ceil(责任区卫生负荷/6)`WU（责任区负荷≤本人12/15容量上限；可多区）；可接设施保养`task_repair` 1WU/座；市场/馆间动物搬运`task_transport` 1WU/批（另计交通） | 未做清洁：该区卫生满足率下降/垃圾累积，按05/06/17；未搬运：动物/货物滞留，按同包00 §4 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#岗位11种"
+    },
+    {
+      "id": "wrk_guard",
+      "nameEn": "Security Guard",
+      "nameZh": "保安",
+      "baseWagePerDayG": 40,
+      "coverageCapRaw": "安保值10/名",
+      "wuTasksAndDutiesRaw": "值守基础任务2WU/经营日（完成才提供当日安保值；未完成则当日安保供给按0，除非另一保安承担）；可接危险动物搬运护送+1WU/批、事故警戒+1WU/场、贵宾/夜巡+1WU",
+      "absenceEffectRaw": "未值守：安保供给不足，按02/06危险动物逃逸/治安风险；不自动变“全天无休”",
+      "allowedSpecialties": [],
+      "rawRow": "| `wrk_guard` | 40 | 安保值10/名 | 值守基础任务2WU/经营日（完成才提供当日安保值；未完成则当日安保供给按0，除非另一保安承担）；可接危险动物搬运护送+1WU/批、事故警戒+1WU/场、贵宾/夜巡+1WU | 未值守：安保供给不足，按02/06危险动物逃逸/治安风险；不自动变“全天无休” |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#岗位11种"
+    },
+    {
+      "id": "wrk_ticketer",
+      "nameEn": "Ticketer",
+      "nameZh": "售票员",
+      "baseWagePerDayG": 30,
+      "coverageCapRaw": "1座售票处/名",
+      "wuTasksAndDutiesRaw": "运营所分配售票处：2WU/经营日（完成才计该座售票容量与入口售票队列处理）；可接游客导流/排队协助1WU/经营日（不增加原售票容量）",
+      "absenceEffectRaw": "未完成：该售票处容量0，仅入口30自助；排队按17",
+      "allowedSpecialties": [
+        "efficiency"
+      ],
+      "rawRow": "| `wrk_ticketer` | 30 | 1座售票处/名 | 运营所分配售票处：2WU/经营日（完成才计该座售票容量与入口售票队列处理）；可接游客导流/排队协助1WU/经营日（不增加原售票容量） | 未完成：该售票处容量0，仅入口30自助；排队按17 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#岗位11种"
+    },
+    {
+      "id": "wrk_guide",
+      "nameEn": "Guide",
+      "nameZh": "导览员",
+      "baseWagePerDayG": 45,
+      "coverageCapRaw": "全园1名有效",
+      "wuTasksAndDutiesRaw": "维持全园导览/科普有效：4WU/经营日（完成才提供`guide_ok`的科普/客流/捐赠加成）；可学专长`education`并正式接入`D_staff`；每场主题讲解/动物演讲 `talk_animal` +1WU/场（30模拟分钟、≤25人/场、单馆≤2场/日间隔≥180分、0G、参团者Hi_i+4；需`bld_science` Lv≥1同图d≤8+目标展点在展）；可承接 `exp_guided_tour` 2WU/团（90模拟分钟、≤15人、单路线≤1团/日、全园≤1团/日；与基础4WU/场共享同日WU上限，需`bld_science` Lv≥1）；可接教育研究（需资格）",
+      "absenceEffectRaw": "未完成4WU：导览/科普/客流加成失效；讲解/导览团取消或按规则退回；按17投诉/教育机会损失",
+      "allowedSpecialties": [
+        "education",
+        "efficiency"
+      ],
+      "rawRow": "| `wrk_guide` | 45 | 全园1名有效 | 维持全园导览/科普有效：4WU/经营日（完成才提供`guide_ok`的科普/客流/捐赠加成）；可学专长`education`并正式接入`D_staff`；每场主题讲解/动物演讲 `talk_animal` +1WU/场（30模拟分钟、≤25人/场、单馆≤2场/日间隔≥180分、0G、参团者Hi_i+4；需`bld_science` Lv≥1同图d≤8+目标展点在展）；可承接 `exp_guided_tour` 2WU/团（90模拟分钟、≤15人、单路线≤1团/日、全园≤1团/日；与基础4WU/场共享同日WU上限，需`bld_science` Lv≥1）；可接教育研究（需资格） | 未完成4WU：导览/科普/客流加成失效；讲解/导览团取消或按规则退回；按17投诉/教育机会损失 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#岗位11种"
+    },
+    {
+      "id": "wrk_partyhost",
+      "nameEn": "Party Host",
+      "nameZh": "派对主持",
+      "baseWagePerDayG": 50,
+      "coverageCapRaw": "1场派对/经营日",
+      "wuTasksAndDutiesRaw": "派对日主持1场=3WU/经营日；非派对日无主持任务（可接公共讲解/活动准备，须玩家指派）",
+      "absenceEffectRaw": "未完成：派对按无主持结算（02/04）；已付预约费/nonrefund按04/06",
+      "allowedSpecialties": [
+        "efficiency"
+      ],
+      "rawRow": "| `wrk_partyhost` | 50 | 1场派对/经营日 | 派对日主持1场=3WU/经营日；非派对日无主持任务（可接公共讲解/活动准备，须玩家指派） | 未完成：派对按无主持结算（02/04）；已付预约费/nonrefund按04/06 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#岗位11种"
+    },
+    {
+      "id": "wrk_conservation_specialist",
+      "nameEn": "Conservation Specialist",
+      "nameZh": "保育研究员",
+      "baseWagePerDayG": 90,
+      "coverageCapRaw": "固定2个珍稀栖地/名；不受休息室改变",
+      "wuTasksAndDutiesRaw": "每覆盖1个R4/R5栖地：1WU/经营日（当日最多2个，用于维持专家覆盖/珍稀福利巡检，未分配即失去该栖地专家覆盖W−10）；项目/研究/监测/移交任务按21/15：1工作点=1WU",
+      "absenceEffectRaw": "未分配覆盖：该栖地专家覆盖失效（W−10，不硬拦已合规展示）；项目任务延误按21",
+      "allowedSpecialties": [
+        "fieldwork"
+      ],
+      "rawRow": "| `wrk_conservation_specialist` | 90 | 固定2个珍稀栖地/名；不受休息室改变 | 每覆盖1个R4/R5栖地：1WU/经营日（当日最多2个，用于维持专家覆盖/珍稀福利巡检，未分配即失去该栖地专家覆盖W−10）；项目/研究/监测/移交任务按21/15：1工作点=1WU | 未分配覆盖：该栖地专家覆盖失效（W−10，不硬拦已合规展示）；项目任务延误按21 |",
+      "source": "docs/design/final/04-facilities-staff-visitors.md#岗位11种"
+    }
+  ],
+  "specialties": [
+    {
+      "id": "care",
+      "nameZh": "照护",
+      "nameEn": "Care",
+      "applicableRolesRaw": "`wrk_keeper` / `wrk_aviculturist` / `wrk_aquarist` / `wrk_exhibitry`",
+      "applicableRoleIds": [
+        "wrk_keeper",
+        "wrk_aviculturist",
+        "wrk_aquarist",
+        "wrk_exhibitry"
+      ],
+      "compliantBatchMinus1WuScopeRaw": "常规照护批次（每馆1次/日）",
+      "rawRow": "| `care` | 照护 | `wrk_keeper` / `wrk_aviculturist` / `wrk_aquarist` / `wrk_exhibitry` | 常规照护批次（每馆1次/日） |"
+    },
+    {
+      "id": "enrich",
+      "nameZh": "丰容",
+      "nameEn": "Enrichment",
+      "applicableRolesRaw": "`wrk_keeper` / `wrk_aviculturist` / `wrk_aquarist` / `wrk_exhibitry`",
+      "applicableRoleIds": [
+        "wrk_keeper",
+        "wrk_aviculturist",
+        "wrk_aquarist",
+        "wrk_exhibitry"
+      ],
+      "compliantBatchMinus1WuScopeRaw": "馆内丰容/环境巡检合并批次",
+      "rawRow": "| `enrich` | 丰容 | `wrk_keeper` / `wrk_aviculturist` / `wrk_aquarist` / `wrk_exhibitry` | 馆内丰容/环境巡检合并批次 |"
+    },
+    {
+      "id": "disease",
+      "nameZh": "防疫",
+      "nameEn": "Disease Control",
+      "applicableRolesRaw": "`wrk_vet` / `wrk_keeper` / `wrk_aviculturist` / `wrk_aquarist` / `wrk_exhibitry`",
+      "applicableRoleIds": [
+        "wrk_vet",
+        "wrk_keeper",
+        "wrk_aviculturist",
+        "wrk_aquarist",
+        "wrk_exhibitry"
+      ],
+      "compliantBatchMinus1WuScopeRaw": "日常巡检/检疫批（不减治疗2WU/只）",
+      "rawRow": "| `disease` | 防疫 | `wrk_vet` / `wrk_keeper` / `wrk_aviculturist` / `wrk_aquarist` / `wrk_exhibitry` | 日常巡检/检疫批（不减治疗2WU/只） |"
+    },
+    {
+      "id": "education",
+      "nameZh": "教育",
+      "nameEn": "Education",
+      "applicableRolesRaw": "`wrk_guide` / `wrk_aviculturist` / `wrk_aquarist` / `wrk_exhibitry`",
+      "applicableRoleIds": [
+        "wrk_guide",
+        "wrk_aviculturist",
+        "wrk_aquarist",
+        "wrk_exhibitry"
+      ],
+      "compliantBatchMinus1WuScopeRaw": "讲解/演讲/导览团/教育研究批；`wrk_guide` 正式计入导览`D_staff`+1",
+      "rawRow": "| `education` | 教育 | `wrk_guide` / `wrk_aviculturist` / `wrk_aquarist` / `wrk_exhibitry` | 讲解/演讲/导览团/教育研究批；`wrk_guide` 正式计入导览`D_staff`+1 |"
+    },
+    {
+      "id": "efficiency",
+      "nameZh": "效率",
+      "nameEn": "Efficiency",
+      "applicableRolesRaw": "`wrk_cleaner` / `wrk_ticketer` / `wrk_guide` / `wrk_partyhost`",
+      "applicableRoleIds": [
+        "wrk_cleaner",
+        "wrk_ticketer",
+        "wrk_guide",
+        "wrk_partyhost"
+      ],
+      "compliantBatchMinus1WuScopeRaw": "清洁/售票值守/导览基础维护批",
+      "rawRow": "| `efficiency` | 效率 | `wrk_cleaner` / `wrk_ticketer` / `wrk_guide` / `wrk_partyhost` | 清洁/售票值守/导览基础维护批 |"
+    },
+    {
+      "id": "fieldwork",
+      "nameZh": "外业",
+      "nameEn": "Fieldwork",
+      "applicableRolesRaw": "`wrk_conservation_specialist` / `wrk_vet`",
+      "applicableRoleIds": [
+        "wrk_conservation_specialist",
+        "wrk_vet"
+      ],
+      "compliantBatchMinus1WuScopeRaw": "保护区外业考察与项目监测批（外业2WU→1WU，最低1）",
+      "rawRow": "| `fieldwork` | 外业 | `wrk_conservation_specialist` / `wrk_vet` | 保护区外业考察与项目监测批（外业2WU→1WU，最低1） |"
+    },
+    {
+      "id": "vet_med",
+      "nameZh": "医疗",
+      "nameEn": "Veterinary Medicine",
+      "applicableRolesRaw": "`wrk_vet`",
+      "applicableRoleIds": [
+        "wrk_vet"
+      ],
+      "compliantBatchMinus1WuScopeRaw": "基础巡检/检疫批（不减患只2WU）",
+      "rawRow": "| `vet_med` | 医疗 | `wrk_vet` | 基础巡检/检疫批（不减患只2WU） |"
+    }
+  ]
+}

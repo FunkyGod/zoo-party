@@ -1,0 +1,749 @@
+{
+  "meta": {
+    "generated": "batch4 full pixel asset library",
+    "animals_count": 146,
+    "buildings_count": 47,
+    "uiIconSymbols": 51,
+    "uiIconFiles": 153,
+    "patterns": 10,
+    "badges": 4,
+    "decorations": 6,
+    "pathBase": "assets/pixel/",
+    "note": "animals/blds map ani_*/bld_* ID directly to project-relative PNG path; reused existing 19 animals and 28 buildings are included."
+  },
+  "animals": {
+    "ani_alpaca": "assets/pixel/alpaca.png",
+    "ani_lemur": "assets/pixel/lemur.png",
+    "ani_redpanda": "assets/pixel/red_panda.png",
+    "ani_elephant": "assets/pixel/elephant.png",
+    "ani_giraffe": "assets/pixel/giraffe.png",
+    "ani_tiger": "assets/pixel/tiger.png",
+    "ani_koala": "assets/pixel/koala.png",
+    "ani_lion": "assets/pixel/lion.png",
+    "ani_leopard": "assets/pixel/leopard.png",
+    "ani_cheetah": "assets/pixel/cheetah.png",
+    "ani_gorilla": "assets/pixel/gorilla.png",
+    "ani_chimpanzee": "assets/pixel/chimpanzee.png",
+    "ani_orangutan": "assets/pixel/orangutan.png",
+    "ani_white_rhino": "assets/pixel/white_rhino.png",
+    "ani_indian_rhino": "assets/pixel/indian_rhino.png",
+    "ani_american_bison": "assets/pixel/american_bison.png",
+    "ani_brown_bear": "assets/pixel/brown_bear.png",
+    "ani_gray_wolf": "assets/pixel/gray_wolf.png",
+    "ani_meerkat": "assets/pixel/meerkat.png",
+    "ani_giant_panda": "assets/pixel/giant_panda.png",
+    "ani_okapi": "assets/pixel/okapi.png",
+    "ani_plains_zebra": "assets/pixel/zebra.png",
+    "ani_red_kangaroo": "assets/pixel/red_kangaroo.png",
+    "ani_bactrian_camel": "assets/pixel/bactrian_camel.png",
+    "ani_capybara": "assets/pixel/capybara.png",
+    "ani_hippo": "assets/pixel/hippo.png",
+    "ani_asian_otter": "assets/pixel/otter.png",
+    "ani_sea_lion": "assets/pixel/sea_lion.png",
+    "ani_harbor_seal": "assets/pixel/harbor_seal.png",
+    "ani_walrus": "assets/pixel/walrus.png",
+    "ani_polar_bear": "assets/pixel/polar_bear.png",
+    "ani_platypus": "assets/pixel/platypus.png",
+    "ani_malayan_tapir": "assets/pixel/malayan_tapir.png",
+    "ani_giant_otter": "assets/pixel/giant_otter.png",
+    "ani_african_elephant": "assets/pixel/african_elephant.png",
+    "ani_black_rhino": "assets/pixel/black_rhino.png",
+    "ani_european_bison": "assets/pixel/european_bison.png",
+    "ani_blue_wildebeest": "assets/pixel/blue_wildebeest.png",
+    "ani_common_warthog": "assets/pixel/common_warthog.png",
+    "ani_gemsbok": "assets/pixel/gemsbok.png",
+    "ani_sable_antelope": "assets/pixel/sable_antelope.png",
+    "ani_red_deer": "assets/pixel/red_deer.png",
+    "ani_spotted_hyena": "assets/pixel/spotted_hyena.png",
+    "ani_african_wild_dog": "assets/pixel/african_wild_dog.png",
+    "ani_moose": "assets/pixel/moose.png",
+    "ani_wild_boar": "assets/pixel/wild_boar.png",
+    "ani_flamingo": "assets/pixel/flamingo.png",
+    "ani_penguin": "assets/pixel/penguin.png",
+    "ani_ostrich": "assets/pixel/ostrich.png",
+    "ani_emu": "assets/pixel/emu.png",
+    "ani_cassowary": "assets/pixel/cassowary.png",
+    "ani_kiwi": "assets/pixel/kiwi.png",
+    "ani_tortoise": "assets/pixel/tortoise.png",
+    "ani_komodo_dragon": "assets/pixel/komodo_dragon.png",
+    "ani_galapagos_land_iguana": "assets/pixel/galapagos_land_iguana.png",
+    "ani_rhinoceros_iguana": "assets/pixel/rhinoceros_iguana.png",
+    "ani_nile_crocodile": "assets/pixel/nile_crocodile.png",
+    "ani_saltwater_crocodile": "assets/pixel/saltwater_crocodile.png",
+    "ani_gharial": "assets/pixel/gharial.png",
+    "ani_green_anaconda": "assets/pixel/green_anaconda.png",
+    "ani_golden_monkey": "assets/pixel/golden_monkey.png",
+    "ani_snow_leopard": "assets/pixel/snow_leopard.png",
+    "ani_chinese_pangolin": "assets/pixel/chinese_pangolin.png",
+    "ani_przewalski_horse": "assets/pixel/przewalski_horse.png",
+    "ani_chinese_alligator": "assets/pixel/chinese_alligator.png",
+    "ani_macaw": "assets/pixel/macaw.png",
+    "ani_av_budgerigar": "assets/pixel/budgerigar.png",
+    "ani_av_cockatiel": "assets/pixel/cockatiel.png",
+    "ani_av_gouldian": "assets/pixel/gouldian.png",
+    "ani_av_lorikeet": "assets/pixel/lorikeet.png",
+    "ani_av_hornbill": "assets/pixel/hornbill.png",
+    "ani_av_toucan": "assets/pixel/toucan.png",
+    "ani_av_peafowl": "assets/pixel/peafowl.png",
+    "ani_av_eagleowl": "assets/pixel/eagleowl.png",
+    "ani_av_vulture": "assets/pixel/vulture.png",
+    "ani_av_ibis": "assets/pixel/ibis.png",
+    "ani_av_kingfisher": "assets/pixel/kingfisher.png",
+    "ani_av_heron": "assets/pixel/heron.png",
+    "ani_av_stork": "assets/pixel/stork.png",
+    "ani_av_crane": "assets/pixel/crane.png",
+    "ani_av_falcon": "assets/pixel/falcon.png",
+    "ani_aq_koi": "assets/pixel/koi.png",
+    "ani_aq_goldfish": "assets/pixel/goldfish.png",
+    "ani_aq_guppy": "assets/pixel/guppy_group.png",
+    "ani_aq_neon": "assets/pixel/neon.png",
+    "ani_aq_angelfish": "assets/pixel/angelfish.png",
+    "ani_aq_discus": "assets/pixel/discus.png",
+    "ani_aq_cichlid": "assets/pixel/cichlid.png",
+    "ani_aq_corydoras": "assets/pixel/corydoras.png",
+    "ani_aq_arowana": "assets/pixel/arowana.png",
+    "ani_aq_piranha": "assets/pixel/piranha.png",
+    "ani_aq_sturgeon": "assets/pixel/sturgeon.png",
+    "ani_aq_gar": "assets/pixel/gar.png",
+    "ani_aq_paddlefish": "assets/pixel/paddlefish.png",
+    "ani_aq_silverdollar": "assets/pixel/silverdollar.png",
+    "ani_aq_clownfish": "assets/pixel/clownfish.png",
+    "ani_aq_regalblue": "assets/pixel/regalblue.png",
+    "ani_aq_yellowtang": "assets/pixel/yellowtang.png",
+    "ani_aq_emperor": "assets/pixel/emperor.png",
+    "ani_aq_lionfish": "assets/pixel/lionfish.png",
+    "ani_aq_seahorse": "assets/pixel/seahorse.png",
+    "ani_aq_seadragon": "assets/pixel/seadragon.png",
+    "ani_aq_jellyfish": "assets/pixel/jellyfish.png",
+    "ani_aq_octopus": "assets/pixel/octopus.png",
+    "ani_aq_cuttlefish": "assets/pixel/cuttlefish.png",
+    "ani_aq_moray": "assets/pixel/moray.png",
+    "ani_aq_reefshark": "assets/pixel/reefshark.png",
+    "ani_aq_lemonshark": "assets/pixel/lemonshark.png",
+    "ani_aq_nurseshark": "assets/pixel/nurseshark.png",
+    "ani_aq_manta": "assets/pixel/manta.png",
+    "ani_aq_cownose": "assets/pixel/cownose.png",
+    "ani_aq_bluespotted": "assets/pixel/bluespotted.png",
+    "ani_aq_seaturtle": "assets/pixel/seaturtle.png",
+    "ani_aq_humphead": "assets/pixel/humphead.png",
+    "ani_manatee": "assets/pixel/manatee.png",
+    "ani_dugong": "assets/pixel/dugong.png",
+    "ani_horseshoe_crab": "assets/pixel/horseshoe_crab.png",
+    "ani_aq_chinese_sturgeon": "assets/pixel/chinese_sturgeon.png",
+    "ani_ex_leogecko": "assets/pixel/leogecko.png",
+    "ani_ex_daygecko": "assets/pixel/daygecko.png",
+    "ani_ex_crestedgecko": "assets/pixel/crestedgecko.png",
+    "ani_ex_bearded": "assets/pixel/bearded.png",
+    "ani_ex_chameleon": "assets/pixel/chameleon.png",
+    "ani_ex_ballpython": "assets/pixel/ballpython.png",
+    "ani_ex_waterdragon": "assets/pixel/waterdragon.png",
+    "ani_ex_skink": "assets/pixel/skink.png",
+    "ani_ex_startortoise": "assets/pixel/startortoise.png",
+    "ani_ex_axolotl": "assets/pixel/axolotl.png",
+    "ani_ex_poisondart": "assets/pixel/poisondart.png",
+    "ani_ex_redtreefrog": "assets/pixel/redtreefrog.png",
+    "ani_ex_firebellied": "assets/pixel/firebellied.png",
+    "ani_giant_salamander": "assets/pixel/giant_salamander.png",
+    "ani_ex_hellbender": "assets/pixel/hellbender.png",
+    "ani_ex_stick": "assets/pixel/stick_insect_group.png",
+    "ani_ex_leaf": "assets/pixel/leaf.png",
+    "ani_goliath_beetle": "assets/pixel/goliath_beetle.png",
+    "ani_ex_mantis": "assets/pixel/mantis.png",
+    "ani_ex_antcolony": "assets/pixel/antcolony.png",
+    "ani_ex_hissing": "assets/pixel/hissing.png",
+    "ani_ex_tarantula": "assets/pixel/tarantula.png",
+    "ani_ex_scorpion": "assets/pixel/scorpion.png",
+    "ani_goliath_birdeater": "assets/pixel/goliath_birdeater.png",
+    "ani_giant_african_snail": "assets/pixel/giant_african_snail.png",
+    "ani_ex_monarch": "assets/pixel/monarch.png",
+    "ani_ex_morpho": "assets/pixel/morpho.png",
+    "ani_ex_owlbutterfly": "assets/pixel/owlbutterfly.png"
+  },
+  "buildings": {
+    "bld_stone_path": "assets/pixel/bld_stone_path.png",
+    "bld_avenue": "assets/pixel/bld_avenue.png",
+    "bld_flag_path": "assets/pixel/bld_flag_path.png",
+    "bld_hab_small": "assets/pixel/bld_hab_small.png",
+    "bld_hab_medium": "assets/pixel/bld_hab_medium.png",
+    "bld_hab_large": "assets/pixel/bld_hab_large.png",
+    "bld_pool": "assets/pixel/bld_pool.png",
+    "bld_tropical": "assets/pixel/bld_tropical.png",
+    "bld_ticket": "assets/pixel/bld_ticket.png",
+    "bld_restroom": "assets/pixel/bld_restroom.png",
+    "bld_snack": "assets/pixel/bld_snack.png",
+    "bld_gift": "assets/pixel/bld_gift.png",
+    "bld_firstaid": "assets/pixel/bld_firstaid.png",
+    "bld_security": "assets/pixel/bld_security.png",
+    "bld_feedstore": "assets/pixel/bld_feedstore.png",
+    "bld_vetclinic": "assets/pixel/bld_vetclinic.png",
+    "bld_staffroom": "assets/pixel/bld_staffroom.png",
+    "bld_party_stage": "assets/pixel/bld_party_stage.png",
+    "bld_science": "assets/pixel/bld_science.png",
+    "bld_recycling": "assets/pixel/bld_recycling.png",
+    "bld_flowerbed": "assets/pixel/bld_flowerbed.png",
+    "bld_shade": "assets/pixel/bld_shade.png",
+    "bld_fountain": "assets/pixel/bld_fountain.png",
+    "bld_statue": "assets/pixel/bld_statue.png",
+    "bld_av_large": "assets/pixel/bld_av_large.png",
+    "bld_av_walk": "assets/pixel/bld_av_walk.png",
+    "bld_aviary_wetland": "assets/pixel/bld_aviary_wetland.png",
+    "bld_av_nocturnal": "assets/pixel/bld_av_nocturnal.png",
+    "bld_aq_fw_school": "assets/pixel/bld_aq_fw_school.png",
+    "bld_aq_tank_l": "assets/pixel/bld_aq_tank_l.png",
+    "bld_aq_reef": "assets/pixel/bld_aq_reef.png",
+    "bld_aq_predator": "assets/pixel/bld_aq_predator.png",
+    "bld_aq_spec": "assets/pixel/bld_aq_spec.png",
+    "bld_aq_jelly": "assets/pixel/bld_aq_jelly.png",
+    "bld_aq_turtle": "assets/pixel/bld_aq_turtle.png",
+    "bld_aq_mammal": "assets/pixel/bld_aq_mammal.png",
+    "bld_aq_touch": "assets/pixel/bld_aq_touch.png",
+    "bld_ex_terrarium": "assets/pixel/bld_ex_terrarium.png",
+    "bld_ex_paludarium": "assets/pixel/bld_ex_paludarium.png",
+    "bld_ex_insect": "assets/pixel/bld_ex_insect.png",
+    "bld_ex_butterfly": "assets/pixel/bld_ex_butterfly.png",
+    "bld_quarantine": "assets/pixel/bld_quarantine.png",
+    "bld_conservation_center": "assets/pixel/bld_conservation_center.png",
+    "bld_rare_nursery": "assets/pixel/bld_rare_nursery.png",
+    "bld_diet_kitchen": "assets/pixel/bld_diet_kitchen.png",
+    "bld_pool_large": "assets/pixel/bld_pool_large.png",
+    "bld_cold_house": "assets/pixel/bld_cold_house.png"
+  },
+  "uiIcons": {
+    "ic-cash": {
+      "label": "现金",
+      "semantic": "资金与收入",
+      "color": "#9a6410",
+      "sizes": {
+        "24": "icon_cash_24.png",
+        "32": "icon_cash_32.png",
+        "48": "icon_cash_48.png"
+      }
+    },
+    "ic-guest": {
+      "label": "游客",
+      "semantic": "在园游客数",
+      "color": "#2f6f8f",
+      "sizes": {
+        "24": "icon_guest_24.png",
+        "32": "icon_guest_32.png",
+        "48": "icon_guest_48.png"
+      }
+    },
+    "ic-rep": {
+      "label": "口碑",
+      "semantic": "园区口碑",
+      "color": "#a33a2b",
+      "sizes": {
+        "24": "icon_rep_24.png",
+        "32": "icon_rep_32.png",
+        "48": "icon_rep_48.png"
+      }
+    },
+    "ic-weather-sun": {
+      "label": "天气·晴",
+      "semantic": "天气与时段",
+      "color": "#a86412",
+      "sizes": {
+        "24": "icon_weather_sun_24.png",
+        "32": "icon_weather_sun_32.png",
+        "48": "icon_weather_sun_48.png"
+      }
+    },
+    "ic-welfare": {
+      "label": "福利",
+      "semantic": "动物福利均值",
+      "color": "#a33a2b",
+      "sizes": {
+        "24": "icon_welfare_24.png",
+        "32": "icon_welfare_32.png",
+        "48": "icon_welfare_48.png"
+      }
+    },
+    "ic-reserve": {
+      "label": "责任预留",
+      "semantic": "未来责任支出预留",
+      "color": "#2f6b4f",
+      "sizes": {
+        "24": "icon_reserve_24.png",
+        "32": "icon_reserve_32.png",
+        "48": "icon_reserve_48.png"
+      }
+    },
+    "ic-education": {
+      "label": "科普教育",
+      "semantic": "科普主题与讲解",
+      "color": "#2f6f8f",
+      "sizes": {
+        "24": "icon_education_24.png",
+        "32": "icon_education_32.png",
+        "48": "icon_education_48.png"
+      }
+    },
+    "ic-panda": {
+      "label": "小熊猫档案",
+      "semantic": "对象档案/小熊猫",
+      "color": "#2a2723",
+      "sizes": {
+        "24": "icon_panda_24.png",
+        "32": "icon_panda_32.png",
+        "48": "icon_panda_48.png"
+      }
+    },
+    "ic-speed-pause": {
+      "label": "暂停",
+      "semantic": "暂停游戏时间",
+      "color": "#9a6410",
+      "sizes": {
+        "24": "icon_speed_pause_24.png",
+        "32": "icon_speed_pause_32.png",
+        "48": "icon_speed_pause_48.png"
+      }
+    },
+    "ic-speed-1": {
+      "label": "1倍速",
+      "semantic": "正常倍速",
+      "color": "#9a6410",
+      "sizes": {
+        "24": "icon_speed_1_24.png",
+        "32": "icon_speed_1_32.png",
+        "48": "icon_speed_1_48.png"
+      }
+    },
+    "ic-speed-2": {
+      "label": "2倍速",
+      "semantic": "双倍速",
+      "color": "#9a6410",
+      "sizes": {
+        "24": "icon_speed_2_24.png",
+        "32": "icon_speed_2_32.png",
+        "48": "icon_speed_2_48.png"
+      }
+    },
+    "ic-speed-4": {
+      "label": "4倍速",
+      "semantic": "四倍速",
+      "color": "#9a6410",
+      "sizes": {
+        "24": "icon_speed_4_24.png",
+        "32": "icon_speed_4_32.png",
+        "48": "icon_speed_4_48.png"
+      }
+    },
+    "ic-metrics-more": {
+      "label": "更多指标",
+      "semantic": "展开更多经营指标",
+      "color": "#2f6f8f",
+      "sizes": {
+        "24": "icon_metrics_more_24.png",
+        "32": "icon_metrics_more_32.png",
+        "48": "icon_metrics_more_48.png"
+      }
+    },
+    "ic-zone-climb": {
+      "label": "攀爬区",
+      "semantic": "栖地分区·攀爬区",
+      "color": "#4f7a2a",
+      "sizes": {
+        "24": "icon_zone_climb_24.png",
+        "32": "icon_zone_climb_32.png",
+        "48": "icon_zone_climb_48.png"
+      }
+    },
+    "ic-zone-bamboo": {
+      "label": "竹林区",
+      "semantic": "栖地分区·竹林区",
+      "color": "#2f745d",
+      "sizes": {
+        "24": "icon_zone_bamboo_24.png",
+        "32": "icon_zone_bamboo_32.png",
+        "48": "icon_zone_bamboo_48.png"
+      }
+    },
+    "ic-zone-water": {
+      "label": "水池",
+      "semantic": "栖地分区·水池",
+      "color": "#356f8c",
+      "sizes": {
+        "24": "icon_zone_water_24.png",
+        "32": "icon_zone_water_32.png",
+        "48": "icon_zone_water_48.png"
+      }
+    },
+    "ic-zone-hide": {
+      "label": "躲避屋",
+      "semantic": "栖地分区·躲避屋",
+      "color": "#9a5b1d",
+      "sizes": {
+        "24": "icon_zone_hide_24.png",
+        "32": "icon_zone_hide_32.png",
+        "48": "icon_zone_hide_48.png"
+      }
+    },
+    "ic-zone-view": {
+      "label": "观景窗",
+      "semantic": "栖地分区·观景窗",
+      "color": "#9a6410",
+      "sizes": {
+        "24": "icon_zone_view_24.png",
+        "32": "icon_zone_view_32.png",
+        "48": "icon_zone_view_48.png"
+      }
+    },
+    "ic-zone-empty": {
+      "label": "可布置空位",
+      "semantic": "栖地分区·空位",
+      "color": "#8a6d4a",
+      "sizes": {
+        "24": "icon_zone_empty_24.png",
+        "32": "icon_zone_empty_32.png",
+        "48": "icon_zone_empty_48.png"
+      }
+    },
+    "ic-zone-path": {
+      "label": "后勤动线",
+      "semantic": "栖地分区·后勤动线",
+      "color": "#7a6a55",
+      "sizes": {
+        "24": "icon_zone_path_24.png",
+        "32": "icon_zone_path_32.png",
+        "48": "icon_zone_path_48.png"
+      }
+    },
+    "ic-legend-help": {
+      "label": "图例说明",
+      "semantic": "打开布局图例",
+      "color": "#2f6f8f",
+      "sizes": {
+        "24": "icon_legend_help_24.png",
+        "32": "icon_legend_help_32.png",
+        "48": "icon_legend_help_48.png"
+      }
+    },
+    "ic-edit-rotate": {
+      "label": "旋转",
+      "semantic": "布置工具·旋转",
+      "color": "#2f6f8f",
+      "sizes": {
+        "24": "icon_edit_rotate_24.png",
+        "32": "icon_edit_rotate_32.png",
+        "48": "icon_edit_rotate_48.png"
+      }
+    },
+    "ic-edit-move": {
+      "label": "换位",
+      "semantic": "布置工具·换位",
+      "color": "#2f6b4f",
+      "sizes": {
+        "24": "icon_edit_move_24.png",
+        "32": "icon_edit_move_32.png",
+        "48": "icon_edit_move_48.png"
+      }
+    },
+    "ic-edit-remove": {
+      "label": "撤下",
+      "semantic": "布置工具·撤下",
+      "color": "#a33a2b",
+      "sizes": {
+        "24": "icon_edit_remove_24.png",
+        "32": "icon_edit_remove_32.png",
+        "48": "icon_edit_remove_48.png"
+      }
+    },
+    "ic-edit-undo": {
+      "label": "还原",
+      "semantic": "布置工具·还原",
+      "color": "#9a6410",
+      "sizes": {
+        "24": "icon_edit_undo_24.png",
+        "32": "icon_edit_undo_32.png",
+        "48": "icon_edit_undo_48.png"
+      }
+    },
+    "ic-cancel": {
+      "label": "取消",
+      "semantic": "取消当前操作",
+      "color": "#a33a2b",
+      "sizes": {
+        "24": "icon_cancel_24.png",
+        "32": "icon_cancel_32.png",
+        "48": "icon_cancel_48.png"
+      }
+    },
+    "ic-confirm": {
+      "label": "确认",
+      "semantic": "确认当前操作",
+      "color": "#2f6b4f",
+      "sizes": {
+        "24": "icon_confirm_24.png",
+        "32": "icon_confirm_32.png",
+        "48": "icon_confirm_48.png"
+      }
+    },
+    "ic-tools": {
+      "label": "布置工具",
+      "semantic": "布置工具分组",
+      "color": "#6b4226",
+      "sizes": {
+        "24": "icon_tools_24.png",
+        "32": "icon_tools_32.png",
+        "48": "icon_tools_48.png"
+      }
+    },
+    "ic-care-habitat": {
+      "label": "照护栖地",
+      "semantic": "主照护入口",
+      "color": "#2f6b4f",
+      "sizes": {
+        "24": "icon_care_habitat_24.png",
+        "32": "icon_care_habitat_32.png",
+        "48": "icon_care_habitat_48.png"
+      }
+    },
+    "ic-care-view": {
+      "label": "查看照护",
+      "semantic": "查看照护任务",
+      "color": "#2f6f8f",
+      "sizes": {
+        "24": "icon_care_view_24.png",
+        "32": "icon_care_view_32.png",
+        "48": "icon_care_view_48.png"
+      }
+    },
+    "ic-inventory": {
+      "label": "补料/库存",
+      "semantic": "补料与库存",
+      "color": "#6b4226",
+      "sizes": {
+        "24": "icon_inventory_24.png",
+        "32": "icon_inventory_32.png",
+        "48": "icon_inventory_48.png"
+      }
+    },
+    "ic-camera": {
+      "label": "拍照",
+      "semantic": "拍照模式（需解锁）",
+      "color": "#2f6f8f",
+      "sizes": {
+        "24": "icon_camera_24.png",
+        "32": "icon_camera_32.png",
+        "48": "icon_camera_48.png"
+      }
+    },
+    "ic-care-leaf": {
+      "label": "照护与档案",
+      "semantic": "照护与档案分组",
+      "color": "#2f6b4f",
+      "sizes": {
+        "24": "icon_care_leaf_24.png",
+        "32": "icon_care_leaf_32.png",
+        "48": "icon_care_leaf_48.png"
+      }
+    },
+    "ic-codex": {
+      "label": "图鉴",
+      "semantic": "动物图鉴入口",
+      "color": "#6b4226",
+      "sizes": {
+        "24": "icon_codex_24.png",
+        "32": "icon_codex_32.png",
+        "48": "icon_codex_48.png"
+      }
+    },
+    "ic-more-actions": {
+      "label": "更多操作",
+      "semantic": "展开更多操作",
+      "color": "#6b4226",
+      "sizes": {
+        "24": "icon_more_actions_24.png",
+        "32": "icon_more_actions_32.png",
+        "48": "icon_more_actions_48.png"
+      }
+    },
+    "ic-tab-intro": {
+      "label": "简介",
+      "semantic": "档案页签·简介",
+      "color": "#6b4226",
+      "sizes": {
+        "24": "icon_tab_intro_24.png",
+        "32": "icon_tab_intro_32.png",
+        "48": "icon_tab_intro_48.png"
+      }
+    },
+    "ic-tab-habits": {
+      "label": "习性",
+      "semantic": "档案页签·习性",
+      "color": "#2f6b4f",
+      "sizes": {
+        "24": "icon_tab_habits_24.png",
+        "32": "icon_tab_habits_32.png",
+        "48": "icon_tab_habits_48.png"
+      }
+    },
+    "ic-tab-cost": {
+      "label": "花费",
+      "semantic": "档案页签·花费",
+      "color": "#9a6410",
+      "sizes": {
+        "24": "icon_tab_cost_24.png",
+        "32": "icon_tab_cost_32.png",
+        "48": "icon_tab_cost_48.png"
+      }
+    },
+    "ic-expand-stats": {
+      "label": "展开数值",
+      "semantic": "展开完整数值",
+      "color": "#2f6f8f",
+      "sizes": {
+        "24": "icon_expand_stats_24.png",
+        "32": "icon_expand_stats_32.png",
+        "48": "icon_expand_stats_48.png"
+      }
+    },
+    "ic-gift-reward": {
+      "label": "查看奖励",
+      "semantic": "查看目标奖励",
+      "color": "#9a6410",
+      "sizes": {
+        "24": "icon_gift_reward_24.png",
+        "32": "icon_gift_reward_32.png",
+        "48": "icon_gift_reward_48.png"
+      }
+    },
+    "ic-nav-park": {
+      "label": "园区",
+      "semantic": "底部导航·园区",
+      "color": "#2f6b4f",
+      "sizes": {
+        "24": "icon_nav_park_24.png",
+        "32": "icon_nav_park_32.png",
+        "48": "icon_nav_park_48.png"
+      }
+    },
+    "ic-nav-animals": {
+      "label": "动物",
+      "semantic": "底部导航·动物",
+      "color": "#a33a2b",
+      "sizes": {
+        "24": "icon_nav_animals_24.png",
+        "32": "icon_nav_animals_32.png",
+        "48": "icon_nav_animals_48.png"
+      }
+    },
+    "ic-nav-market": {
+      "label": "市场",
+      "semantic": "底部导航·市场",
+      "color": "#9a6410",
+      "sizes": {
+        "24": "icon_nav_market_24.png",
+        "32": "icon_nav_market_32.png",
+        "48": "icon_nav_market_48.png"
+      }
+    },
+    "ic-nav-manage": {
+      "label": "经营总览",
+      "semantic": "底部导航·经营总览",
+      "color": "#2f6f8f",
+      "sizes": {
+        "24": "icon_nav_manage_24.png",
+        "32": "icon_nav_manage_32.png",
+        "48": "icon_nav_manage_48.png"
+      }
+    },
+    "ic-nav-more": {
+      "label": "更多",
+      "semantic": "底部导航·更多",
+      "color": "#6b4226",
+      "sizes": {
+        "24": "icon_nav_more_24.png",
+        "32": "icon_nav_more_32.png",
+        "48": "icon_nav_more_48.png"
+      }
+    },
+    "ic-close": {
+      "label": "关闭",
+      "semantic": "关闭抽屉/弹层",
+      "color": "#2a2723",
+      "sizes": {
+        "24": "icon_close_24.png",
+        "32": "icon_close_32.png",
+        "48": "icon_close_48.png"
+      }
+    },
+    "ic-lineage": {
+      "label": "看谱系",
+      "semantic": "查看谱系",
+      "color": "#6b4226",
+      "sizes": {
+        "24": "icon_lineage_24.png",
+        "32": "icon_lineage_32.png",
+        "48": "icon_lineage_48.png"
+      }
+    },
+    "ic-pairing": {
+      "label": "配对规划",
+      "semantic": "配对规划入口",
+      "color": "#a33a2b",
+      "sizes": {
+        "24": "icon_pairing_24.png",
+        "32": "icon_pairing_32.png",
+        "48": "icon_pairing_48.png"
+      }
+    },
+    "ic-move-habitat": {
+      "label": "移馆",
+      "semantic": "移馆规划",
+      "color": "#2f6f8f",
+      "sizes": {
+        "24": "icon_move_habitat_24.png",
+        "32": "icon_move_habitat_32.png",
+        "48": "icon_move_habitat_48.png"
+      }
+    },
+    "ic-transfer-reserve": {
+      "label": "普通合规移交",
+      "semantic": "普通合规移交到保护区",
+      "color": "#2f6b4f",
+      "sizes": {
+        "24": "icon_transfer_reserve_24.png",
+        "32": "icon_transfer_reserve_32.png",
+        "48": "icon_transfer_reserve_48.png"
+      }
+    },
+    "ic-sell": {
+      "label": "出售/移出园区",
+      "semantic": "出售或移出园区",
+      "color": "#a33a2b",
+      "sizes": {
+        "24": "icon_sell_24.png",
+        "32": "icon_sell_32.png",
+        "48": "icon_sell_48.png"
+      }
+    }
+  },
+  "patterns": {
+    "pattern_bamboo": "assets/pixel/patterns/pattern_bamboo.png",
+    "pattern_water": "assets/pixel/patterns/pattern_water.png",
+    "pattern_wood": "assets/pixel/patterns/pattern_wood.png",
+    "pattern_awning": "assets/pixel/patterns/pattern_awning.png",
+    "pattern_paw": "assets/pixel/patterns/pattern_paw.png",
+    "pattern_paper": "assets/pixel/patterns/pattern_paper.png",
+    "pattern_grass": "assets/pixel/patterns/pattern_grass.png",
+    "pattern_fence": "assets/pixel/patterns/pattern_fence.png",
+    "pattern_stone": "assets/pixel/patterns/pattern_stone.png",
+    "pattern_bunting": "assets/pixel/patterns/pattern_bunting.png"
+  },
+  "badges": {
+    "badge_guardian_64": "assets/pixel/patterns/badge_guardian_64.png",
+    "badge_conservation_64": "assets/pixel/patterns/badge_conservation_64.png",
+    "badge_welcome_48": "assets/pixel/patterns/badge_welcome_48.png",
+    "frame_leaf_64": "assets/pixel/patterns/frame_leaf_64.png"
+  },
+  "decorations": {
+    "deco_tree": "assets/pixel/deco_tree.png",
+    "deco_bush": "assets/pixel/deco_bush.png",
+    "deco_sign": "assets/pixel/deco_sign.png",
+    "deco_bench": "assets/pixel/deco_bench.png",
+    "deco_lantern": "assets/pixel/deco_lantern.png",
+    "deco_flowerbed": "assets/pixel/deco_flowerbed.png"
+  }
+}
