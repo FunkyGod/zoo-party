@@ -7,6 +7,11 @@
 ![日间园区](docs/screenshots/zoo-day-390.png)
 ![夜间园区](docs/screenshots/zoo-night-320.png)
 
+## 在线试玩
+
+- 网站：**https://zoo.funkygod.vip**（Cloudflare Pages，`main` 分支推送后自动构建部署）
+- 开源仓库：**https://github.com/FunkyGod/zoo-party**
+
 ## 特色
 
 - **默认场景化首页**：像素动物园场景 + 头像气泡对话 + 三步阶段条/唯一主任务 CTA + 底部操作 dock；保留 8×8 网格与槽位卡视图切换。
